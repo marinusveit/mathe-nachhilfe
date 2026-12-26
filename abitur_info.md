@@ -1,17 +1,20 @@
-# Mathematik-Abitur Bayern 2026 -- Informationen
+# Mathematik-Abitur Bayern (G9, ab 2026) -- Informationen
+
+> Prüfungsformat zuletzt am 26.12.2026 gegen die amtlichen Quellen geprüft: KMS vom 23.07.2024 (`pruefungen/isb_illupa/mathematik_abitur_ab_2026.pdf`), ISB-Übersicht (Stand Oktober 2025), Abiturprüfung 2026 (ISB) und BayMBl. 2025 Nr. 354 (Termine 2027).
 
 ## Wichtig: Kein "Grundkurs" in Bayern
 
 Bayern verwendet **nicht** das Leistungskurs/Grundkurs-System. Stattdessen gibt es **erhöhtes (eA)** und **grundlegendes Anforderungsniveau (gA)**. Die schriftliche Mathe-Abiturprüfung findet **immer auf erhöhtem Niveau (eA)** statt -- alle Schüler schreiben dieselbe Klausur.
 
-**Neu im G9:** Schüler können wählen, ob sie Deutsch **oder** Mathematik schriftlich prüfen. Wer Mathe nicht schriftlich wählt, legt ein Kolloquium (mündlich, ebenfalls eA) ab.
+**Neu im G9:** Mathematik kann auch im Kolloquium (mündlich, ebenfalls eA) geprüft werden, falls in Deutsch und im Leistungsfach die schriftliche Prüfung gewählt wird. In Sonderfällen (zwei Naturwissenschaften oder Naturwissenschaft und Informatik als Prüfungsfächer) ist Mathematik als Prüfungsfach ersetzbar.
 
 ## Prüfungstermin
 
-**Mittwoch, 6. Mai 2026** (schriftlich)
+**Mittwoch, 5. Mai 2027** (schriftlich)
 
-- Kolloquium: 18.--22. Mai und 8.--12. Juni 2026
-- Entlassung: 26. Juni 2026
+- Kolloquium: 31. Mai bis 4. Juni und 7. bis 11. Juni 2027
+- Entlassung: 25. Juni 2027
+- Vorjahr: 6. Mai 2026 (erste G9-Prüfung)
 
 ## Prüfungsstruktur (300 Min gesamt, 100 BE)
 
@@ -25,9 +28,9 @@ Bayern verwendet **nicht** das Leistungskurs/Grundkurs-System. Stattdessen gibt 
 | **Wahlteil** (6 Aufgaben, 2 pro Gebiet -- davon 2 bearbeiten) | | 10 BE |
 | **Summe** | | **30 BE** |
 
-**Keine Hilfsmittel** erlaubt. Nach max. 110 Min abgeben.
+**Keine Hilfsmittel** erlaubt. Beide Prüfungsteile liegen von Beginn an vor. Den Abgabezeitpunkt von Teil A wählt jeder Prüfling selbst, spätestens nach 110 Minuten; erst danach gibt es die Hilfsmittel für Teil B. Jede Aufgabe hat 5 BE. Pflichtaufgaben erreichen Anforderungsbereich I und II, jede Wahlaufgabe in mindestens einer Teilaufgabe auch III. Die zwei Wahlaufgaben sind frei aus allen sechs wählbar, also auch zweimal Analysis.
 
-### Teil B -- Mit Hilfsmitteln (190 Min, 70 BE)
+### Teil B -- Mit Hilfsmitteln (restliche Zeit, mindestens 190 Min, 70 BE)
 
 | Bereich | BE |
 |---|---|
@@ -36,7 +39,15 @@ Bayern verwendet **nicht** das Leistungskurs/Grundkurs-System. Stattdessen gibt 
 | Geometrie | 20 BE |
 | **Summe** | **70 BE** |
 
-Hilfsmittel: Formeldokument, stochastische Tabellen, Taschenrechner (WTR oder MMS je nach Schulvariante).
+Je Sachgebiet werden zwei Aufgaben gestellt, von denen der Fachausschuss der Schule eine auswählt. Die Prüflinge haben in Teil B also keine Wahl.
+
+Hilfsmittel: Formeldokument, zugelassene Formelsammlung, stochastische Tabellen (nur 2026 und 2027), Taschenrechner (WTR oder MMS je nach Schulvariante).
+
+### Notenpunkte (KMS vom 23.07.2024)
+
+| BE mindestens | 95 | 90 | 85 | 80 | 75 | 70 | 65 | 60 | 55 | 50 | 45 | 40 | 33 | 27 | 20 |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
+| Notenpunkte | 15 | 14 | 13 | 12 | 11 | 10 | 9 | 8 | 7 | 6 | 5 | 4 | 3 | 2 | 1 |
 
 ## Änderungen ab 2026 (erstes G9-Abitur)
 
@@ -52,7 +63,7 @@ Hilfsmittel: Formeldokument, stochastische Tabellen, Taschenrechner (WTR oder MM
 | Teil | Hilfsmittel |
 |---|---|
 | **A** | Keine |
-| **B** | Formeldokument (IQB), stochastische Tabellen, WTR oder MMS |
+| **B** | Formeldokument (IQB), zugelassene Formelsammlung, stochastische Tabellen (nur 2026 und 2027), WTR oder MMS |
 
 **WTR** = Wissenschaftlicher Taschenrechner. **MMS** = Modulares Mathematiksystem (ehem. CAS). Die Schule entscheidet die Variante.
 
@@ -165,11 +176,11 @@ Ausgewertet wurden alle verfügbaren Prüfungen: Bayern-Abitur 2020--2025 (je Te
 
 | Merkmal | G8 (bis 2025) | G9 (ab 2026) |
 |---|---|---|
-| Gesamtdauer | 270 Min | **300 Min** (+30 Min) |
-| Gesamt-BE | 80 BE | **100 BE** (+20 BE) |
-| Teil A | 40 BE, max. 90 Min | **30 BE, max. 110 Min** |
+| Gesamtdauer | 300 Min | **300 Min** (unverändert) |
+| Gesamt-BE | 120 BE | **100 BE** ($-20$ BE) |
+| Teil A | 40 BE, einheitliche Abgabe | **30 BE, Abgabe frei bis 110 Min** |
 | Teil A Struktur | Aufgaben ohne Wahl | **Pflicht (20 BE) + Wahl (10 BE)** |
-| Teil B | 40 BE | **70 BE** |
+| Teil B | 80 BE | **70 BE** |
 | Formelhilfe | Merkhilfe (Bayern) | **IQB-Formeldokument** (bundesweit) |
 | Wahlmöglichkeit | Mathe immer schriftlich | **Deutsch ODER Mathe schriftlich** |
 
@@ -188,11 +199,11 @@ Ausgewertet wurden alle verfügbaren Prüfungen: Bayern-Abitur 2020--2025 (je Te
 
 ## Vorbereitungsstrategie
 
-Da es sich um den **ersten G9-Jahrgang** handelt, gibt es nur **eine einzige offizielle Musterklausur** (ISB IlluPA). Dass Erstjahrgangs-Prüfungen eher moderat ausfallen, ist eine plausible Arbeitshypothese, aber keine verlässliche Zusage und sollte nicht die Vorbereitung ersetzen.
+Im neuen Format liegen bisher zwei amtliche Muster vor: die illustrierenden Prüfungsaufgaben des ISB (`pruefungen/isb_illupa/`) und die [Abiturprüfung 2026](https://www.isb.bayern.de/schularten/gymnasium/leistungserhebungen/abiturpruefung/mathematik/) auf der Seite des ISB (noch nicht im Repo abgelegt).
 
 ### Empfohlene Reihenfolge
 
-1. **ISB-Musterabitur intensiv durcharbeiten** (`pruefungen/isb_illupa/`) -- definiert den Maßstab
+1. **ISB-Musterabitur und Abitur 2026 intensiv durcharbeiten** -- definieren den Maßstab
 2. **Alte G8-Abiturs für Kernthemen** (`pruefungen/isb_abitur/`) -- Teil B Analysis zu ~80% übertragbar
 3. **Neue G9-Themen gezielt üben** -- Rotationsvolumen, uneigentliche Integrale, sin/cos (IQB-Aufgaben, Schulbuch)
 4. **IQB-Aufgabenpool** (`pruefungen/iqb/`) -- zum gezielten Üben einzelner Aufgabentypen
