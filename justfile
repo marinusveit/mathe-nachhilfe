@@ -1,8 +1,8 @@
 python := "uv run --no-project --with-requirements aufgaben/pruefung/requirements.txt python"
 
-# Alle Aufgaben, Lösungen und Probeprüfungen nachrechnen (vier Prozesse, mehr belastet den Rechner)
+# Alle Aufgaben, Lösungen und Probeprüfungen nachrechnen (zwei Prozesse, mehr z.B. mit PRUEF_PROZESSE=4 just verify)
 verify *args:
-    {{python}} -m pytest -q -n 4 --dist worksteal aufgaben/pruefung {{args}}
+    {{python}} -m pytest -q -n {{env("PRUEF_PROZESSE", "2")}} --dist worksteal aufgaben/pruefung {{args}}
 
 # Druckfassungen nach dist/ bauen (braucht pandoc und pdflatex)
 pdf *baende:
