@@ -173,7 +173,7 @@ Ebenso möglich: Der Graph C von $f'$ ist symmetrisch bezüglich des Koordinaten
 
 ### Aufgabe 9: Aussagen beurteilen (6 BE, ohne Hilfsmittel)
 
-**a)** $f'$ ist ganzrational vom Grad drei. Hat $f'$ bei $x_0$ ein lokales Maximum, so steigt $f'$ unmittelbar links von $x_0$ und fällt unmittelbar rechts davon. Also wechselt $f''$ bei $x_0$ das Vorzeichen von plus nach minus. Der Graph von $f$ geht dort von einer Linkskrümmung in eine Rechtskrümmung über, und $x_0$ ist eine Wendestelle.
+**a)** $f'$ ist ganzrational vom Grad drei, also nirgends auf einem Intervall konstant. Hat $f'$ bei $x_0$ ein lokales Maximum, so steigt $f'$ unmittelbar links von $x_0$ und fällt unmittelbar rechts davon. Also wechselt $f''$ bei $x_0$ das Vorzeichen von plus nach minus. Der Graph von $f$ geht dort von einer Linkskrümmung in eine Rechtskrümmung über, und $x_0$ ist eine Wendestelle.
 
 **Ergebnis a):** Die Aussage ist wahr.
 

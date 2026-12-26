@@ -134,7 +134,7 @@ $$t_1 = 7 - \frac{4200 \cdot \mathrm{e}^{-3{,}5} - 100}{-1500 \cdot \mathrm{e}^{
 
 **d)** $B(7{,}59) = 4554 \cdot \mathrm{e}^{-3{,}795} \approx 102$. Das ist noch mehr als $100$. Da die Anzahl weiter fällt, wird der Wert erst danach erreicht.
 
-**Ergebnis d):** Der Wert wird in Wirklichkeit etwas später erreicht.
+**Ergebnis d):** Der Wert wird im Modell etwas später erreicht.
 
 **Typischer Fehler:** In c) wird $B(7)$ statt $B(7) - 100$ in den Zähler gesetzt. Damit sucht man eine Nullstelle von $B$, und die gibt es für $t > 0$ nicht.
 

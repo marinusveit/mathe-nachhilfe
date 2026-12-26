@@ -58,7 +58,7 @@ Die Anzahl der Personen auf einem Straßenfest wird für $0 \leq t \leq 10$ mode
 
 **c)** Bestimmen Sie für diesen Zeitpunkt einen Näherungswert, indem Sie den ersten Schritt des Newton-Verfahrens mit dem Startwert $7$ durchführen. Runden Sie ihn auf zwei Dezimalen. *(3 BE)*
 
-**d)** Entscheiden Sie durch Einsetzen des Näherungswerts aus c), ob der Wert $100$ in Wirklichkeit früher oder später erreicht wird. *(1 BE)*
+**d)** Entscheiden Sie durch Einsetzen des Näherungswerts aus c), ob der Wert $100$ im Modell früher oder später erreicht wird. *(1 BE)*
 
 ### Aufgabe 7: Näherung für eine Extremstelle (7 BE, mit Hilfsmitteln)
 
@@ -74,7 +74,7 @@ Für $a > 0$ ist die Funktion $f_a$ mit $f_a(x) = x^2 - a$ gegeben. Ihre positiv
 
 **a)** Zeigen Sie, dass ein Schritt des Newton-Verfahrens mit dem Startwert $x_0 > 0$ den Wert $x_1 = \frac{1}{2} \cdot \left(x_0 + \frac{a}{x_0}\right)$ liefert. *(3 BE)*
 
-**b)** Berechnen Sie damit einen Näherungswert für $\sqrt{10}$ als Bruch. Verwenden Sie den Startwert $3$. *(1 BE)*
+**b)** Berechnen Sie damit einen Näherungswert für $\sqrt{10}$ als Bruch. Führen Sie dazu einen Schritt mit dem Startwert $3$ durch. *(1 BE)*
 
 **c)** Weisen Sie ohne Taschenrechner nach, dass der Näherungswert aus b) größer als $\sqrt{10}$ ist. *(2 BE)*
 
