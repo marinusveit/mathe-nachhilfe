@@ -42,10 +42,14 @@ $f$ hat Wendepunkt $W(2 \mid 3)$, gesucht: Wendepunkt von $h(x) = f(2x) - 1$
 ## Schritt-für-Schritt: Transformation beschreiben
 
 1. Vergleiche $g(x)$ mit $f(x)$ — identifiziere $a$, $b$, $c$, $d$
-2. Beschreibe jede Änderung einzeln, Reihenfolge beachten:
-   - Erst $x$-Transformationen (innen), dann $y$-Transformationen (außen)
+2. $x$-Richtung (innen). Die Reihenfolge hängt davon ab, wie der Term dasteht:
+   - $f(bx + c)$: **erst verschieben** um $c$ nach links, **dann stauchen** mit dem Faktor $\tfrac{1}{b}$
+   - $f(b \cdot (x - e))$: **erst stauchen** mit dem Faktor $\tfrac{1}{b}$, **dann verschieben** um $e$ nach rechts
+3. $y$-Richtung (außen): **erst strecken** mit dem Faktor $a$, **dann verschieben** um $d$
+
+**Beispiel:** $f(2x - 6) = f(2 \cdot (x - 3))$. Beide Wege führen zum selben Graphen: um $6$ nach rechts und dann stauchen, oder stauchen und dann um $3$ nach rechts. Probe mit dem Punkt $x_0 = 4$: $\tfrac{4 + 6}{2} = 5$ und $\tfrac{4}{2} + 3 = 5$.
 
 ## Häufige Fehler
 - $f(x - 3)$ verschiebt nach RECHTS, nicht links (Vorzeichen-Falle)
 - $f(2x)$ staucht um Faktor $\tfrac{1}{2}$, nicht streckt um $2$
-- Reihenfolge bei Kombination: $f(2(x - 1)) \neq f(2x - 1)$ — erst verschieben, dann stauchen, oder umgekehrt formulieren
+- Reihenfolge bei Kombination: $f(2(x - 1)) = f(2x - 2)$, nicht $f(2x - 1)$. Wer zuerst staucht, muss die $2$ vorher ausklammern.
