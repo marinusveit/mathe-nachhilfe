@@ -424,7 +424,7 @@ Für $q \to p$: **Tangentensteigung $f'(p)$**.
 
 Aufgaben vom Typ „welche Steigungen sind möglich?" → $m(q)$ als Funktion von $q$ untersuchen, Wertebereich bestimmen.
 
-> Falle: Grenzwert wird meist **nicht angenommen** → runde Klammer, nicht eckig.
+> Falle: Grenzwert wird meist **nicht angenommen** → offene Klammer, z.B. $]0;1[$. Ausnahme: Die Tangente trifft den Graphen noch einmal.
 
 → [Rezept 10: Sekanten/Tangenten Vergleich](../rezepte/10_sekanten_tangenten_vergleich.md)
 

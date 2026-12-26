@@ -17,9 +17,9 @@
 4. **Monotonie** prüfen: füllt $f$ das Intervall zwischen Min und Max **lückenlos**?
    - Ja (stetig + Zwischenwertsatz) → Wertebereich ist ein zusammenhängendes Intervall
    - Nein (z.B. Definitionslücke) → Wertebereich aus Teilintervallen zusammensetzen
-5. **Intervall angeben** — auf offene vs. geschlossene Klammer achten:
-   - **eckig** $[a;b]$: Wert wird **angenommen** (Extremum an einer konkreten Stelle)
-   - **rund** $]a;b[$: Wert wird nur **asymptotisch** erreicht (Grenzwert, aber nie gleich)
+5. **Intervall angeben** — auf die Richtung der eckigen Klammern achten:
+   - **geschlossen** $[a;b]$, Klammern nach innen: Die Grenze wird **angenommen** (Extremum an einer konkreten Stelle)
+   - **offen** $]a;b[$, Klammern nach außen: Die Grenze wird **nicht angenommen** (z.B. nur Grenzwert)
 
 ## Schritt-für-Schritt: Standardfunktion mit bekanntem Bild
 
@@ -46,23 +46,23 @@ Wenn $f$ eine der Grundfunktionen ist, den Wertebereich direkt aus der Tabelle a
 ### Beispiel: $g(x) = e^{-x^2}$
 - Innere Funktion $f(x) = -x^2$ hat Wertebereich $W_f = \mathopen{]}-\infty;\,0]$ (Max bei $x=0$)
 - Äußere Funktion $e^{\cdot}$ ist streng steigend, also:
-  - $-\infty \to e^{-\infty} = 0$ (nicht angenommen → rund)
-  - $0 \to e^{0} = 1$ (angenommen → eckig)
+  - Für $u \to -\infty$ gilt $e^u \to 0$ (nicht angenommen → offen)
+  - Für $u = 0$ ist $e^0 = 1$ (angenommen → geschlossen)
 - $W_g = \mathopen{]}0;\,1]$
 
 ## Schritt-für-Schritt: aus Graph ablesen
 
 1. $y$-Achse entlangfahren: tiefster erreichter Wert bis höchster
 2. Lücken markieren (Polstellen, ausgenommene Werte)
-3. Offene Enden (Pfeile, Asymptoten) → runde Klammern
+3. Offene Enden (Pfeile, Asymptoten) → offene Klammern (nach außen)
 
 ## Häufige Fehler
 
 - Wertebereich als $\mathbb{R}$ angegeben, obwohl $f$ nach oben/unten **beschränkt** ist
-- **Grenzwert** als „angenommener" Wert behandelt → eckige statt runder Klammer (Klassiker bei $e^x$, $\ln$, Asymptoten)
+- **Grenzwert** als „angenommener" Wert behandelt → geschlossene statt offener Klammer (Klassiker bei $e^x$, $\ln$, Asymptoten)
 - $e^x > 0$ übersehen: Wertebereich ist $\mathopen{]}0;\infty\mathclose{[}$, **nicht** $[0;\infty[$
 - Verkettung direkt geraten, statt erst inneren, dann äußeren Wertebereich zu bilden
-- Definitionslücke vergessen → an der Polstelle fehlt evtl. ein $y$-Wert
+- Definitionslücke vergessen → an einer hebbaren Lücke (Loch) fehlt evtl. ein $y$-Wert
 - Bei fallender äußerer Funktion die Intervallgrenzen nicht getauscht
 
 ## Operatoren-Hinweis
