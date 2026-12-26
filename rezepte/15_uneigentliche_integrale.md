@@ -28,12 +28,14 @@ $$\int_a^{\infty} f(x)\,dx = \lim_{b \to \infty} \int_a^b f(x)\,dx$$
 | $\int_1^{\infty} \dfrac{1}{x^2}\,dx$ | **$1$** (konvergent) | $F(x) = -\dfrac{1}{x} \;\Rightarrow\; \lim\bigl(-\tfrac{1}{b} + 1\bigr) = 1$ |
 | $\int_1^{\infty} \dfrac{1}{x}\,dx$ | **divergent** | $F(x) = \ln x \;\Rightarrow\; \lim \ln(b) = \infty$ |
 | $\int_0^{\infty} e^{-x}\,dx$ | **$1$** (konvergent) | $F(x) = -e^{-x} \;\Rightarrow\; \lim\bigl(-e^{-b} + 1\bigr) = 1$ |
-| $\int_1^{\infty} \dfrac{1}{x^p}\,dx$ | konvergent $\iff p > 1$ | Merkregel! |
+| $\int_1^{\infty} \dfrac{1}{x^p}\,dx$ | konvergent $\iff p > 1$ | Merkregel für die Grenze $\infty$ |
 
-### Merkregel für $\dfrac{1}{x^p}$
+### Merkregel für $\dfrac{1}{x^p}$ bei der Grenze $\infty$
 
 - $p > 1$: konvergiert (Funktion fällt „schnell genug")
-- $p \leq 1$: divergiert (Funktion fällt „zu langsam")
+- $p \leq 1$: divergiert (Funktion fällt „zu langsam" oder gar nicht)
+
+**Achtung:** An der Polstelle $0$ ist es umgekehrt. $\int_0^1 \tfrac{1}{x^p}\,dx$ konvergiert für $0 < p < 1$ und divergiert für $p \geq 1$, siehe Beispiel zu Typ 2 mit $p = \tfrac{1}{2}$.
 
 ## Typ 2: Integrand hat Polstelle
 
