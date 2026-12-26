@@ -78,7 +78,9 @@ $$f'(x) = 0{,}25 \cdot \frac{2(6-x) - (x+6)}{2\sqrt{6-x}} = 0{,}25 \cdot \frac{6
 
 $$\bigl[f(g(h(x)))\bigr]' = f'(g(h(x))) \cdot g'(h(x)) \cdot h'(x)$$
 
-**Drei Ableitungen multipliziert!** Häufig bei Graphentransformationen wie $h(x) = g(2x) - 1$ für die zweite Ableitung.
+**Drei Ableitungen multipliziert!** Nötig, wenn die innere Funktion selbst wieder eine Verkettung ist.
+
+**Nicht verwechseln:** $h(x) = g(2x) - 1$ ist nur einfach verkettet. Hier gilt $h'(x) = 2 \cdot g'(2x)$ und $h''(x) = 4 \cdot g''(2x)$, der Faktor $2$ kommt bei jedem Ableiten einmal dazu.
 
 **Beispiel:** $g(x) = \ln\!\bigl(\sqrt{x^2 + 1}\bigr)$
 
