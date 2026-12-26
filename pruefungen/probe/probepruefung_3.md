@@ -72,7 +72,7 @@ Ein erhitztes Werkstück aus Metall kühlt in einer Werkhalle ab. Seine Temperat
 
 **g)** Geben Sie die Temperatur zu Beobachtungsbeginn und die Temperatur der Werkhalle an. *(2 BE)*
 
-**h)** Berechnen Sie auf Minuten genau, wann das Werkstück auf $50$ Grad Celsius abgekühlt ist. *(2 BE)*
+**h)** Berechnen Sie, wann das Werkstück auf $50$ Grad Celsius abgekühlt ist. Runden Sie auf ganze Minuten. *(2 BE)*
 
 **i)** Berechnen Sie die durchschnittliche Temperatur des Werkstücks in den ersten zehn Minuten auf eine Dezimale genau. *(4 BE)*
 
