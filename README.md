@@ -55,7 +55,7 @@ manim -pqh sitzung_XX/manim/scene.py ClassName
 ### Übungssätze prüfen und drucken
 ```bash
 just verify    # rechnet alle Aufgaben nach
-just pdf       # Druckfassungen nach dist/ (braucht pandoc und lualatex)
+just pdf       # Druckfassungen nach dist/ (braucht pandoc und pdflatex)
 just bilder    # Abbildungen neu zeichnen
 ```
 Die Rezepte holen ihre Python-Pakete über `uv`, die virtuelle Umgebung ist dafür nicht nötig.

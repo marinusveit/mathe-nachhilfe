@@ -16,7 +16,7 @@ Als sicher gilt eine Stufe, wenn mindestens 80 Prozent der BE ohne Blick in Reze
 Alle Sätze komplett: etwa 60 Stunden Rechenzeit, dazu Lesen und Vergleichen. Das sind 9 bis 11 Stunden pro Woche. Wer weniger Zeit hat, überspringt Stufe 1 bei Themen, die schon sicher sind (spart bis zu 18 Stunden).
 
 | Woche | Thema | Rezepte | Übungssätze |
-|---|---|---|---|
+|----|---------------|-------|--------------------|
 | 1 | Ableiten und Umformen | [16](rezepte/16_kettenregel_verschachtelt.md), [17](rezepte/17_termumformung_analysis.md), [05](rezepte/05_verkettung_definitionsbereich.md) | [16](aufgaben/16_kettenregel_verschachtelt.md), [17](aufgaben/17_termumformung_analysis.md), [05](aufgaben/05_verkettung_definitionsbereich.md) |
 | 2 | Kurvendiskussion, Tangenten, Graphen lesen | [01](rezepte/01_kurvendiskussion.md), [02](rezepte/02_tangente_normale.md), [03](rezepte/03_graphen_zuordnen.md) | [01](aufgaben/01_kurvendiskussion.md), [02](aufgaben/02_tangente_normale.md), [03](aufgaben/03_graphen_zuordnen.md) |
 | 3 | Transformationen, Wertebereich, Umkehrfunktion | [04](rezepte/04_graphentransformationen.md), [18](rezepte/18_wertebereich.md), [13](rezepte/13_umkehrfunktion.md) | [04](aufgaben/04_graphentransformationen.md), [18](aufgaben/18_wertebereich.md), [13](aufgaben/13_umkehrfunktion.md) |
@@ -31,7 +31,7 @@ Alle Sätze komplett: etwa 60 Stunden Rechenzeit, dazu Lesen und Vergleichen. Da
 Hier wird Stufe 2 aller Sätze gerechnet: etwa 29 Stunden, dazu drei Probeprüfungen. Das sind etwa 10 Stunden pro Woche. Stufe 1 dient nur als Rückfallebene: Gelingt die erste Aufgabe der Stufe 2 nicht, zuerst Stufe 1 dieses Satzes rechnen. Stufe 3 kommt nur bei Themen dran, in denen Stufe 2 sicher sitzt.
 
 | Woche | Übungssätze, jeweils Stufe 2 | Abschluss der Woche |
-|---|---|---|
+|----|-----------------|-------------------------|
 | 1 | [16](aufgaben/16_kettenregel_verschachtelt.md), [17](aufgaben/17_termumformung_analysis.md), [05](aufgaben/05_verkettung_definitionsbereich.md), [01](aufgaben/01_kurvendiskussion.md), [02](aufgaben/02_tangente_normale.md) | Fehlerliste anlegen, falsche Aufgaben wiederholen |
 | 2 | [03](aufgaben/03_graphen_zuordnen.md), [04](aufgaben/04_graphentransformationen.md), [18](aufgaben/18_wertebereich.md), [13](aufgaben/13_umkehrfunktion.md), [09](aufgaben/09_grenzwerte.md), [12](aufgaben/12_gebrochen_rational.md) | je eine Aufgabe aus Stufe 3 von Satz 03 und Satz 12 |
 | 3 | [08](aufgaben/08_integrale_flaeche.md), [11](aufgaben/11_sachkontext_integral.md), [14](aufgaben/14_rotationsvolumen.md), [15](aufgaben/15_uneigentliche_integrale.md), [06](aufgaben/06_funktionenschar.md) | [Probeprüfung 1](pruefungen/probe/probepruefung_1.md) |
@@ -44,7 +44,7 @@ Hier wird Stufe 2 aller Sätze gerechnet: etwa 29 Stunden, dazu drei Probeprüfu
 - Jeden verlorenen Punkt einem Rezept zuordnen. Die beiden Rezepte mit den meisten Verlusten kommen als Nächstes dran.
 
 | Probeprüfung | Rezepte in Teil A | Rezepte in Teil B |
-|---|---|---|
+|--------|-------------|-------------------------|
 | 1 | 05, 02, 06, 08, 14 | 01, 08, 15, 11, 06 und ein Schritt Newton-Verfahren |
 | 2 | 12, 08, 13, 02, 06 | 05, 17, 01, 09, 08, 14, 04, 18, 11 |
 | 3 | 03, 08, 10 | 01, 09, 02, 08, 11, 16 |

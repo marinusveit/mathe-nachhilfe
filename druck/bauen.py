@@ -1,4 +1,4 @@
-"""Baut die Druckfassungen nach dist/ (pandoc und lualatex). Aufruf: python druck/bauen.py [Name ...]"""
+"""Baut die Druckfassungen nach dist/ (pandoc und pdflatex). Aufruf: python druck/bauen.py [Name ...]"""
 import re
 import subprocess
 import sys
@@ -37,8 +37,11 @@ def kasten(text: str, anfang: str, umgebung: str) -> str:
 
 def fuer_druck(pfad: Path) -> str:
     text = pfad.read_text(encoding="utf-8")
-    text = re.sub(r"(?<!!)\[([^\]]+)\]\((?!https?:)[^)]*\)", r"\1", text)
+    bilder = text.count("![")
+    text = re.sub(r"(?<!!)\[([^\[\]\n]+)\]\((?!https?:)[^)]*\)", r"\1", text)
     text = re.sub(r"(!\[[^\]]*\]\()([^)]+)", lambda m: m.group(1) + str((pfad.parent / m.group(2)).resolve()), text)
+    if len(re.findall(r"!\[[^\]]*\]\(/[^)]+\)", text)) != bilder:
+        raise SystemExit(f"{pfad}: Abbildung beim Umwandeln verloren")
     text = re.sub(r"\s*\*\((\d+) BE\)\*", r"`\\be{\1}`{=latex}", text)
     text = text.replace(r"]-\infty", r"]{-\infty}")  # sonst setzt TeX das Minus als Rechenzeichen
     text = kasten(kasten(text, "Ergebnis", "ergebnis"), "Typischer Fehler", "fehler")
@@ -57,7 +60,7 @@ def bauen(name: str) -> None:
         kopf = Path(tmp) / "kopf.tex"
         kopf.write_text((WURZEL / "druck/kopf.tex").read_text(encoding="utf-8") + f"\n\\newcommand{{\\drucktitel}}{{{titel}}}\n", encoding="utf-8")
         aufruf = ["pandoc", str(quelle), "-f", "markdown-implicit_figures-fancy_lists+lists_without_preceding_blankline", "-s", "-o", str(ZIEL / f"{name}.pdf"),
-                  "--pdf-engine=lualatex", "--top-level-division=chapter", "-H", str(kopf), "-V", "documentclass=scrreprt",
+                  "--pdf-engine=pdflatex", "--top-level-division=chapter", "-H", str(kopf), "-V", "documentclass=scrreprt",
                   "-V", "classoption=oneside", "-V", "papersize=a4", "-V", "fontsize=11pt", "-V", "lang=de",
                   "-V", "geometry:top=22mm,bottom=20mm,left=22mm,right=20mm", "-V", "colorlinks=false"]
         if len(dateien) > 1:

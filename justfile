@@ -4,7 +4,7 @@ python := "uv run --no-project --with-requirements aufgaben/pruefung/requirement
 verify *args:
     {{python}} -m pytest -q aufgaben/pruefung {{args}}
 
-# Druckfassungen nach dist/ bauen (braucht pandoc und lualatex)
+# Druckfassungen nach dist/ bauen (braucht pandoc und pdflatex)
 pdf *baende:
     {{python}} druck/bauen.py {{baende}}
 
