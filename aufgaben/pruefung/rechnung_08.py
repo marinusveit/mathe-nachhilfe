@@ -265,8 +265,11 @@ def _():
 def _():
     blatt.enthaelt("10", "definiert und stetig", "$a < b$")
     blatt.enthaelt("10b", r"$\int_a^b f(x)\,\mathrm{d}x = \int_a^b g(x)\,\mathrm{d}x$", "mindestens einen gemeinsamen Punkt")
-    # d = f - g ist stetig mit Integral null, D(x) = Integral von a bis x über d hat D(a) = D(b) = 0;
-    # nach dem Satz von Rolle hat D' = d eine Nullstelle in ]a;b[. Probe an einer kubischen Schar:
+    # Mittelwertsatz: D(x) = Integral von a bis x über d = f - g ist differenzierbar mit D(a) = D(b) = 0,
+    # also gibt es s in ]a;b[ mit d(s) = D'(s) = (D(b) - D(a)) / (b - a) = 0. Zuerst die Voraussetzung,
+    # dann die Existenz an einer Schar kubischer Differenzen, die kein Beweis ist.
+    stamm = sp.Function("D")
+    assert ((stamm(b) - stamm(a)) / (b - a)).subs({stamm(b): 0, stamm(a): 0}) == 0
     for p, q_ in ((1, 0), (-3, 2), (0, 5)):
         d = x**3 + p * x**2 + q_ * x
         d -= integral(d, 0, 2) / 2

@@ -253,9 +253,13 @@ def _():
 @blatt("9a")
 def _():
     blatt.enthaelt("9a", "vierten Grades", "lokales Maximum", "Wendestelle")
-    # f'' ist ein Polynom dritten Grades und wechselt an einer Maximalstelle von f' das Vorzeichen
-    f = sp.integrate(K["1_f'"], x)
-    assert {p[0] for p in hochpunkte(f.diff(x))} <= {p[0] for p in wendepunkte(f)} and hochpunkte(f.diff(x))
+    # f'' ist quadratisch mit Nullstelle x_0, also f'' = a (x - x_0)(x - s) mit a != 0. Für s = x_0 hätte f' dort
+    # kein Maximum (kein Vorzeichenwechsel von f''), also s != x_0 und f'''(x_0) = a (x_0 - s) != 0: Wendestelle.
+    x0, s_ = sym("x0"), sym("s")
+    zweite = a * (x - x0) * (x - s_)
+    assert sp.expand(zweite.diff(x).subs(x, x0) - a * (x0 - s_)) == 0
+    doppelt = zweite.subs(s_, x0)
+    assert sp.expand(doppelt - a * (x - x0)**2) == 0  # wechselt das Vorzeichen nie
     return Aussage(True)
 
 

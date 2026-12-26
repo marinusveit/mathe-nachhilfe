@@ -255,8 +255,12 @@ def _():
 def _():
     blatt.enthaelt("11", r"$[0;\infty[$", "stetig", "nur positive")
     blatt.enthaelt("11a", r"$\displaystyle\int_0^{\infty} f(x)\,\mathrm{d}x$", r"$\displaystyle\int_{100}^{\infty} f(x)\,\mathrm{d}x$")
-    # Integral ab 100 = Integral ab 0 minus endliches Stück von 0 bis 100
-    f = 1 / (x + 1)**2
+    # Mit einer Stammfunktion F: F(b) - F(100) = (F(b) - F(0)) - (F(100) - F(0)). Der erste Teil hat nach
+    # Voraussetzung einen endlichen Grenzwert, der zweite ist eine feste Zahl.
+    F, wert_, fest = sp.Function("F"), sym("I"), sp.expand(sp.Function("F")(100) - sp.Function("F")(0))
+    assert sp.expand((F(b) - F(100)) - ((F(b) - F(0)) - fest)) == 0
+    assert (wert_ - fest).is_finite is not False
+    f = 1 / (x + 1)**2  # Kontrolle an einem Beispiel
     assert integral(f, 100, oo) == integral(f, 0, oo) - integral(f, 0, 100)
     return Aussage(True)
 

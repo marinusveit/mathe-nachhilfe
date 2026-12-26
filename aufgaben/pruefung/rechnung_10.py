@@ -292,8 +292,12 @@ def _():
 @blatt("11b")
 def _():
     blatt.enthaelt("11b", "streng monoton steigend", "nur den Punkt $P$")
-    # d(x) = f(x) - Tangente: d' = f'(x) - f'(p) ist links von p negativ und rechts positiv, also d > 0 sonst
-    for f in (x**2, exp(x), x**4 + x):
+    # d(x) = f(x) - Tangente: d(p) = 0 und d'(x) = f'(x) - f'(p), links von p negativ und rechts positiv,
+    # weil f' streng monoton steigt. Also ist d(p) = 0 das einzige Minimum. Die Formel für d' allgemein:
+    f, p = sp.Function("f"), sym("p")
+    d = f(x) - (f(x).diff(x).subs(x, p) * (x - p) + f(p))
+    assert d.subs(x, p).doit() == 0 and sp.simplify(d.diff(x) - (f(x).diff(x) - f(x).diff(x).subs(x, p))) == 0
+    for f in (x**2, exp(x), x**4 + x):  # Kontrolle an Beispielen
         d = f - tangente(f, 1)
         assert all(float(d.subs(x, 1 + w)) > 0 for w in (-3, -1, R(-1, 9), R(1, 9), 1, 3))
     return Aussage(True)

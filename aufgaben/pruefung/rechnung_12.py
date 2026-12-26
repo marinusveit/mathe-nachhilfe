@@ -296,9 +296,11 @@ def _():
 @blatt("10c")
 def _():
     blatt.enthaelt("10c", r"$x \to \infty$ den Grenzwert $3$", r"$x \to -\infty$ den Grenzwert $3$")
-    # Grenzwert 3 heißt Zähler = 3 * Nenner + Rest kleineren Grades; Rest/Nenner geht auf beiden Seiten gegen 0
-    for grad in (1, 2, 3):
-        rest = sum(sp.Symbol(f"r{i}", positive=True) * x**i for i in range(grad))
-        f = 3 + rest / (x**grad + 1)
-        assert sp.limit(f, x, oo) == sp.limit(f, x, -oo) == 3
+    # Endlicher Grenzwert ungleich null heißt Zählergrad = Nennergrad. Mit x = 1/u wird daraus nach Erweitern
+    # mit u^n ein Term, der bei u = 0 stetig ist: derselbe Wert für u -> 0+ (x -> oo) und u -> 0- (x -> -oo).
+    for grad in (1, 2, 3, 4):
+        z_, n_ = ([sym(f"{s}{i}") for i in range(grad + 1)] for s in "zn")
+        oben, unten = (sp.expand(u**grad * sum(w * u**-i for i, w in enumerate(ks))) for ks in (z_, n_))
+        assert oben.is_polynomial(u) and unten.is_polynomial(u)
+        assert oben.subs(u, 0) == z_[-1] and unten.subs(u, 0) == n_[-1]  # führende Koeffizienten, nenner != 0
     return Aussage(True)

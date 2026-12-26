@@ -249,8 +249,11 @@ def _():
 @blatt("11c")
 def _():
     blatt.enthaelt("11c", r"$f(x) \to 0$ für $x \to \infty$", r"$-5 \leq g(x) \leq 5$", "$x > 0$", r"$f(x) \cdot g(x) \to 0$")
-    # |f g| <= 5 |f|, und 5 |f| geht gegen 0 (Einschließung)
-    schranke, eps = sp.symbols("schranke eps", positive=True)
-    assert sp.limit(5 * eps, eps, 0) == 0
-    assert grenzwert(5 * sin(x) / x, oo) == 0
+    # Definition des Grenzwerts: Ist |f| < eps/5 und |g| <= 5, so ist |f g| < eps, für jedes eps > 0.
+    eps, schranke = sp.symbols("eps schranke", positive=True)
+    (grenze,) = werte(r"-5 \leq g \leq 5")
+    (teil,) = grenze.teile
+    assert teil.rechts == -teil.links == 5
+    delta = sp.solve(sp.Eq(teil.rechts * schranke, eps), schranke)
+    assert delta == [eps / 5] and delta[0].is_positive
     return Aussage(True)
