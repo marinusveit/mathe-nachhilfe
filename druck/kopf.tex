@@ -1,0 +1,23 @@
+\usepackage[most]{tcolorbox}
+\usepackage{fancyhdr,needspace,booktabs,float}
+\usepackage{etoolbox}
+\floatplacement{figure}{H}
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{5pt plus 1pt}
+\setlength{\headheight}{15pt}
+\allowdisplaybreaks
+\newtcolorbox{ergebnis}{colback=black!5,colframe=black!55,boxrule=0.5pt,arc=1.5pt,left=6pt,right=6pt,top=3pt,bottom=3pt,before skip=5pt,after skip=9pt}
+\newtcolorbox{fehler}{enhanced,breakable,colback=white,colframe=white,boxrule=0pt,borderline west={2pt}{0pt}{black!55},arc=0pt,left=8pt,right=0pt,top=2pt,bottom=2pt,before skip=6pt,after skip=10pt}
+\newcommand{\be}[1]{{\unskip\nobreak\hfill\penalty50\hskip1em\null\nobreak\hfill\mbox{\textit{(#1 BE)}}\parfillskip=0pt\finalhyphendemerits=0\par}}
+\pagestyle{fancy}
+\fancyhf{}
+\renewcommand{\chaptermark}[1]{\markboth{#1}{}}
+\fancyhead[L]{\small\nouppercase{\leftmark}}
+\fancyhead[R]{\small\drucktitel}
+\fancyfoot[C]{\small\thepage}
+\fancypagestyle{plain}{\fancyhf{}\fancyfoot[C]{\small\thepage}\renewcommand{\headrulewidth}{0pt}}
+\RedeclareSectionCommand[beforeskip=0pt,afterskip=8pt]{chapter}
+\RedeclareSectionCommand[beforeskip=14pt,afterskip=5pt]{section}
+\RedeclareSectionCommand[beforeskip=12pt,afterskip=3pt]{subsection}
+\preto\section{\needspace{10\baselineskip}}
+\preto\subsection{\needspace{6\baselineskip}}
