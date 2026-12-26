@@ -108,7 +108,7 @@ Das ist der angegebene Term.
 
 **Ergebnis b):** Produktregel, Kettenregel und Zusammenfassen auf dem gemeinsamen Nenner liefern den angegebenen Term.
 
-**Typischer Fehler:** Nach der Produktregel steht sofort der angegebene Term da. Das Erweitern auf den gemeinsamen Nenner ist aber der Kern des Nachweises. Wer vom Ziel aus rückwärts rechnet oder Zahlen einsetzt, hat eine Kontrolle, aber keinen Nachweis.
+**Typischer Fehler:** Nach dem Ergebnis der Produktregel wird sofort der angegebene Term hingeschrieben, das Erweitern auf den gemeinsamen Nenner fehlt. Genau dieser Schritt ist der Kern des Nachweises. Wer nur Zahlen einsetzt, hat eine Kontrolle, aber keinen Nachweis.
 
 ### Aufgabe 7: Schülerlösung zu „Begründen Sie" (4 BE, ohne Hilfsmittel)
 

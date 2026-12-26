@@ -4,9 +4,9 @@
 
 ## Wichtig: Kein "Grundkurs" in Bayern
 
-Bayern verwendet **nicht** das Leistungskurs/Grundkurs-System. Stattdessen gibt es **erhöhtes (eA)** und **grundlegendes Anforderungsniveau (gA)**. Die schriftliche Mathe-Abiturprüfung findet **immer auf erhöhtem Niveau (eA)** statt -- alle Schüler schreiben dieselbe Klausur.
+Bayern verwendet **nicht** das Leistungskurs/Grundkurs-System. Stattdessen gibt es **erhöhtes (eA)** und **grundlegendes Anforderungsniveau (gA)**. Die schriftliche Mathe-Abiturprüfung findet **immer auf erhöhtem Niveau (eA)** statt -- es gibt also keine leichtere gA-Klausur.
 
-**Neu im G9:** Mathematik kann auch im Kolloquium (mündlich, ebenfalls eA) geprüft werden, falls in Deutsch und im Leistungsfach die schriftliche Prüfung gewählt wird. In Sonderfällen (zwei Naturwissenschaften oder Naturwissenschaft und Informatik als Prüfungsfächer) ist Mathematik als Prüfungsfach ersetzbar.
+**Neu im G9:** Mathematik kann auch im Kolloquium (mündlich, ebenfalls eA) geprüft werden, falls in Deutsch und im Leistungsfach die schriftliche Prüfung gewählt wird. In Sonderfällen ist Mathematik als Prüfungsfach ersetzbar: Dafür müssen zwei Naturwissenschaften oder eine Naturwissenschaft und Informatik Prüfungsfächer sein, eines davon als Leistungsfach, und Deutsch sowie das Leistungsfach müssen schriftlich geprüft werden.
 
 ## Prüfungstermin
 
@@ -28,7 +28,7 @@ Bayern verwendet **nicht** das Leistungskurs/Grundkurs-System. Stattdessen gibt 
 | **Wahlteil** (6 Aufgaben, 2 pro Gebiet -- davon 2 bearbeiten) | | 10 BE |
 | **Summe** | | **30 BE** |
 
-**Keine Hilfsmittel** erlaubt. Beide Prüfungsteile liegen von Beginn an vor. Den Abgabezeitpunkt von Teil A wählt jeder Prüfling selbst, spätestens nach 110 Minuten; erst danach gibt es die Hilfsmittel für Teil B. Jede Aufgabe hat 5 BE. Pflichtaufgaben erreichen Anforderungsbereich I und II, jede Wahlaufgabe in mindestens einer Teilaufgabe auch III. Die zwei Wahlaufgaben sind frei aus allen sechs wählbar, also auch zweimal Analysis.
+**Keine Hilfsmittel** erlaubt, ausgenommen ein zugelassenes Rechtschreibwörterbuch Deutsch. Beide Prüfungsteile liegen von Beginn an vor. Den Abgabezeitpunkt von Teil A wählt jeder Prüfling selbst, spätestens nach 110 Minuten; erst danach gibt es die Hilfsmittel für Teil B. Jede Aufgabe hat 5 BE. Pflichtaufgaben erreichen Anforderungsbereich I und II, jede Wahlaufgabe in mindestens einer Teilaufgabe auch III. Die zwei Wahlaufgaben sind frei aus allen sechs wählbar, also auch zweimal Analysis.
 
 ### Teil B -- Mit Hilfsmitteln (restliche Zeit, mindestens 190 Min, 70 BE)
 
@@ -62,7 +62,7 @@ Hilfsmittel: Formeldokument, zugelassene Formelsammlung, stochastische Tabellen 
 
 | Teil | Hilfsmittel |
 |---|---|
-| **A** | Keine |
+| **A** | Keine (nur Rechtschreibwörterbuch Deutsch) |
 | **B** | Formeldokument (IQB), zugelassene Formelsammlung, stochastische Tabellen (nur 2026 und 2027), WTR oder MMS |
 
 **WTR** = Wissenschaftlicher Taschenrechner. **MMS** = Modulares Mathematiksystem (ehem. CAS). Die Schule entscheidet die Variante.
@@ -81,7 +81,7 @@ Hilfsmittel: Formeldokument, zugelassene Formelsammlung, stochastische Tabellen 
 - Funktionenscharen mit Parametern
 - Stammfunktionen ganzrationaler Funktionen
 - **e-Funktion**: Ableitung, Produktregel, Kettenregel
-- Grenzwerte $x^n / e^x \to 0$ und $x^n \cdot e^x \to 0$
+- Grenzwerte $x^n / e^x \to 0$ für $x \to +\infty$ und $x^n \cdot e^x \to 0$ für $x \to -\infty$
 - Exponentialgleichungen mit ln lösen
 - Wachstums-/Abklingprozesse modellieren
 - **sin/cos**: $\sin' = \cos$, $\cos' = -\sin$
@@ -182,7 +182,7 @@ Ausgewertet wurden alle verfügbaren Prüfungen: Bayern-Abitur 2020--2025 (je Te
 | Teil A Struktur | Aufgaben ohne Wahl | **Pflicht (20 BE) + Wahl (10 BE)** |
 | Teil B | 80 BE | **70 BE** |
 | Formelhilfe | Merkhilfe (Bayern) | **IQB-Formeldokument** (bundesweit) |
-| Wahlmöglichkeit | Mathe immer schriftlich | **Deutsch ODER Mathe schriftlich** |
+| Wahlmöglichkeit | Mathe immer schriftlich | **Deutsch oder Mathe oder beide schriftlich** |
 
 ### Themen, die im G9 sichtbarer oder neu sind
 

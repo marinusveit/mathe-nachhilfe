@@ -113,7 +113,7 @@ Von $3$ bis $6$ liegt ein Dreieck unterhalb der $x$-Achse mit der Grundseite $3$
 
 **b)** Es gilt $J' = f$. Für $0 \leq x < 3$ ist $f$ positiv, also steigt $J$. Für $3 < x < 6$ ist $f$ negativ, also fällt $J$. Der größte Wert wird deshalb an der Stelle $3$ angenommen.
 
-**Ergebnis b):** größter Wert $J(3) = 5$. Links davon ist $f$ positiv, rechts davon negativ.
+**Ergebnis b):** größter Wert $J(3) = 5$. Links davon ist $f$ positiv, rechts davon bis zum Rand negativ.
 
 **c)** Für $0 \leq x \leq 2$ liegt zwischen $G_f$ und der $x$-Achse ein Rechteck mit der Breite $x$ und der Höhe $2$.
 

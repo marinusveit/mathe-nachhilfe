@@ -40,7 +40,7 @@ Der Graph der in $\mathbb{R}$ definierten Funktion $f$ mit $f(x) = 4 - x^2$ und 
 
 ### Aufgabe 5: Blumenvase (10 BE, mit Hilfsmitteln)
 
-Der Innenraum einer $20\,\mathrm{cm}$ hohen Vase entsteht modellhaft durch Rotation des Graphen der Funktion $f$ mit $f(x) = 0{,}02x^2 - 0{,}4x + 5$ und $x \in [0;20]$ um die $x$-Achse. Dabei ist $x$ die Höhe über dem Innenboden und $f(x)$ der Innenradius in dieser Höhe, beides in Zentimetern.
+Die Innenwand einer $20\,\mathrm{cm}$ hohen Vase entsteht modellhaft durch Rotation des Graphen der Funktion $f$ mit $f(x) = 0{,}02x^2 - 0{,}4x + 5$ und $x \in [0;20]$ um die $x$-Achse. Dabei ist $x$ die Höhe über dem Innenboden und $f(x)$ der Innenradius in dieser Höhe, beides in Zentimetern.
 
 **a)** Bestimmen Sie die Höhe, in der die Vase innen am engsten ist, und geben Sie den zugehörigen Innendurchmesser an. *(2 BE)*
 
@@ -52,7 +52,7 @@ Der Innenraum einer $20\,\mathrm{cm}$ hohen Vase entsteht modellhaft durch Rotat
 
 ### Aufgabe 6: Müslischale (8 BE, mit Hilfsmitteln)
 
-Der Innenraum einer Schale entsteht modellhaft durch Rotation des Graphen der Funktion $f$ mit $f(x) = \frac{1}{8}x^2$ und $x \in [0;8]$ um die $y$-Achse. Eine Längeneinheit entspricht $1\,\mathrm{cm}$, die $y$-Achse zeigt senkrecht nach oben.
+Die Innenwand einer Schale entsteht modellhaft durch Rotation des Graphen der Funktion $f$ mit $f(x) = \frac{1}{8}x^2$ und $x \in [0;8]$ um die $y$-Achse. Eine Längeneinheit entspricht $1\,\mathrm{cm}$, die $y$-Achse zeigt senkrecht nach oben.
 
 **a)** Zeigen Sie, dass die Schale bei einer Füllhöhe von $h$ Zentimetern mit $0 \leq h \leq 8$ das Flüssigkeitsvolumen $V(h) = 4\pi \cdot h^2$ in Kubikzentimetern enthält. *(3 BE)*
 
@@ -88,6 +88,6 @@ Der Graph der Funktion $f$ mit $f(x) = \sqrt{r^2 - x^2}$, $x \in [-r;r]$ und $r 
 
 Die Funktionen $f$ und $g$ sind in $[a;b]$ definiert und stetig, und es gilt $f(x) > g(x) > 0$ für alle $x \in [a;b]$. Beurteilen Sie jeweils, ob die Aussage für alle solchen Funktionen wahr ist.
 
-**a)** Verdoppelt man alle Funktionswerte von $f$, so verdoppelt sich das Volumen des Körpers, der durch Rotation des Graphen um die $x$-Achse entsteht. *(2 BE)*
+**a)** Verdoppelt man alle Funktionswerte von $f$, so verdoppelt sich das Volumen des Körpers, der durch Rotation der Fläche zwischen Graph und $x$-Achse um die $x$-Achse entsteht. *(2 BE)*
 
 **b)** Rotiert das Flächenstück zwischen den Graphen von $f$ und $g$ im Intervall $[a;b]$ um die $x$-Achse, so ist das Volumen des entstehenden Körpers größer als $\pi \cdot \int_a^b (f(x) - g(x))^2\,\mathrm{d}x$. *(3 BE)*

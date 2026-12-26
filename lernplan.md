@@ -51,6 +51,6 @@ Hier wird Stufe 2 aller Sätze gerechnet: etwa 29 Stunden, dazu drei Probeprüfu
 
 Zum Newton-Verfahren (Lehrplan Jahrgangsstufe 11) gibt es noch kein eigenes Rezept, und im Formeldokument fehlt die Formel. Sie muss also auswendig sitzen: Aus einem Näherungswert $x_0$ für eine Nullstelle von $g$ entsteht der nächste durch $x_1 = x_0 - \frac{g(x_0)}{g'(x_0)}$.
 
-## Letzte Woche
+## Letzte Tage vor der Prüfung
 
-Keine neuen Themen. Jeden Tag zwei Aufgaben aus der Fehlerliste, dazu eine gemischte Aufgabe ohne Hilfsmittel. Am Tag vor der Prüfung nur noch die Zettel mit den Schritten durchsehen.
+Keine neuen Themen mehr. Jeden Tag zwei Aufgaben aus der Fehlerliste, dazu eine gemischte Aufgabe ohne Hilfsmittel. Am Tag vor der Prüfung nur noch die Zettel mit den Schritten durchsehen.

@@ -140,7 +140,7 @@ $$f'(x) = \frac{(x^2 + 3) \cdot (x^2 + 3 - 4x^2)}{(x^2 + 3)^4} = \frac{3 - 3x^2}
 
 **Ergebnis a):** $f'(x) = \frac{3 \cdot (1 - x^2)}{(x^2 + 3)^3}$
 
-**b)** Der Nenner ist immer positiv. Der Zähler ist null für $x = -1$ und für $x = 1$. Er ist positiv für $-1 < x < 1$ und sonst negativ.
+**b)** Der Nenner ist immer positiv. Der Zähler ist null für $x = -1$ und für $x = 1$. Er ist positiv für $-1 < x < 1$ und negativ für $x < -1$ und für $x > 1$.
 
 Bei $-1$ wechselt $f'$ von minus nach plus (Tiefpunkt), bei $1$ von plus nach minus (Hochpunkt).
 

@@ -58,7 +58,7 @@ Gegeben ist die Funktion $f$ mit $f(x) = \dfrac{2x + 1}{x - 1}$ und dem Definiti
 
 ### Aufgabe 6: Steigung der Umkehrfunktion (7 BE, ohne Hilfsmittel)
 
-Gegeben ist die in $\mathbb{R}$ definierte Funktion $f$ mit $f(x) = x + \mathrm{e}^x$. Ihre Umkehrfunktion wird mit $g$ bezeichnet. Ein Term von $g$ lässt sich nicht angeben und wird nicht benötigt.
+Gegeben ist die in $\mathbb{R}$ definierte Funktion $f$ mit $f(x) = x + \mathrm{e}^x$. Ihre Umkehrfunktion wird mit $g$ bezeichnet. Ein Term von $g$ wird nicht benötigt.
 
 **a)** Begründen Sie, dass $f$ umkehrbar ist. *(1 BE)*
 

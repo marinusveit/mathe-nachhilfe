@@ -136,7 +136,7 @@ Für $b \to \infty$ bleibt $\frac{6}{k}$ übrig. Die Bedingung $\frac{6}{k} = 12
 
 **Ergebnis b):** $k = \frac{1}{2}$
 
-**Typischer Fehler:** Beim Integrieren wird mit $k$ multipliziert statt durch $k$ geteilt. Probe durch Ableiten: Die Kettenregel liefert den Faktor $-k$, den die Stammfunktion ausgleichen muss. Außerdem fehlt oft der Hinweis auf $k > 0$, ohne den der Grenzwert nicht existiert.
+**Typischer Fehler:** Beim Integrieren wird mit $k$ multipliziert statt durch $k$ geteilt. Probe durch Ableiten: Die Kettenregel liefert den Faktor $-k$, den die Stammfunktion ausgleichen muss. Außerdem fehlt oft der Hinweis auf $k > 0$: Nur dann geht der Exponentialterm bei wachsender oberer Grenze gegen null.
 
 ### Aufgabe 7: Undichtes Ventil (10 BE, mit Hilfsmitteln)
 

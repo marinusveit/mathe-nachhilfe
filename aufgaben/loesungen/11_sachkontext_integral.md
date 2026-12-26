@@ -168,7 +168,7 @@ Dieser Wert ist größer als der Anfangsbestand von $2000$ Fischen.
 
 **Ergebnis c):** Die Aussage ist falsch.
 
-**Typischer Fehler:** In c) wird argumentiert, der Bestand müsse kleiner sein, weil am Ende die Abgangsrate deutlich größer ist als die Zuwachsrate. Raten sagen nur, ob der Bestand gerade steigt oder fällt. Für den Vergleich mit dem Anfang zählt die Bilanz über den ganzen Zeitraum.
+**Typischer Fehler:** In c) wird argumentiert, der Bestand müsse kleiner sein, weil am Ende die Abgangsrate deutlich größer ist als die Zuwachsrate. Raten beschreiben nur, wie schnell der Bestand in diesem Moment steigt oder fällt. Für den Vergleich mit dem Anfang zählt die Bilanz über den ganzen Zeitraum.
 
 ### Aufgabe 7: Zwei Modellautos (6 BE, ohne Hilfsmittel)
 

@@ -142,7 +142,7 @@ $$f(\sqrt{\mathrm{e}}) = \frac{\frac{1}{2} + 1}{\sqrt{\mathrm{e}}} = \frac{3}{2\
 
 **Ergebnis c):** $W\left(\sqrt{\mathrm{e}} \mid \frac{3}{2\sqrt{\mathrm{e}}}\right)$
 
-**Typischer Fehler:** Beim Ableiten von $\frac{-\ln(x)}{x^2}$ geht das Minuszeichen des zweiten Summanden verloren. Außerdem wird der Randwert für $x \to 0^+$ oft als $0$ angegeben, weil nur der Nenner betrachtet wird.
+**Typischer Fehler:** Beim Ableiten von $\frac{-\ln(x)}{x^2}$ treffen im Zähler zwei Minuszeichen aufeinander: $-(-\ln(x)) \cdot 2x = 2x \cdot \ln(x)$. Eines davon wird leicht übersehen. Außerdem wird der Randwert für $x \to 0^+$ oft als $0$ angegeben, weil nur der Nenner betrachtet wird.
 
 ### Aufgabe 7: Funktionsterm aus Eigenschaften (6 BE, ohne Hilfsmittel)
 
