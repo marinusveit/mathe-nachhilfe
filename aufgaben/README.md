@@ -4,6 +4,7 @@ Zu jedem Rezept 00 bis 18 gibt es einen Übungssatz `NN_name.md` in drei Stufen 
 
 - Reihenfolge und Zeitplan: [Lernplan](../lernplan.md)
 - Zeit: 1 BE entspricht etwa 3 Minuten, wie in der Prüfung (300 Minuten für 100 BE).
+- Aufgaben ohne Hilfsmittel mit mehr als 5 BE sind Trainingsblöcke. In Prüfungsteil A hat jede Aufgabe genau 5 BE.
 - „Ohne Hilfsmittel" entspricht Prüfungsteil A, „mit Hilfsmitteln" Prüfungsteil B (Formeldokument und WTR).
 
 ## Druck und Prüfung
@@ -24,7 +25,8 @@ Lösungsblatt:
 - Gleicher Aufgabenkopf, je Teilaufgabe `**a)** ` mit vollständigem Rechenweg.
 - Danach eine Zeile `**Ergebnis a):** ...` (ohne Teilaufgaben `**Ergebnis:** ...`). Alle Formeln darin werden mit der Rechnung verglichen, in beide Richtungen. Es stehen dort nur die gefragten Ergebnisse. Bei Begründungen genügt ein Satz ohne Formel.
 - Am Ende jeder Aufgabe ein Absatz `**Typischer Fehler:** ...`.
-- Gleichungsketten mit mindestens drei Gliedern werden Glied für Glied geprüft.
+- Gleichungen werden Glied für Glied geprüft, auch gegen den Funktionsterm der Aufgabe: `f'(x) = ...`, `f(3) = ...`, `F(b) - F(a)`. Ein Term mit Variable gegen eine Zahl (`f'(x) = 2x - 4 = 0`) gilt als Bestimmungsgleichung.
+- In einer Aufgabe steht jeder Funktionsname für genau einen Term, sofern ihn nicht eine Teilaufgabe selbst neu einführt.
 
 Formeln in der Ergebniszeile:
 
@@ -35,6 +37,16 @@ Formeln in der Ergebniszeile:
 | Menge | `$D = [0;3[$`, `$]-\infty;1] \cup ]2;\infty[$`, `$\mathbb{R} \setminus \{1; 2\}$` |
 | Term, Gerade | `$f'(x) = 2x \cdot \mathrm{e}^{x^2}$`, `$y = 2x + 1$` |
 | Grenzwert | `$\lim_{x \to \infty} f(x) = 0$` oder `$f(x) \to -\infty$ für $x \to 0^+$` |
+| Art, Verhalten | Bezeichnung direkt vor dem Wert: `Hochpunkt $H(1 \mid 4)$`, `streng monoton fallend in $]-\infty;1]$` |
+| Urteil | genau eines der Wörter wahr oder falsch |
 | Beide Vorzeichen | `$x_{1/2} = \pm\sqrt{3}$` |
 
 Eulersche Zahl als `\mathrm{e}`, Differential als `\,\mathrm{d}x`, Dezimalkomma als `{,}`, Einheiten als `\,\mathrm{cm}^2`.
+
+## Rechnungen (`pruefung/rechnung_NN.py`)
+
+Jede Rechnung liest ihre Angaben aus dem Aufgabenblatt und rechnet selbst. Das Lösungsblatt wird dafür nicht geöffnet, Ergebnisse stehen nicht als Zahlen im Skript. Hilfen stehen in `pruefung/rechnen.py`:
+
+- `blatt.gegeben("5", "f")` liest den Funktionsterm, `blatt.enthaelt("7", r"T(2 \mid -8)")` bindet jede andere Angabe. Eine Formel mit Zahlen, die keine Rechnung liest, macht den Lauf rot.
+- Rückgabe: Werte, Terme, Punkte als Tupel, Mengen. Mit Bedeutung: `hoch(p)`, `tief(p)`, `steigt(menge)`, `Grenzfall(r"-\infty", 0)`, `Gerundet(wert, 2)`, `Als(wert, davor="...", danach="...")`, `Aussage(True)`.
+- `Begruendung()` steht für reinen Text. Das Skript prüft dann nur die Fakten dahinter, den Wortlaut prüft ein Mensch.

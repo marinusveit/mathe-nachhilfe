@@ -42,11 +42,11 @@ $$g(-x) = \frac{(-x)^3}{(-x)^2 + 1} = \frac{-x^3}{x^2 + 1} = -g(x)$$
 
 **Ergebnis b):** Der Graph ist symmetrisch bezüglich des Koordinatenursprungs.
 
-**c)** Ein Gegenbeispiel genügt: $h(1) = 1 + 2 = 3$ und $h(-1) = -1 + 2 = 1$. Es gilt weder $h(-1) = h(1)$ noch $h(-1) = -h(1)$.
+**c)** Im Term kommen ein ungerader und ein gerader Exponent vor, also liegt keine der beiden Symmetrien vor. Ebenso genügt ein Gegenbeispiel: $h(1) = 1 + 2 = 3$ und $h(-1) = -1 + 2 = 1$. Also ist $h(-1) \neq h(1)$ und $h(-1) \neq -h(1)$.
 
 **Ergebnis c):** Der Graph ist weder zur $y$-Achse noch zum Koordinatenursprung symmetrisch.
 
-**Typischer Fehler:** Beim Einsetzen von $-x$ fehlen die Klammern. So wird aus $(-x)^4$ fälschlich $-x^4$. In c) reicht es nicht zu schreiben, dass gerade und ungerade Exponenten vorkommen, wenn die Aufgabe eine Untersuchung verlangt: Das Gegenbeispiel ist der sichere Weg.
+**Typischer Fehler:** Beim Einsetzen von $-x$ fehlen die Klammern. So wird aus $(-x)^4$ fälschlich $-x^4$. In b) wird die Exponentenregel für ganzrationale Funktionen auf den Bruch übertragen, für den sie nicht gilt.
 
 ### Aufgabe 3: Wendepunkte (5 BE, ohne Hilfsmittel)
 
@@ -188,7 +188,7 @@ $$k'(4) = (20 - 40) \cdot \mathrm{e}^{-2} = -20\mathrm{e}^{-2} \approx -2{,}71$$
 
 **c)** Die e-Funktion fällt schneller, als $20t$ wächst.
 
-**Ergebnis c):** $\lim_{t \to \infty} k(t) = 0$. Langfristig wird der Wirkstoff nahezu vollständig abgebaut.
+**Ergebnis c):** $\lim_{t \to \infty} k(t) = 0$. Langfristig nähert sich die Konzentration im Blut dem Wert null.
 
 **Typischer Fehler:** „Am stärksten abnehmen" wird mit dem Tiefpunkt von $k$ verwechselt. Gesucht ist die Stelle mit der kleinsten Ableitung, also eine Wendestelle von $k$.
 

@@ -109,11 +109,12 @@ TOKEN = re.compile(r"\s*(\d+(?:\.\d+)?|\\[a-zA-Z]+|\\[{}]|[a-zA-Z]|.)")
 
 
 class _Leser:
-    def __init__(self, s: str, vorzeichen: int = 1, variable: str = "x"):
+    def __init__(self, s: str, vorzeichen: int = 1, variable: str = "x", bekannt: dict | None = None):
         self.t = [m.group(1) for m in TOKEN.finditer(s) if m.group(1).strip()]
         self.i = 0
         self.vz = vorzeichen
         self.variable = variable
+        self.bekannt = bekannt or {}
 
     def da(self) -> str:
         return self.t[self.i] if self.i < len(self.t) else ""
@@ -218,9 +219,23 @@ class _Leser:
                 else:
                     name += "_" + self.nimm()
             if self._ist_aufruf(name):
-                raise Unlesbar(f"Funktionsaufruf {name}(...)")
+                return self._aufruf(name)
             return sym(name)
         raise Unlesbar(f"unbekanntes Zeichen {tok!r}")
+
+    def _aufruf(self, name: str):
+        """f(3), f_a'(x), F(b): einsetzen, wenn der Term der Funktion bekannt ist."""
+        ordnung = 0
+        while self.da() == "'":
+            self.nimm()
+            ordnung += 1
+        if name not in self.bekannt or self.da() != "(":
+            raise Unlesbar(f"Funktion {name} ohne bekannten Term")
+        self.nimm("(")
+        stelle = self.summe()
+        self.nimm(")")
+        var, ausdruck = self.bekannt[name]
+        return sp.diff(ausdruck, var, ordnung).subs(var, stelle)
 
     def _ist_aufruf(self, name: str) -> bool:
         """f(...), A(...), f' immer; andere Buchstaben nur bei einem einzelnen Argument wie k(t), t(2)."""
@@ -253,6 +268,8 @@ class _Leser:
                 wert = self.exponent()
                 unten, oben = (wert, oben) if art == "_" else (unten, wert)
             v = sym(self.variable)
+            if v not in w.free_symbols and len(w.free_symbols) == 1:
+                (v,) = w.free_symbols
             return _grenze(w, v, oben) - _grenze(w, v, unten)
         if tok == r"\lvert":
             w = self.summe()
@@ -287,7 +304,7 @@ class _Leser:
             innen = self.t[anfang:self.i]
             self.nimm(r"\DIFF")
             v = self.nimm()
-            sub = _Leser("", self.vz, v)
+            sub = _Leser("", self.vz, v, self.bekannt)
             sub.t = innen or ["1"]
             self.variable = v
             return sp.Integral(sub.alles(), (sym(v), unten, oben))
@@ -302,12 +319,12 @@ def _grenze(w, v, stelle):
     return sp.limit(w, v, stelle, "+") if ergebnis.has(sp.nan, sp.zoo, sp.oo) else ergebnis
 
 
-def term(s: str, variable: str = "x"):
+def term(s: str, variable: str = "x", bekannt: dict | None = None):
     """Ein Term als SymPy-Ausdruck; bei ± eine Liste mit beiden Werten."""
     s = saeubern(s)
     if r"\pm" in s:
-        return [_Leser(s, v, variable).alles() for v in (1, -1)]
-    return _Leser(s, 1, variable).alles()
+        return [_Leser(s, v, variable, bekannt).alles() for v in (1, -1)]
+    return _Leser(s, 1, variable, bekannt).alles()
 
 
 # --------------------------------------------------------------------------- Werte aus Ergebniszeilen
@@ -412,6 +429,9 @@ def _aussage(s: str) -> list:
         return [w for op, t in teile[1:] for w in ([_naeherung(t)] if op == r"\approx" else _wert(t))]
     if ops == [r"\neq"]:
         return [reell_ohne(*_wert(teile[1][1]))]
+    seite = teile[1 if len(ops) == 2 else 0][1].strip()
+    if not re.fullmatch(r"\\?[a-zA-Z]+(?:_(?:\w|\{[^{}]*\}))?", seite):
+        raise Unlesbar(f"Ungleichung nicht nach einer Variablen aufgelöst: {s!r}")
     zu = {r"\leq": True, r"\geq": True, "<": False, ">": False}
     if len(ops) == 1:
         g = term(teile[1][1])
@@ -449,22 +469,24 @@ def gleich(a, b) -> bool:
         return all(p.links_zu == q.links_zu and p.rechts_zu == q.rechts_zu and gleich(p.links, q.links)
                    and gleich(p.rechts, q.rechts) for p, q in zip(a.teile, b.teile))
     a, b = sp.sympify(a), sp.sympify(b)
+    if any(w.has(sp.nan, sp.zoo) for w in (a, b)):
+        return False
     if a == b:
         return True
-    if any(w in (sp.oo, -sp.oo, sp.zoo, sp.nan) for w in (a, b)):
+    if any(w in (sp.oo, -sp.oo) for w in (a, b)):
         return False
     symbole = sorted(a.free_symbols | b.free_symbols, key=str)
     if not symbole:
         return _nah(_zahl(a, {}), _zahl(b, {}))
     reell, komplex = [], []
-    for k in range(24):
-        stelle = {s: sp.Rational(_PROBEN.randint(1, 320), 101) * (1 if k % 3 else -1) for s in symbole}
+    for k in range(36):
+        stelle = {s: sp.Rational(_PROBEN.randint(1, 320), 101) * (1, -1, 4, -4, 1, 9)[(k + i) % 6] for i, s in enumerate(symbole)}
         try:
             u, v = _zahl(a, stelle), _zahl(b, stelle)
         except (TypeError, ValueError, ZeroDivisionError, OverflowError):
             continue
         (reell if abs(u.imag) < 1e-12 and abs(v.imag) < 1e-12 else komplex).append(_nah(u, v))
-        if len(reell) >= 8:
+        if len(reell) >= 12:
             break
     proben = reell if len(reell) >= 3 else reell + komplex
     if len(proben) < 3:
@@ -478,40 +500,144 @@ def _nah(u: complex, v: complex) -> bool:
 
 # --------------------------------------------------------------------------- Rechenketten
 
-def kettenfehler(formel: str) -> tuple[int, list[str]]:
-    """Prüft Gleichungsketten `A = B = C` Glied für Glied.
+AUFRUF = re.compile(r"\s*([a-zA-Z](?:_(?:\w|\{\w+\}))?)('*)\s*\(\s*([a-z])\s*\)\s*")
+FOLGERT = [r"\Rightarrow", r"\Longrightarrow", r"\Leftrightarrow", r"\Longleftrightarrow", r"\iff", r"\implies"]
 
-    Das erste Glied ist meist ein Name (f'(x), A, ...) und zählt nur mit, wenn es lesbar ist und
-    die Kette mindestens drei Glieder hat; zweigliedrige Gleichungen können Bestimmungsgleichungen
-    sein. `f'(x) = Term = 0` gilt als Bestimmungsgleichung. Rückgabe: (geprüfte Vergleiche, Fehler).
+
+def definitionen(formeln: list[str], bekannt: dict | None = None) -> dict:
+    """Funktionsterme `f(x) = ...` aus Formeln; schon bekannte Namen bleiben unverändert.
+
+    Steht eine neue Funktion erst als Ansatz da (f(x) = ax^3 + cx) und später mit Zahlen, gilt der
+    Term mit den wenigsten Buchstaben.
     """
-    geprueft, fehler = 0, []
+    vorher = dict(bekannt or {})
+    bekannt = dict(vorher)
+    for formel in formeln:
+        for _, stueck in teile_oben(saeubern(formel), [",", *FOLGERT]):
+            teile = teile_oben(stueck, ["=", r"\approx"])
+            m = AUFRUF.fullmatch(teile[0][1])
+            if not m or m.group(2) or len(teile) < 2:
+                continue
+            name = re.sub(r"[{}]", "", m.group(1))
+            if name in vorher:
+                continue
+            try:
+                w = term(teile[1][1].strip().rstrip("."), m.group(3), bekannt)
+            except Unlesbar:
+                continue
+            if isinstance(w, sp.Expr) and sym(m.group(3)) in w.free_symbols and (
+                    name not in bekannt or len(w.free_symbols) < len(bekannt[name][1].free_symbols)):
+                bekannt[name] = (sym(m.group(3)), w)
+    return bekannt
+
+
+ORDNUNG = {r"\neq": lambda d: abs(d) > 1e-12, r"\leq": lambda d: d <= 1e-12, r"\geq": lambda d: d >= -1e-12,
+           "<": lambda d: d < 0, ">": lambda d: d > 0}
+
+
+def _ordnung(stueck: str, bekannt: dict | None) -> tuple[int, list[str]]:
+    """f''(1) = -6 < 0: alle Vergleiche zwischen festen Zahlen."""
+    teile, geprueft, fehler = teile_oben(stueck, [*ORDNUNG, r"\approx", "="]), 0, []
+    for (_, ta), (op, tb) in zip(teile, teile[1:]):
+        try:
+            a, b = term(ta, "x", bekannt), term(tb, "x", bekannt)
+        except (Unlesbar, IndexError):
+            continue
+        if isinstance(a, list) or isinstance(b, list) or not (_fest(a) and _fest(b)) or op == r"\approx" or sp.oo in (abs(a), abs(b)):
+            continue
+        geprueft += 1
+        if not (gleich(a, b) if op == "=" else ORDNUNG[op](float(a - b))):
+            fehler.append(f"{ta.strip()} {op} {tb.strip()} stimmt nicht")
+    return geprueft, fehler
+
+
+def loesungsfehler(satz_formeln: list[str], bekannt: dict | None = None) -> tuple[int, list[str]]:
+    """„$f'(x) = 0$ liefert $x = 1$ oder $x = 3$": die Werte eines Satzes müssen seine Gleichung erfüllen."""
+    gleichung, geprueft, fehler = None, 0, []
+    for formel in satz_formeln:
+        s = saeubern(formel)
+        if any(r in s for r in (*ORDNUNG, r"\to", r"\in ", r"\mid", r"\approx", ",")):
+            continue
+        teile = [t for _, t in teile_oben(s, ["="])]
+        if len(teile) < 2:
+            continue
+        try:
+            links, rechts = term(teile[0], "x", bekannt), term(teile[-1], "x", bekannt)
+        except (Unlesbar, IndexError):
+            continue
+        rechts = rechts if isinstance(rechts, list) else [rechts]
+        if isinstance(links, list):
+            continue
+        if isinstance(links, sp.Symbol) and all(_fest(w) for w in rechts):
+            if gleichung is not None and gleichung.free_symbols == {links}:
+                for w in rechts:
+                    geprueft += 1
+                    if not gleich(gleichung.subs(links, w), 0):
+                        fehler.append(f"{formel} löst die Gleichung davor nicht")
+        elif len(rechts) == 1:
+            differenz = links - rechts[0]
+            gleichung = None if isinstance(links, sp.Symbol) or not differenz.free_symbols or gleich(differenz, 0) else differenz
+    return geprueft, fehler
+
+
+def _ansatz(text: str, a, b, bekannt: dict | None) -> bool:
+    """f(x) = ax^3 + cx, obwohl der fertige Term von f nur noch x enthält."""
+    m = AUFRUF.fullmatch(text)
+    return bool(m) and bool(b.free_symbols - a.free_symbols) and not (bekannt or {}).get(re.sub(r"[{}]", "", m.group(1)), (0, a))[1].free_symbols - {sym(m.group(3))}
+
+
+def _fest(w) -> bool:
+    return isinstance(w, Naeherung) or not w.free_symbols
+
+
+def kettenfehler(formel: str, bekannt: dict | None = None) -> tuple[int, list[str], list[str]]:
+    """Prüft Gleichungen Glied für Glied. Rückgabe: (geprüfte Vergleiche, Fehler, ungeprüfte Stücke).
+
+    Mit `bekannt` werden auch f'(x) = ..., f(3) = ... und F(b) - F(a) gegen den Funktionsterm
+    geprüft. Bestimmungsgleichungen sind keine Aussagen: ein Term mit Variable gegen eine Zahl am
+    Ende (f'(x) = 2x - 4 = 0) und zweigliedrige Gleichungen ohne Funktionsnamen (2x = x + 1).
+    """
+    geprueft, fehler, offen_ = 0, [], []
     s = saeubern(formel)
     s = re.sub(r"\\(?:tag|begin|end)\{[^{}]*\}", " ", s)
     s = re.sub(r"\\(?:checkmark|dots|ldots)", " ", s)
-    for _, stueck in teile_oben(s, [r"\Rightarrow", r"\Longrightarrow", r"\Leftrightarrow", r"\Longleftrightarrow", r"\iff", r"\implies"]):
-        if any(r in stueck for r in ("<", ">", r"\leq", r"\geq", r"\neq", r"\to")):
+    for _, stueck in teile_oben(s, [",", *FOLGERT]):
+        if any(r in stueck for r in (r"\to", r"\in ", r"\mid")):
+            continue
+        if any(r in stueck for r in ORDNUNG):
+            n, f = _ordnung(stueck, bekannt)
+            geprueft += n
+            fehler += f
             continue
         teile = teile_oben(stueck, ["=", r"\approx"])
-        if len(teile) < 3:
+        if len(teile) < 2:
             continue
-        if teile[-1][1].strip().rstrip(".,") == "0":
-            teile = teile[:-1]
         variable = m.group(1) if (m := re.search(r"\\DIFF\s*([a-z])", stueck)) else "x"
-        gelesen = []
+        glieder, unlesbar = [], []
         for op, t in teile:
-            t = t.strip().rstrip(".,;")
+            t = t.strip().rstrip(".;")
             try:
-                w = _naeherung(t) if op == r"\approx" else term(t, variable)
-                gelesen.append((t, w))
+                w = _naeherung(t) if op == r"\approx" else term(t, variable, bekannt)
             except (Unlesbar, IndexError):
+                unlesbar.append(t)
                 continue
-        for (ta, a), (tb, b) in zip(gelesen, gelesen[1:]):
-            if isinstance(a, list) or isinstance(b, list) or isinstance(a, sp.Symbol):
+            if not isinstance(w, (list, sp.Symbol)):
+                glieder.append((t, w))
+        aufruf = [bool(re.search(r"[a-zA-Z]'*\s*(?:_\w)?'*\s*\(", t)) for t, _ in glieder]
+        davor = geprueft
+        for i, ((ta, a), (tb, b)) in enumerate(zip(glieder, glieder[1:])):
+            if isinstance(a, Naeherung):
+                continue
+            if not _fest(a) and all(_fest(w) for _, w in glieder[i + 1:]):
+                continue  # Term mit Variable gegen Zahl: Bestimmungsgleichung
+            if i == 0 and aufruf[0] and not _fest(b) and _ansatz(ta, a, b, bekannt):
+                continue
+            if len(teile) == 2 and not (_fest(a) and _fest(b)) and not aufruf[0]:
                 continue
             geprueft += 1
-            if isinstance(a, Naeherung) and not isinstance(b, Naeherung):
-                continue
             if not gleich(a, b):
                 fehler.append(f"{ta}  ≠  {tb}")
-    return geprueft, fehler
+        zuweisung = re.fullmatch(r"\s*\\?[a-zA-Z]+(?:_(?:\w|\{[^{}]*\}))?\s*", teile[0][1])
+        if geprueft == davor and unlesbar and not (len(teile) == 2 and zuweisung):
+            offen_.append(stueck.strip())
+    return geprueft, fehler, offen_

@@ -11,3 +11,7 @@ pdf *baende:
 # Abbildungen der Übungssätze und Probeprüfungen neu zeichnen
 bilder:
     {{python}} aufgaben/assets/zeichnen.py
+
+# Prüft die Prüfung: verändert Lösungsblätter und meldet, was nicht auffällt
+mutation blatt anteil="100":
+    {{python}} aufgaben/pruefung/mutation.py {{blatt}} {{anteil}}

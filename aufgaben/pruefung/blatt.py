@@ -58,9 +58,33 @@ def loesungen(pfad: Path) -> dict[str, str]:
     return {m.group(1): rumpf for m, rumpf in abschnitte(pfad.read_text(encoding="utf-8"), KOPF_LOESUNG)}
 
 
+def ergebnisliste(pfad: Path) -> list[tuple[str, str]]:
+    """(Schlüssel wie '3b', Text der Ergebniszeile) in der Reihenfolge des Blatts, Doppelte bleiben sichtbar."""
+    return [(m.group(1) + (t or ""), text.strip())
+            for m, rumpf in abschnitte(pfad.read_text(encoding="utf-8"), KOPF_LOESUNG) for t, text in ERGEBNIS.findall(rumpf)]
+
+
 def ergebnisse(pfad: Path) -> dict[str, str]:
-    """Schlüssel wie '3b' -> Text der Ergebniszeile."""
-    return {nr + (t or ""): text.strip() for nr, rumpf in loesungen(pfad).items() for t, text in ERGEBNIS.findall(rumpf)}
+    return dict(ergebnisliste(pfad))
+
+
+def koepfe(pfad: Path) -> list[str]:
+    return re.findall(r"^### .*$", pfad.read_text(encoding="utf-8"), re.M)
+
+
+def vorspann(a: Aufgabe) -> str:
+    """Aufgabentext vor der ersten Teilaufgabe."""
+    m = TEIL.search(a.text)
+    return a.text[:m.start()] if m else a.text
+
+
+def teiltext(text: str, teil: str) -> str:
+    """Text einer Teilaufgabe in einem Aufgaben- oder Lösungsrumpf."""
+    marken = list(TEIL.finditer(text))
+    for i, m in enumerate(marken):
+        if m.group(1) == teil:
+            return text[m.start():marken[i + 1].start() if i + 1 < len(marken) else len(text)]
+    raise KeyError(teil)
 
 
 def blattpaare() -> list[tuple[str, Path, Path]]:
