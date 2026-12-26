@@ -54,7 +54,7 @@ Wenn $f$ eine der Grundfunktionen ist, den Wertebereich direkt aus der Tabelle a
 
 1. $y$-Achse entlangfahren: tiefster erreichter Wert bis höchster
 2. Lücken markieren (Polstellen, ausgenommene Werte)
-3. Offene Enden (Pfeile, Asymptoten) → offene Klammern (nach außen)
+3. Bei offenen Enden (Pfeile, Asymptoten) prüfen: Erreicht der Graph diese Höhe an einer anderen Stelle? Wenn nein → offene Klammer (nach außen). Bei $\pm\infty$ ist die Klammer immer offen.
 
 ## Häufige Fehler
 

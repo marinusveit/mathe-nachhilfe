@@ -20,7 +20,7 @@
 3. **Monotonie von $m(q)$** prüfen: Ist die Sekantensteigung steigend/fallend in $q$?
 4. **Wertebereich von $m$** angeben: alle erreichbaren Steigungen
 5. **Tangente prüfen**: Trifft die Tangente in $P$ den Graphen noch in einem weiteren Punkt?
-   - Nein → $f'(p)$ ist nur Grenzwert und gehört nicht dazu. Das ist sicher, wenn der Graph durchgehend gleich gekrümmt ist.
+   - Nein → $f'(p)$ ist nur Grenzwert und gehört nicht dazu. Das ist sicher, wenn $f$ auf einem Intervall ohne Lücke definiert und dort durchgehend gleich gekrümmt ist.
    - Ja → $f'(p)$ gehört dazu, denn die Tangente ist dann selbst eine passende Gerade.
 
 ## Beispiel (Abitur 2025 A2 4b)

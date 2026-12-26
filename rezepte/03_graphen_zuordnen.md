@@ -17,7 +17,7 @@ Die Stufen von oben nach unten: $F$, $f$, $f'$, $f''$. Von $f$ **runter** zu $f'
 | Graph schneidet $x$-Achse (Nullstelle) | Besonderer Punkt eine Stufe höher: Extremum oder Wendepunktkandidat (je nach Stufe) |
 | Graph ist positiv (über $x$-Achse) | Funktion darüber steigt |
 | Graph ist negativ (unter $x$-Achse) | Funktion darüber fällt |
-| Graph hat Maximum/Minimum | Funktion darüber hat Wendepunkt |
+| Graph hat Hoch- oder Tiefpunkt (nicht am Rand) | Funktion darüber hat Wendepunkt |
 
 ## Schritt-für-Schritt: Aus $f'$ → Eigenschaften von $f$
 
@@ -45,7 +45,7 @@ Die Stufen von oben nach unten: $F$, $f$, $f'$, $f''$. Von $f$ **runter** zu $f'
 1. Nullstellen zählen und markieren
 2. Vorzeichen-Bereiche eintragen (wo positiv, wo negativ?)
 3. Extrema zählen → werden zu Wendepunkten eine Stufe höher
-4. Nullstellen → werden zu Extrema eine Stufe höher
+4. Nullstellen **mit Vorzeichenwechsel** → werden zu Extrema eine Stufe höher
 5. Zuordnung durch Abgleich
 
 ## Häufige Fehler

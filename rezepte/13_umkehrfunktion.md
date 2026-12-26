@@ -16,7 +16,7 @@
 1. Der übliche Weg: Zeige, dass $f$ auf einem **Intervall** **streng monoton** ist. Dann ist $f$ dort umkehrbar.
 2. Nachweis: $f'(x) > 0$ im ganzen Intervall (streng monoton steigend)
    ODER $f'(x) < 0$ im ganzen Intervall (streng monoton fallend). Einzelne Nullstellen von $f'$ stören nicht, siehe $x^3$.
-3. Ggf. Definitionsbereich **einschränken**, damit $f$ monoton ist
+3. Ggf. Definitionsbereich **einschränken**, damit $f$ streng monoton ist
 
 **Nicht umkehrbar** zeigst du mit zwei Stellen, die denselben Funktionswert haben, z.B. $(-1)^2 = 1^2$.
 

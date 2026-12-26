@@ -19,7 +19,7 @@
 | Verschiebung hoch um $d$ | $g(x) = f(x) + d$ | alle $y$-Werte $+\,d$ |
 | Verschiebung runter um $d$ | $g(x) = f(x) - d$ | alle $y$-Werte $-\,d$ |
 | Streckung in $y$-Richtung (Faktor $k$) | $g(x) = k \cdot f(x)$ | alle $y$-Werte $\cdot\,k$ |
-| Stauchung in $x$-Richtung (Faktor $\tfrac{1}{k}$) | $g(x) = f(k \cdot x)$ | alle $x$-Werte $\div\,k$ |
+| Stauchung in $x$-Richtung (Faktor $\tfrac{1}{k}$, für $k > 1$) | $g(x) = f(k \cdot x)$ | alle $x$-Werte $\div\,k$ |
 | Spiegelung an $x$-Achse | $g(x) = -f(x)$ | alle $y$-Werte $\cdot\,(-1)$ |
 | Spiegelung an $y$-Achse | $g(x) = f(-x)$ | alle $x$-Werte $\cdot\,(-1)$ |
 
@@ -43,9 +43,10 @@ $f$ hat Wendepunkt $W(2 \mid 3)$, gesucht: Wendepunkt von $h(x) = f(2x) - 1$
 
 1. Vergleiche $g(x)$ mit $f(x)$ — identifiziere $a$, $b$, $c$, $d$
 2. $x$-Richtung (innen). Die Reihenfolge hängt davon ab, wie der Term dasteht:
-   - $f(bx + c)$: **erst verschieben** um $c$ nach links, **dann stauchen** mit dem Faktor $\tfrac{1}{b}$
-   - $f(b \cdot (x - e))$: **erst stauchen** mit dem Faktor $\tfrac{1}{b}$, **dann verschieben** um $e$ nach rechts
-3. $y$-Richtung (außen): **erst strecken** mit dem Faktor $a$, **dann verschieben** um $d$
+   - $f(bx + c)$: **erst verschieben** (von jedem $x$-Wert $c$ abziehen), **dann stauchen** (durch $b$ teilen)
+   - $f(b \cdot (x - e))$: **erst stauchen** (durch $b$ teilen), **dann verschieben** ($e$ addieren)
+   - Für $0 < b < 1$ wird gestreckt statt gestaucht, bei negativem $b$ zusätzlich an der $y$-Achse gespiegelt.
+3. $y$-Richtung (außen): **erst strecken** (mal $a$), **dann verschieben** ($d$ addieren). Bei negativem $a$ wird zusätzlich an der $x$-Achse gespiegelt.
 
 **Beispiel:** $f(2x - 6) = f(2 \cdot (x - 3))$. Beide Wege führen zum selben Graphen: um $6$ nach rechts und dann stauchen, oder stauchen und dann um $3$ nach rechts. Probe mit dem Punkt $x_0 = 4$: $\tfrac{4 + 6}{2} = 5$ und $\tfrac{4}{2} + 3 = 5$.
 

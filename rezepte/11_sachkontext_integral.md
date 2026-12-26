@@ -33,6 +33,6 @@ Wenn Anfangsbestand $f(a)$ und Änderungsrate $f'(t)$ gegeben:
 
 ## Häufige Fehler
 - Änderungsrate mit Bestand verwechselt: $f'(t)$ sagt, wie schnell sich der Bestand gerade ändert. Erst das Integral über $f'$ liefert die Änderung, zusammen mit dem Anfangsbestand den Bestand $f(t)$.
-- Einheiten falsch: „Liter pro Stunde" integriert → „Liter", nicht „Liter pro Stunde mal Stunden"
+- Einheit nicht gekürzt: „Liter pro Stunde" mal „Stunden" ergibt „Liter"
 - Mittlere Änderungsrate und durchschnittlicher Funktionswert verwechselt
 - Vorzeichen: negatives Integral $=$ Abnahme, nicht Fehler

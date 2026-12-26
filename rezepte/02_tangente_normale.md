@@ -23,7 +23,7 @@
 3. Nach $a$ auflösen → Berührstelle(n)
 
 ### Normale
-- Steigung: $m_n = -\dfrac{1}{f'(a)}$ (senkrecht zur Tangente)
+- Steigung für $f'(a) \neq 0$: $m_n = -\dfrac{1}{f'(a)}$ (senkrecht zur Tangente)
 - $n(x) = -\dfrac{1}{f'(a)} \cdot (x - a) + f(a)$
 
 ## Häufige Fehler

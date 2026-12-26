@@ -245,7 +245,7 @@ Einen Graphen systematisch untersuchen.
 **Tangente an Stelle $a$** (Gerade, die den Graphen dort berührt):
 $$t(x) = f'(a) \cdot (x - a) + f(a)$$
 
-**Normale** (steht senkrecht auf der Tangente):
+**Normale** (steht senkrecht auf der Tangente, für $f'(a) \neq 0$; sonst $x = a$):
 $$n(x) = -\frac{1}{f'(a)} \cdot (x - a) + f(a)$$
 
 **Externe Tangente** (Punkt $P$ liegt **nicht** auf dem Graphen):
@@ -264,8 +264,8 @@ $$n(x) = -\frac{1}{f'(a)} \cdot (x - a) + f(a)$$
 |---|---|---|
 | Hoch- oder Tiefpunkt (Extremum) | Nullstelle mit Vorzeichenwechsel | Wendepunkt |
 | Wendepunkt | Hoch- oder Tiefpunkt (Extremum) | — |
-| steigt ↗ | $f' > 0$ | $F$ ist nach oben gekrümmt |
-| fällt ↘ | $f' < 0$ | $F$ ist nach unten gekrümmt |
+| steigt ↗ | $f' \geq 0$ | $F$ ist nach oben gekrümmt |
+| fällt ↘ | $f' \leq 0$ | $F$ ist nach unten gekrümmt |
 | Nullstelle mit Vorzeichenwechsel | — | Hoch- oder Tiefpunkt (Extremum) in $F$ |
 
 > Merksatz: **Eine Stufe runter ($f \to f'$) = Steigung ablesen. Eine Stufe hoch ($f \to F$) = Fläche integrieren.**
@@ -361,7 +361,7 @@ Integrale in Textaufgaben — was bedeutet das Integral inhaltlich?
 
 Macht die Funktion rückwärts: aus $y$ wird wieder $x$.
 
-**Voraussetzung:** $f$ streng monoton auf $D$ (also im ganzen Definitionsbereich immer nur steigend oder immer nur fallend) — hinreichend dafür: $f'(x) > 0$ überall oder $f'(x) < 0$ überall. (Einzelne Nullstellen von $f'$ ohne Vorzeichenwechsel sind erlaubt: $x^3$ ist streng monoton steigend, obwohl die Ableitung bei $x = 0$ null ist.)
+**Umkehrbar** ist $f$, wenn jeder $y$-Wert höchstens einmal vorkommt. Üblicher Nachweis: $f$ ist auf einem Intervall streng monoton. Dafür genügt dort $f'(x) > 0$ überall oder $f'(x) < 0$ überall. (Einzelne Nullstellen von $f'$ ohne Vorzeichenwechsel sind erlaubt: $x^3$ ist streng monoton steigend, obwohl die Ableitung bei $x = 0$ null ist.)
 
 **Bestimmen:**
 1. $y = f(x)$ nach $x$ auflösen
@@ -439,4 +439,4 @@ Aufgaben vom Typ „welche Steigungen sind möglich?" → $m(q)$ als Funktion vo
 - [ ] Kurvendiskussion als Fließband
 - [ ] $\pi$ nicht vergessen bei Rotationsvolumen
 - [ ] Einheiten im Sachkontext
-- [ ] Bei Wertebereich: eckig = angenommen, rund = nur Grenzwert
+- [ ] Bei Wertebereich: Klammer nach innen = angenommen, nach außen = nicht angenommen

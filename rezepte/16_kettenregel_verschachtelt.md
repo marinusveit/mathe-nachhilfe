@@ -107,7 +107,7 @@ Jeweils $f'(x)$ bestimmen. Lösungen unten.
 6. $f(x) = x^2 \cdot \ln(x)$
 7. $f(x) = (x+1) \cdot \sqrt{x-2}$
 
-**Level 3 — Doppelte Verkettung:**
+**Level 3 — Zwei besondere Funktionen ineinander:**
 8. $f(x) = \sqrt{\ln(x)}$
 9. $f(x) = e^{\sqrt{x}}$
 10. $f(x) = \ln\!\bigl(e^{2x} + 1\bigr)$

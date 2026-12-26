@@ -20,11 +20,11 @@ $$x_{1} = x_0 - \frac{f(x_0)}{f'(x_0)} \qquad\text{und genauso weiter:}\qquad x_
 1. **Auf null bringen**: Gesucht ist immer eine Nullstelle.
    - Schnittstelle von $f$ und $g$: $d(x) = f(x) - g(x)$ verwenden
    - Stelle mit $f(x) = 2$: $g(x) = f(x) - 2$ verwenden
-   - Extremstelle von $f$: Nullstelle von $f'$ suchen, in der Formel stehen dann $f'$ und $f''$
-2. **Startwert $x_0$**: aus der Aufgabe, aus der Zeichnung oder über einen Vorzeichenwechsel zwischen zwei Stellen
+   - Extremstelle von $f$: Nullstelle von $f'$ suchen, in der Formel stehen dann $f'$ und $f''$. Danach Vorzeichenwechsel von $f'$ prüfen.
+2. **Startwert $x_0$**: aus der Aufgabe, aus der Zeichnung oder über einen Vorzeichenwechsel zwischen zwei Stellen (gilt für stetige Funktionen)
 3. **Ableiten** und $f(x_0)$ und $f'(x_0)$ berechnen
 4. **Einsetzen** → $x_1$. Für den nächsten Schritt mit $x_1$ genauso.
-5. **Aufhören**, wenn die verlangte Zahl von Schritten erreicht ist oder sich die verlangten Dezimalen nicht mehr ändern. Erst am Ende runden.
+5. **Aufhören**, wenn die verlangte Zahl von Schritten erreicht ist oder sich die verlangten Dezimalen nicht mehr ändern (Faustregel, kein Beweis). Erst am Ende runden.
 
 ## Beispiel
 
@@ -38,7 +38,7 @@ Zur Kontrolle: $f(0{,}686) \approx 0{,}009$ ist schon fast null.
 
 ## Wann es schiefgeht
 
-- **$f'(x_0) = 0$**: Die Tangente ist waagrecht. Ist $f(x_0) \neq 0$, schneidet sie die $x$-Achse nicht, und es gibt kein $x_1$. Anderen Startwert wählen.
+- **$f'(x_0) = 0$**: Die Tangente ist waagrecht und schneidet die $x$-Achse nicht, es gibt kein $x_1$. Anderen Startwert wählen. (Ist auch $f(x_0) = 0$, hast du die Nullstelle schon gefunden.)
 - **Startwert zu weit weg**: Die Näherungswerte können bei einer anderen Nullstelle landen, hin- und herspringen oder sich immer weiter entfernen.
 
 ## Häufige Fehler
@@ -46,4 +46,4 @@ Zur Kontrolle: $f(0{,}686) \approx 0{,}009$ ist schon fast null.
 - Minuszeichen verloren: Ist der Bruch negativ, wird $x_1$ **größer** als $x_0$
 - Gleichung nicht auf null gebracht: Bei $f(x) = 2$ gehört $f(x_0) - 2$ in den Zähler
 - Zwischenwert $x_1$ gerundet und damit weitergerechnet. Mit dem Taschenrechner-Speicher arbeiten.
-- $x_1$ als exakte Nullstelle angegeben. Es ist nur ein Näherungswert, also $\approx$ schreiben.
+- $x_1$ als exakte Nullstelle angegeben. Es ist fast immer nur ein Näherungswert. Exakt ist er nur, wenn $f(x_1) = 0$ ist.

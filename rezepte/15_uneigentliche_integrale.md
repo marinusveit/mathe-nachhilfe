@@ -39,7 +39,7 @@ $$\int_a^{\infty} f(x)\,dx = \lim_{b \to \infty} \int_a^b f(x)\,dx$$
 
 ## Typ 2: Integrand hat Polstelle
 
-$$\int_a^b f(x)\,dx \quad \text{wobei } \lim_{x \to c} f(x) = \pm\infty \text{ für ein } c \in [a;b]$$
+$$\int_a^b f(x)\,dx \quad \text{wobei } f \text{ an einer Stelle } c \in [a;b] \text{ gegen } +\infty \text{ oder } -\infty \text{ geht}$$
 
 ### Schritt-für-Schritt
 
@@ -47,7 +47,7 @@ $$\int_a^b f(x)\,dx \quad \text{wobei } \lim_{x \to c} f(x) = \pm\infty \text{ f
 2. **Grenze durch Limes ersetzen:**
    - Polstelle am linken Rand: $\displaystyle\lim_{\varepsilon \to 0^+} \int_{a+\varepsilon}^b f(x)\,dx$
    - Polstelle am rechten Rand: $\displaystyle\lim_{\varepsilon \to 0^+} \int_a^{b-\varepsilon} f(x)\,dx$
-   - Polstelle im Inneren: In zwei Integrale aufteilen
+   - Polstelle im Inneren: In zwei Integrale aufteilen und jeden Grenzwert einzeln bilden. Nur wenn **beide** endlich sind, konvergiert das Integral.
 3. **Stammfunktion** bestimmen, einsetzen, Grenzwert berechnen
 
 ### Beispiel
@@ -61,7 +61,7 @@ $$\int_{\varepsilon}^1 x^{-1/2}\,dx = \bigl[2\sqrt{x}\bigr]_{\varepsilon}^1 = 2 
 
 ## Deutung im Sachkontext
 
-Ein konvergentes uneigentliches Integral bedeutet: Obwohl der Bereich unendlich lang ist, ist die eingeschlossene Fläche endlich. Die Funktion nähert sich „schnell genug" der $x$-Achse an.
+Ein konvergentes uneigentliches Integral bedeutet: Obwohl der Bereich unendlich lang (Typ 1) oder unendlich hoch (Typ 2) ist, hat er einen endlichen Flächeninhalt.
 
 ## Häufige Fehler
 

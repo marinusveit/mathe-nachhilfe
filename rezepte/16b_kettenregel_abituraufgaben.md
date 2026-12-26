@@ -129,5 +129,5 @@ Das negative Vorzeichen bedeutet, dass die Konzentration **abnimmt**. Je höher 
 
 - **Aufgabe 1, 3, 5a („Zeigen/Nachweisen"):** vollständige Herleitung nötig; Endergebnis ohne Rechenweg = 0 BE.
 - **Aufgabe 2 („Bestimmen/Berechnen"):** sowohl Term als auch Zahlenwert angeben; Einheiten (falls im Sachkontext) nicht vergessen.
-- **Aufgabe 4 („Begründen"):** Argument in Worten, kurze Rechnung ok; der entscheidende Satz ist, dass $f'$ das Vorzeichen nicht wechselt und $f$ deshalb streng monoton steigt.
+- **Aufgabe 4 („Begründen"):** Argument in Worten, kurze Rechnung ok; entscheidend ist, dass $f'$ außer bei $0$ überall positiv ist und $f$ deshalb streng monoton steigt.
 - **Aufgabe 5b („Deuten"):** Antwortsatz im Sachkontext; reine Wiederholung der Formel reicht **nicht**.

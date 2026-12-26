@@ -5,8 +5,8 @@
 ![Graph von $\sqrt{x}$ (links) und zugehöriger Rotationskörper um die $x$-Achse (rechts)](assets/rotationsvolumen.png)
 
 ## Typische Aufgabenstellung
-> „Berechnen Sie das Volumen des Rotationskörpers, der durch Rotation des Graphen von $f$ um die $x$-Achse entsteht."
-> „Der Graph von $f$ wird im Intervall $[a;\,b]$ um die $y$-Achse rotiert. Bestimmen Sie das Volumen."
+> „Berechnen Sie das Volumen des Rotationskörpers, der durch Rotation des Flächenstücks zwischen dem Graphen von $f$ und der $x$-Achse um die $x$-Achse entsteht."
+> „Das Flächenstück rotiert um die $y$-Achse. Bestimmen Sie das Volumen des Körpers."
 
 ## Rotation um die x-Achse
 
@@ -33,8 +33,8 @@ $$V = \pi \cdot \int_c^d [f^{-1}(y)]^2 \, dy$$
 
 ### Schritt-für-Schritt
 
-1. **Umkehrfunktion** bestimmen: $f(x) = y \;\Rightarrow\; x = f^{-1}(y)$
-2. **Grenzen umrechnen**: $f(a)$ und $f(b)$ sind die neuen Grenzen ($y$-Werte!), der kleinere Wert kommt nach unten
+1. **Umkehrfunktion** bestimmen: $f(x) = y \;\Rightarrow\; x = f^{-1}(y)$. Liegt der Graph symmetrisch zur $y$-Achse, nur die rechte Hälfte nehmen.
+2. **Grenzen als $y$-Werte**: kleinste und größte Höhe des Flächenstücks
 3. **$[f^{-1}(y)]^2$ integrieren** nach $dy$
 4. **Mit $\pi$ multiplizieren**
 

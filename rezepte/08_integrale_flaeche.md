@@ -26,7 +26,7 @@
 1. **Grenzen** bestimmen. Sie können von $k$ abhängen.
 2. **Flächeninhalt $A(k)$** berechnen, $k$ dabei wie eine Zahl behandeln
 3. **Gleichung** $A(k) = 8$ nach $k$ auflösen
-4. **Prüfen**, ob $k$ zur Vorgabe passt (z.B. $k > 0$)
+4. **Prüfen**, ob $k$ zur Vorgabe passt (z.B. $k > 0$). Darf $k$ auch negativ sein, beide Fälle getrennt rechnen.
 
 **Beispiel:** $f_k(x) = k \cdot (4 - x^2)$ mit $k > 0$ hat die Nullstellen $-2$ und $2$ und verläuft dazwischen oberhalb der $x$-Achse.
 
