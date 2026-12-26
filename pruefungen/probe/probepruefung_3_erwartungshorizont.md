@@ -177,5 +177,5 @@ Anforderungsbereiche: I Wiedergeben, II Zusammenhänge herstellen, III Verallgem
 Notenpunkte nach den prozentualen Grenzen des KMS vom 23.07.2024, umgerechnet auf 50 BE und auf ganze BE aufgerundet:
 
 | BE mindestens | 48 | 45 | 43 | 40 | 38 | 35 | 33 | 30 | 28 | 25 | 23 | 20 | 17 | 14 | 10 |
-|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
+|------------------|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
 | Notenpunkte | 15 | 14 | 13 | 12 | 11 | 10 | 9 | 8 | 7 | 6 | 5 | 4 | 3 | 2 | 1 |
