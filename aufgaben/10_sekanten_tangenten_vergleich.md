@@ -82,7 +82,7 @@ Der Ladestand eines Akkus wird während des Ladens für $0 \leq t \leq 90$ model
 
 **b)** Berechnen Sie die momentane Änderungsrate des Ladestands zum Zeitpunkt $t = 20$ auf zwei Dezimalen genau. *(2 BE)*
 
-**c)** Bestimmen Sie auf eine Dezimale genau den Zeitpunkt, zu dem die momentane Änderungsrate mit der mittleren Änderungsrate aus Teilaufgabe a übereinstimmt, und deuten Sie diesen Zusammenhang geometrisch. *(3 BE)*
+**c)** Bestimmen Sie auf eine Dezimale genau den Zeitpunkt, zu dem die momentane Änderungsrate mit der mittleren Änderungsrate aus Teilaufgabe a übereinstimmt, und deuten Sie diesen Zusammenhang geometrisch. Rechnen Sie mit dem nicht gerundeten Wert aus Teilaufgabe a. *(3 BE)*
 
 **d)** Begründen Sie, dass für jeden Zeitpunkt $q$ mit $0 < q \leq 90$ die mittlere Änderungsrate im Zeitintervall $[0;q]$ größer ist als die momentane Änderungsrate zum Zeitpunkt $q$. *(2 BE)*
 

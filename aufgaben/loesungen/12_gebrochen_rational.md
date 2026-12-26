@@ -119,7 +119,7 @@ An der Polstelle fällt $f(x)$ für $x \to 1^-$ unbeschränkt und wächst für $
 
 ![Lösung zu Aufgabe 5: Graph von f mit gestrichelten Asymptoten](../assets/12_5.png){width=60%}
 
-**Ergebnis c):** Der Graph besteht aus zwei Ästen. Der linke verläuft unterhalb der schrägen Asymptote durch den Hochpunkt, der rechte oberhalb durch den Tiefpunkt.
+**Ergebnis c):** Der Graph besteht aus zwei Ästen. Der linke verläuft unterhalb der schrägen Asymptote durch den Hochpunkt $H(-1 \mid -2)$, der rechte oberhalb durch den Tiefpunkt $T(3 \mid 6)$.
 
 **Typischer Fehler:** Weil der Hochpunkt tiefer liegt als der Tiefpunkt, werden die beiden Bezeichnungen vertauscht. Zwischen den Punkten liegt aber die Polstelle, deshalb ist die Lage kein Widerspruch. Beim Zeichnen werden die Äste über die Polstelle hinweg verbunden.
 

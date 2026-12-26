@@ -66,7 +66,7 @@ Die Steigung $2$ der Geraden $AP$ ist die mittlere Änderungsrate zwischen $A$ u
 
 Die Steigung $0$ der Geraden $PB$ ist entsprechend ein Mittelwert von Steigungen, die alle kleiner als $f'(2)$ sind. Daher ist $f'(2) > 0$.
 
-**Ergebnis b):** Wegen der Rechtskrümmung nehmen die Tangentensteigungen von links nach rechts ab. Deshalb liegt die Tangentensteigung in $P$ zwischen den Steigungen der Geraden $AP$ und $PB$.
+**Ergebnis b):** Wegen der Rechtskrümmung nehmen die Tangentensteigungen von links nach rechts ab. Deshalb liegt die Tangentensteigung in $P$ zwischen den Steigungen der beiden Geraden, die $P$ mit $A$ und mit $B$ verbinden.
 
 **Typischer Fehler:** Die Tangentensteigung wird nur nach Augenmaß abgelesen. „Begründen Sie mithilfe des Krümmungsverhaltens" verlangt das Argument mit der abnehmenden Steigung, ein Ablesewert genügt nicht.
 

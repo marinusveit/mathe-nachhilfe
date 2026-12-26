@@ -28,11 +28,11 @@ Die $y$-Koordinate ist $3 \cdot 6 - 10 = 8$. Der Faktor $3$ ist positiv, die Art
 
 Der Radikand darf nicht negativ sein: $x + 4 \geq 0$, also $x \geq -4$.
 
-**Ergebnis a):** Verschiebung um vier nach links und um eins nach unten, $D_g = [-4;\infty[$
+**Ergebnis a):** Verschiebung um $4$ nach links und um $1$ nach unten, $D_g = [-4;\infty[$
 
 **b)** Es gilt $h(x) = -3 \cdot f(x)$. Alle $y$-Koordinaten werden mit $-3$ multipliziert.
 
-**Ergebnis b):** Streckung in $y$-Richtung mit dem Faktor drei und Spiegelung an der $x$-Achse
+**Ergebnis b):** Streckung in $y$-Richtung mit dem Faktor $3$ und Spiegelung an der $x$-Achse
 
 **c)** Es gilt $k(x) = f(-x)$. Das Minuszeichen steht im Argument, also werden die $x$-Koordinaten mit $-1$ multipliziert.
 
@@ -56,7 +56,7 @@ Der Punkt $(3 \mid 1)$ liegt auf $G_g$: $a \cdot (3 - 2)^2 + 3 = 1$, also $a = -
 2. Spiegelung an der $x$-Achse
 3. Verschiebung um $2$ nach rechts und um $3$ nach oben
 
-**Ergebnis b):** Streckung in $y$-Richtung mit dem Faktor zwei, Spiegelung an der $x$-Achse, dann Verschiebung um zwei nach rechts und um drei nach oben
+**Ergebnis b):** Streckung in $y$-Richtung mit dem Faktor $2$, Spiegelung an der $x$-Achse, dann Verschiebung um $2$ nach rechts und um $3$ nach oben
 
 **Typischer Fehler:** Die Verschiebung nach oben wird vor der Spiegelung ausgeführt. Dann wird sie mitgespiegelt und mitgestreckt, und der Scheitelpunkt liegt bei $(2 \mid -6)$ statt bei $(2 \mid 3)$.
 
@@ -159,7 +159,7 @@ Die Nullstellen von $f$ liegen jeweils um $1$ weiter links.
 3. Der Faktor $4$ streckt in $y$-Richtung.
 4. Der Summand $12$ verschiebt um $12$ nach oben.
 
-**Ergebnis a):** Streckung in $x$-Richtung mit dem Faktor $\frac{365}{2\pi}$, Verschiebung um achtzig nach rechts, Streckung in $y$-Richtung mit dem Faktor vier, Verschiebung um zwölf nach oben
+**Ergebnis a):** Streckung in $x$-Richtung mit dem Faktor $\frac{365}{2\pi}$, Verschiebung um $80$ nach rechts, Streckung in $y$-Richtung mit dem Faktor $4$, Verschiebung um $12$ nach oben
 
 **b)** Der Sinus hat den größten Wert $1$, also ist $4 + 12 = 16$ der größte Funktionswert.
 
@@ -221,7 +221,7 @@ Eine Verschiebung ändert den Unterschied zwischen größtem und kleinstem Wert 
 
 Die Spiegelung an der $y$-Achse führt auf $f(-x)$. Ersetzt man darin $x$ durch $x - 6$, so wird der gespiegelte Graph um $6$ nach rechts verschoben.
 
-**Ergebnis a):** Spiegelung an der $y$-Achse, dann Verschiebung um sechs nach rechts
+**Ergebnis a):** Spiegelung an der $y$-Achse, dann Verschiebung um $6$ nach rechts
 
 **b)** Bei der Spiegelung an der Geraden $x = 3$ bleibt die $y$-Koordinate $v$ gleich. Die neue $x$-Koordinate $w$ liegt auf der anderen Seite im gleichen Abstand, $3$ ist also der Mittelwert von $u$ und $w$:
 

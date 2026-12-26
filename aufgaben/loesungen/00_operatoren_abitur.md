@@ -50,13 +50,13 @@ $$y = -12 \cdot (x - 2) - 16 = -12x + 8$$
 
 **b)** Die Ableitung ist die momentane Änderungsrate. Ihre Einheit ist $1000\,\mathrm{m}^3$ pro Stunde. Das negative Vorzeichen bedeutet eine Abnahme.
 
-**Ergebnis b):** Vier Stunden nach Beobachtungsbeginn nimmt das Wasservolumen momentan um 1500 Kubikmeter pro Stunde ab.
+**Ergebnis b):** Vier Stunden nach Beobachtungsbeginn nimmt das Wasservolumen momentan um $1500$ Kubikmeter pro Stunde ab.
 
 **c)** Mittlere Änderungsrate als Differenzenquotient mit $H(2 \mid 5)$ und $T(6 \mid 1)$:
 
 $$\frac{1 - 5}{6 - 2} = \frac{-4}{4} = -1$$
 
-**Ergebnis c):** $\frac{1 - 5}{6 - 2} = -1$. Zwischen der zweiten und der sechsten Stunde nimmt das Volumen im Mittel um 1000 Kubikmeter pro Stunde ab.
+**Ergebnis c):** $\frac{1 - 5}{6 - 2} = -1$. Zwischen der zweiten und der sechsten Stunde nimmt das Volumen im Mittel um $1000$ Kubikmeter pro Stunde ab.
 
 **Typischer Fehler:** In b) wird $V'(4)$ als Volumen gedeutet („es fehlen 1500 Kubikmeter"). Dass etwas nicht stimmt, merkt man an der Einheit: Eine Ableitung nach der Zeit hat immer eine Einheit „pro Stunde".
 
@@ -68,7 +68,7 @@ $$\frac{1 - 5}{6 - 2} = \frac{-4}{4} = -1$$
 
 **b)** Das Argument $x - 3$ bewirkt eine Verschiebung um $3$ in positive $x$-Richtung. Der Faktor $2$ vor dem Funktionsterm bewirkt eine Streckung in $y$-Richtung. Die Reihenfolge der beiden Schritte ist hier beliebig.
 
-**Ergebnis b):** Der Graph wird um drei Einheiten in positive $x$-Richtung verschoben und mit dem Faktor zwei in $y$-Richtung gestreckt.
+**Ergebnis b):** Der Graph wird um $3$ Einheiten in positive $x$-Richtung verschoben und mit dem Faktor $2$ in $y$-Richtung gestreckt.
 
 **Typischer Fehler:** In a) wird nur die Gleichheit der Funktionswerte genannt. Dann könnten sich die Graphen auch schneiden. In b) wird wegen des Minuszeichens nach links verschoben. Kontrolle: Der Wert $f(0)$ geht bei $g$ in die Stelle $3$ ein, also rechts davon.
 
