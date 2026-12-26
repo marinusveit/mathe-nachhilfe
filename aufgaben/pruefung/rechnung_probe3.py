@@ -172,7 +172,7 @@ def _():
 
 @blatt("B1h")
 def _():
-    blatt.enthaelt("B1h", "auf Minuten genau", "auf $50$ Grad")
+    blatt.enthaelt("B1h", "Runden Sie auf ganze Minuten", "auf $50$ Grad")
     (zeit,) = nullstellen(W - 50, t, 0, 60)
     return Als(Gerundet(zeit, 0), danach="^ Minuten")
 

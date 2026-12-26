@@ -9,7 +9,7 @@ Stochastik-Grundlagen.
 | Ordner / Datei | Inhalt |
 |--------|--------|
 | `abitur_info.md` | Prüfungsformat, LehrplanPLUS-Inhalte, Themenhäufigkeit |
-| `rezepte/` | Schritt-für-Schritt-Rezepte (00–18) zu allen Analysis-Aufgabentypen |
+| `rezepte/` | Schritt-für-Schritt-Rezepte (00–19) zu allen Analysis-Aufgabentypen |
 | `cheatsheets/` | Kompakte Übersichten: Analysis, Grundfunktionen, Stochastik |
 | `lernplan.md` | Plan über 8 oder 4 Wochen: Rezepte, Übungssätze, Probeprüfungen |
 | `aufgaben/` | Übungssatz zu jedem Rezept in drei Stufen, Lösungsblätter, Prüfskripte (siehe `aufgaben/README.md`) |

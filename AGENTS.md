@@ -4,7 +4,7 @@
 ```
 abitur_info.md          # Prüfungsformat, Lehrplan, Themenhäufigkeit
 privat/stundenplan.md   # Gesamtplan (8 Sitzungen à 90 Min), schülerspezifisch, gitignored
-rezepte/                # Schritt-für-Schritt-Rezepte (00–18), assets/ mit Plots
+rezepte/                # Schritt-für-Schritt-Rezepte (00–19), assets/ mit Plots
 cheatsheets/            # Kompakte Übersichten (analysis, grundfunktionen, stochastik)
 lernplan.md             # Plan über 8 und 4 Wochen
 aufgaben/               # Übungssätze (Nummer = zugehöriges Rezept), loesungen/, pruefung/ (Nachrechnung)
