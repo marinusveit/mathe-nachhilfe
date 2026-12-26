@@ -268,7 +268,7 @@ $$n(x) = -\frac{1}{f'(a)} \cdot (x - a) + f(a)$$
 | fällt ↘ | $f' < 0$ | $F$ ist nach unten gekrümmt |
 | Nullstelle mit Vorzeichenwechsel | — | Hoch- oder Tiefpunkt (Extremum) in $F$ |
 
-> Merksatz: **Eine Stufe hoch = Steigung ablesen. Eine Stufe runter = Fläche integrieren.**
+> Merksatz: **Eine Stufe runter ($f \to f'$) = Steigung ablesen. Eine Stufe hoch ($f \to F$) = Fläche integrieren.**
 
 → [Rezept 03: Graphen zuordnen](../rezepte/03_graphen_zuordnen.md)
 

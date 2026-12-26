@@ -8,7 +8,9 @@
 > „Ordnen Sie die Graphen den Funktionen $f$, $f'$ und $F$ zu."
 > „Der Graph zeigt $f'(x)$. Bestimmen Sie, wo $f$ Extrema/Wendepunkte hat."
 
-## Kernregel: Eine Stufe hoch = Steigung, eine Stufe runter = Fläche
+## Kernregel: Eine Stufe runter = Steigung, eine Stufe hoch = Fläche
+
+Die Stufen von oben nach unten: $F$, $f$, $f'$, $f''$. Von $f$ **runter** zu $f'$ liest du Steigungen ab, von $f$ **hoch** zu $F$ sammelst du Flächen auf (unter der $x$-Achse zählen sie negativ).
 
 | Wenn du siehst … | … dann gilt für die Funktion DARÜBER |
 |---|---|
