@@ -171,7 +171,7 @@ def _():
     anzahl = lambda w: len(extrema(F9.subs(a, w)))
     lo, hi = rand
     assert [anzahl(w) for w in (lo - 1, lo, 0, hi, hi + 1)] == [2, 0, 0, 0, 2]
-    return abgeschlossen(lo, hi)
+    return Als(abgeschlossen(lo, hi), r"(?<![a-zA-Z])a(?![a-zA-Z])[^a-zA-Z]*(?:\\(?:in|leq)|$)")
 
 
 @blatt("9b")

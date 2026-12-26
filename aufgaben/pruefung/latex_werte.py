@@ -640,8 +640,11 @@ def kettenfehler(formel: str, bekannt: dict | None = None) -> tuple[int, list[st
             except (Unlesbar, IndexError):
                 unlesbar.append(t)
                 continue
-            if not isinstance(w, (list, sp.Symbol)):
+            if not isinstance(w, list):
                 glieder.append((t, w))
+        # Ein einzelner Buchstabe ist ein Name ($A = 3$), außer die anderen Glieder hängen von ihm ab ($f'(x) = x$).
+        glieder = [(t, w) for t, w in glieder if not isinstance(w, sp.Symbol)
+                   or t != glieder[0][0] and any(w in v.free_symbols for _, v in glieder if v != w and not isinstance(v, Naeherung))]
         aufruf = [bool(re.search(r"[a-zA-Z]'*\s*(?:_\w)?'*\s*\(", t)) for t, _ in glieder]
         davor = geprueft
         for i, ((ta, a), (tb, b)) in enumerate(zip(glieder, glieder[1:])):

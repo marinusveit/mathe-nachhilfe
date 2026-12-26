@@ -10,9 +10,10 @@ from collections import Counter
 from pathlib import Path
 
 import pytest
+import sympy as sp
 
 import blatt as bl
-from latex_werte import Naeherung, definitionen, gleich, kettenfehler, loesungsfehler, werte
+from latex_werte import Naeherung, definitionen, gleich, kettenfehler, loesungsfehler, saeubern, sym, teile_oben, werte
 from rechnen import BLAETTER, Als, Aussage, Begruendung, Gerundet, Grenzfall
 
 PAARE = bl.blattpaare()
@@ -47,7 +48,7 @@ def _angaben(zeile: str) -> list[tuple]:
         if stelle is None and r"\to" in formel and danach.strip() == "für" and i + 1 < len(treffer):
             naechste = STELLE.fullmatch((treffer[i + 1].group(2) or "").strip())
             stelle = naechste.group(1) if naechste else None
-        aus += [(w, davor + formel, danach, stelle) for w in werte(formel)]
+        aus += [(w, davor + formel, danach, stelle, formel) for w in werte(formel)]
     return aus
 
 
@@ -56,13 +57,36 @@ def _stelle(s: str) -> str:
 
 
 def _passt(erwartet, angabe) -> bool:
-    w, davor, danach, stelle = angabe
+    w, davor, danach, stelle, formel = angabe
     if isinstance(erwartet, Als):
         return (bool(re.search(erwartet.davor, davor)) and not (erwartet.nicht and re.search(erwartet.nicht, davor))
                 and bool(re.search(erwartet.danach, danach)) and _passt_wert(erwartet.wert, w))
     if isinstance(erwartet, Grenzfall):
-        return stelle is not None and _stelle(stelle) == _stelle(erwartet.stelle) and _passt_wert(erwartet.wert, w)
+        striche = max(map(len, re.findall(r"[a-zA-Z](?:_\w|_\{\w+\})?('+)", formel)), default=0)
+        return striche == erwartet.ordnung and stelle is not None and _stelle(stelle) == _stelle(erwartet.stelle) and _passt_wert(erwartet.wert, w)
     return stelle is None and not BEDEUTUNG.search(davor) and _passt_wert(erwartet, w)
+
+
+def _nur_gerundet(erwartet, angaben) -> bool:
+    """Der exakte Wert fehlt, nur eine Näherung steht da."""
+    e = erwartet.wert if isinstance(erwartet, (Als, Grenzfall)) else erwartet
+    return not isinstance(e, (Gerundet, tuple)) and all(isinstance(w[0], Naeherung) for w in angaben if _passt(erwartet, w))
+
+
+def namensfehler(zeile: str) -> list[str]:
+    """Ein Name mit zwei verschiedenen Werten ($x_1 = 0$, $x_1 = 3$) oder ein Name, der von sich selbst abhängt ($x = 2x$)."""
+    aus, belegt = [], {}
+    for formel in bl.formeln(zeile):
+        for _, stueck in teile_oben(saeubern(formel), [","]):
+            m = re.fullmatch(r"\s*([a-zA-Z](?:_(?:\w|\{\w+\}))?)\s*(?:=|\\approx)(.+)", stueck, re.S)
+            if not m or r"\pm" in stueck:
+                continue
+            name, exakt = m.group(1), [w for w in werte(stueck) if isinstance(w, sp.Expr)]
+            if any(sym(re.sub(r"[{}]", "", name)) in w.free_symbols for w in exakt):
+                aus.append(f"{name} steht auf beiden Seiten: {stueck}")
+            if "_" in name and exakt and any(not gleich(exakt[0], w) for w in belegt.setdefault(name, exakt)):
+                aus.append(f"{name} hat zwei Werte: {stueck}")
+    return aus
 
 
 def _passt_wert(erwartet, w) -> bool:
@@ -86,10 +110,14 @@ def test_ergebnis(name, loes, schluessel):
     erwartet = _flach(BLAETTER[name].eintraege[schluessel]())
     assert None not in erwartet and erwartet, "die Rechnung liefert nichts zurück (Begruendung() bei reinem Text)"
     for urteil in [e for e in erwartet if isinstance(e, Aussage)]:
+        assert not re.search(r"\b(?:nicht|kein\w*|weder|un)\s*(?:wahr|falsch)", zeile), f"verneintes Urteil: {zeile}"
         assert re.findall(r"\b(wahr|falsch)\b", zeile) == ["wahr" if urteil.wahr else "falsch"], f"Urteil stimmt nicht: {zeile}"
     erwartet = [e for e in erwartet if not isinstance(e, (Aussage, Begruendung))]
+    assert not (doppelt := namensfehler(zeile)), f"{doppelt}\nZeile: {zeile}"
     angaben = _angaben(zeile)
     fehlt = [e for e in erwartet if not any(_passt(e, w) for w in angaben)]
+    gerundet = [e for e in erwartet if e not in fehlt and _nur_gerundet(e, angaben)]
+    assert not gerundet, f"\nnur als Näherung angegeben, erwartet ist der exakte Wert oder Gerundet(...): {gerundet}\nZeile: {zeile}"
     # Ein exakter Wert darf zusätzlich gerundet dastehen (und umgekehrt), alles andere ist zu viel.
     werte_ohne_rundung = [e.wert if isinstance(e, Gerundet) else e for e in _werte(erwartet)]
     zuviel = [w[0] for w in angaben if not any(_passt(e, w) for e in erwartet) and not (w[3] is None and any(gleich(e, w[0]) for e in werte_ohne_rundung if not isinstance(e, tuple)))]

@@ -235,6 +235,8 @@ def _():
     verschoben(zeile, "y", dy)
     gespiegelt(zeile, None)
     gestreckt(zeile, "xy")
+    faktoren = re.findall(r"([xy])-Richtung mit dem Faktor (.+?)(?=, Verschiebung)", zeile)
+    assert [(achse, gleich(term(wert_), {"x": kx, "y": ky}[achse])) for achse, wert_ in faktoren] == [("x", True), ("y", True)], zeile
     return [Als(kx, "Faktor"), Als(ky, "Faktor"), Als(dx, SCHIEB, danach="rechts"), Als(dy, SCHIEB, danach="oben")]
 
 

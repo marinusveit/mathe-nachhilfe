@@ -134,7 +134,7 @@ def _():
 @blatt("B1c")
 def _():
     blatt.enthaelt("B1c", r"$x \to 2\sqrt{2}$")
-    return Grenzfall(r"2\sqrt{2}", grenzwert(FB.diff(x), G, seite="-"))
+    return Grenzfall(r"2\sqrt{2}", grenzwert(FB.diff(x), G, seite="-"), 1)
 
 
 def _erster_quadrant():

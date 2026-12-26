@@ -36,10 +36,13 @@ class Als:
 
 @dataclass(frozen=True)
 class Grenzfall:
-    """Grenzwert mit Stelle in LaTeX: Grenzfall(r"-\\infty", 0), Grenzfall("0^+", oo), Grenzfall("2", 5)."""
+    """Grenzwert mit Stelle in LaTeX: Grenzfall(r"-\\infty", 0), Grenzfall("0^+", oo), Grenzfall("2", 5).
+
+    `ordnung` ist die Zahl der Ableitungsstriche an der Funktion: Grenzfall("0^+", oo, 1) für f'."""
 
     stelle: str
     wert: object
+    ordnung: int = 0
 
 
 @dataclass(frozen=True)
@@ -77,6 +80,13 @@ maximum, minimum = _art("Maxim|maxim|größte|höchste", "Minim|minim|kleinste|n
 # --------------------------------------------------------------------------- Zugriff auf das Aufgabenblatt
 
 BLAETTER: dict[str, "Blatt"] = {}
+
+
+def _steht_in(stueck: str, text: str) -> bool:
+    """Teiltext, der keine Zahl anschneidet: „f(x) = 1" steht nicht in „f(x) = 10" oder „f(x) = 1{,}5"."""
+    vorn = r"(?<!\d)(?<!\d\{,\})" if stueck[:1].isdigit() else ""
+    hinten = r"(?!\d|\{,\}\d)" if stueck[-1:].isdigit() else ""
+    return bool(re.search(vorn + re.escape(stueck) + hinten, text))
 
 
 class Blatt:
@@ -121,9 +131,9 @@ class Blatt:
         nr, _ = self._nummer(stelle)
         text = self.text(stelle)
         for stueck in stuecke:
-            assert stueck in text, f"Aufgabe {stelle} enthält nicht mehr {stueck!r}"
+            assert _steht_in(stueck, text), f"Aufgabe {stelle} enthält nicht mehr {stueck!r}"
             teile = bl.formeln(stueck) or [stueck]
-            self.gelesen[nr] |= {f for f in bl.formeln(text) if any(teil in f for teil in teile)}
+            self.gelesen[nr] |= {f for f in bl.formeln(text) if any(_steht_in(teil, f) for teil in teile)}
 
     def ungelesen(self) -> list[str]:
         """Formeln mit Zahlen oder Gleichungen, die keine Rechnung gelesen hat."""
@@ -201,6 +211,8 @@ def extrema(f, var=x, links=None, rechts=None) -> list[tuple[str, tuple]]:
     aus, abl = [], sp.diff(f, var)
     stellen = nullstellen(abl, var, links, rechts)
     for s in stellen:
+        if s in (links, rechts):
+            continue
         art = {(1, -1): "H", (-1, 1): "T"}.get(_wechsel(abl, s, var, stellen))
         if art:
             aus.append((art, (s, wert(f, s, var))))

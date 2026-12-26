@@ -138,7 +138,7 @@ def _():
     blatt.enthaelt("B1", r"$0 \leq x \leq 12$", "Kubikmetern pro Stunde", "Zeit in Stunden")
     ((_, (stelle, hoechst)),) = extrema(FB, x, 0, 12)
     assert hoechst > FB.subs(x, 0) and hoechst > FB.subs(x, 12)
-    return [Als(FB.subs(x, 0), danach="^ Kubikmeter pro Stunde"), Als(stelle, danach="^ Stunde"), Als(hoechst, danach="^ Kubikmetern pro Stunde")]
+    return [Als(FB.subs(x, 0), danach="^ Kubikmeter pro Stunde"), Als(stelle, danach="^ Stunde"), Als(Gerundet(hoechst, 2), danach="^ Kubikmetern pro Stunde am größten")]
 
 
 @blatt("B1g")
@@ -155,7 +155,7 @@ def _():
 @blatt("B1h")
 def _():
     blatt.enthaelt("B1h", "eine Dezimale", "ersten sechs Stunden")
-    return Als(Gerundet(integral(FB, 0, 6), 1), danach="^ Kubikmeter")
+    return Als(Gerundet(integral(FB, 0, 6), 1), danach="^ Kubikmeter(?! pro)")
 
 
 @blatt("B1i")
@@ -166,7 +166,7 @@ def _():
     assert stelle > 1 and g.subs(x, 0) > 0 > g.subs(x, 12)
     schritt = 5 - wert(g, 5) / wert(g.diff(x), 5)
     assert abs(float(schritt) - stelle) < 0.005
-    return Gerundet(schritt, 2)
+    return Als(Gerundet(schritt, 2), "x_1")
 
 
 @blatt("B1j")

@@ -247,7 +247,7 @@ def _():
 @blatt("7d")
 def _():
     blatt.enthaelt("7d", r"$t \to 16^-$")
-    return Grenzfall("16^-", grenzwert(_boot()[1].diff(t), 16, t, "-"))
+    return Grenzfall("16^-", grenzwert(_boot()[1].diff(t), 16, t, "-"), 1)
 
 
 F8 = blatt.gegeben("8", "f")

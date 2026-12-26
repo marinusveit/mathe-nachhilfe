@@ -163,7 +163,7 @@ def _():
 @blatt("7c")
 def _():
     blatt.enthaelt("7c", r"\lim_{t \to \infty} v'(t)")
-    return Grenzfall(UNENDLICH, grenzwert(V7.diff(t), oo, t))
+    return Grenzfall(UNENDLICH, grenzwert(V7.diff(t), oo, t), 1)
 
 
 @blatt("7d")
@@ -186,7 +186,7 @@ def _():
 @blatt("8b")
 def _():
     blatt.enthaelt("8b", r"$x \to 5^-$")
-    return Grenzfall("5^-", grenzwert(F8.diff(x), 5, seite="-"))
+    return Grenzfall("5^-", grenzwert(F8.diff(x), 5, seite="-"), 1)
 
 
 def _zerlegt9():

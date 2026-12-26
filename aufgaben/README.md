@@ -23,7 +23,7 @@ Aufgabenblatt:
 Lösungsblatt:
 
 - Gleicher Aufgabenkopf, je Teilaufgabe `**a)** ` mit vollständigem Rechenweg.
-- Danach eine Zeile `**Ergebnis a):** ...` (ohne Teilaufgaben `**Ergebnis:** ...`). Alle Formeln darin werden mit der Rechnung verglichen, in beide Richtungen. Es stehen dort nur die gefragten Ergebnisse. Bei Begründungen genügt ein Satz ohne Formel.
+- Danach eine Zeile `**Ergebnis a):** ...` (ohne Teilaufgaben `**Ergebnis:** ...`). Alle Werte darin werden mit der Rechnung verglichen, in beide Richtungen. Namen und Einheiten prüft das Skript nur, wo die Rechnung sie mit `Als(...)` verlangt. Es stehen dort nur die gefragten Ergebnisse. Bei Begründungen genügt ein Satz ohne Formel.
 - Am Ende jeder Aufgabe ein Absatz `**Typischer Fehler:** ...`.
 - Gleichungen werden Glied für Glied geprüft, auch gegen den Funktionsterm der Aufgabe: `f'(x) = ...`, `f(3) = ...`, `F(b) - F(a)`. Ein Term mit Variable gegen eine Zahl (`f'(x) = 2x - 4 = 0`) gilt als Bestimmungsgleichung.
 - In einer Aufgabe steht jeder Funktionsname für genau einen Term, sofern ihn nicht eine Teilaufgabe selbst neu einführt.
@@ -48,5 +48,5 @@ Eulersche Zahl als `\mathrm{e}`, Differential als `\,\mathrm{d}x`, Dezimalkomma 
 Jede Rechnung liest ihre Angaben aus dem Aufgabenblatt und rechnet selbst. Das Lösungsblatt wird dafür nicht geöffnet, Ergebnisse stehen nicht als Zahlen im Skript. Hilfen stehen in `pruefung/rechnen.py`:
 
 - `blatt.gegeben("5", "f")` liest den Funktionsterm, `blatt.enthaelt("7", r"T(2 \mid -8)")` bindet jede andere Angabe. Eine Formel mit Zahlen, die keine Rechnung liest, macht den Lauf rot.
-- Rückgabe: Werte, Terme, Punkte als Tupel, Mengen. Mit Bedeutung: `hoch(p)`, `tief(p)`, `steigt(menge)`, `Grenzfall(r"-\infty", 0)`, `Gerundet(wert, 2)`, `Als(wert, davor="...", danach="...")`, `Aussage(True)`.
+- Rückgabe: Werte, Terme, Punkte als Tupel, Mengen. Mit Bedeutung: `hoch(p)`, `tief(p)`, `steigt(menge)`, `Grenzfall(r"-\infty", 0)` (für $f'$ mit `1` als drittem Wert), `Gerundet(wert, 2)`, `Als(wert, davor="...", danach="...")`, `Aussage(True)`.
 - `Begruendung()` steht für reinen Text. Das Skript prüft dann nur die Fakten dahinter, den Wortlaut prüft ein Mensch.

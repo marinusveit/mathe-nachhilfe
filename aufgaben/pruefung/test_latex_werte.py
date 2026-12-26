@@ -3,7 +3,8 @@ import pytest
 import sympy as sp
 
 from latex_werte import Unlesbar, abgeschlossen, definitionen, gleich, intervall, kettenfehler, loesungsfehler, offen, reell_ohne, sym, werte
-from rechnen import extrema, integral, nullstellen
+from rechnen import Grenzfall, _steht_in, extrema, integral, nullstellen
+from test_blaetter import _angaben, _nur_gerundet, _passt, namensfehler
 
 x, k = sym("x"), sym("k")
 
@@ -57,7 +58,7 @@ def test_ketten_mit_bekannter_funktion():
     bekannt = definitionen([r"f(x) = x^3 - 6x^2 + 9x"])
     for richtig in (r"f''(x) = 6x - 12", r"f(3) = 27 - 54 + 27 = 0", r"f'(x) = 0", r"f'(2) = -3"):
         assert not kettenfehler(richtig, bekannt)[1]
-    for falsch in (r"f''(x) = 6x - 99", r"f'(2) = 3", r"f(-x) = f(x)"):
+    for falsch in (r"f'(x) = x", r"f''(x) = 6x - 99", r"f'(2) = 3", r"f(-x) = f(x)"):
         assert kettenfehler(falsch, bekannt)[1]
 
 
@@ -71,6 +72,7 @@ def test_vergleiche_und_loesungen():
 
 def test_rechenhelfer():
     assert len(extrema(x**3 / 3 - x**2 / 40000)) == 2
+    assert extrema(x**2, x, 0, 4) == []  # Randpunkte zählen nicht
     assert nullstellen(x - 1, x, -100, 100) == [1]
     assert nullstellen(1 / (x - sp.Rational(1, 200))) == []
     assert integral(sp.exp(-x), 0, sp.oo) == 1
@@ -78,3 +80,18 @@ def test_rechenhelfer():
     assert integral(1 / x, 1, sp.oo) == sp.oo
     with pytest.raises(AssertionError):
         integral(1 / x, -1, 1)
+
+
+@pytest.mark.parametrize("zeile", ["$x_1 = 0$, $x_1 = 3$", r"$x = 8\mathrm{e}^{-0{,}5x}$"])
+def test_namensfehler(zeile):
+    assert namensfehler(zeile) and not namensfehler("$x_1 = 0$, $x_2 = 3$, $y = 2x$")
+
+
+def test_angabe_nicht_angeschnitten():
+    assert _steht_in("f(x) = 1", "f(x) = 1$") and not _steht_in("f(x) = 1", "f(x) = 10") and not _steht_in("f(x) = 1", "f(x) = 1{,}5")
+
+
+def test_grenzwert_der_ableitung_und_exakter_wert():
+    (angabe,) = _angaben(r"$f'(x) \to \infty$ für $x \to 0^+$")
+    assert _passt(Grenzfall("0^+", sp.oo, 1), angabe) and not _passt(Grenzfall("0^+", sp.oo), angabe)
+    assert _nur_gerundet(sp.sqrt(2), _angaben(r"$c \approx 1{,}4$")) and not _nur_gerundet(sp.sqrt(2), _angaben(r"$c = \sqrt{2} \approx 1{,}4$"))
