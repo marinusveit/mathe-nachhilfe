@@ -174,7 +174,7 @@ Der Vorgang beginnt bei $t = 0$. Bei $t = 16$ ist das Seil noch $2\,\mathrm{m}$ 
 
 Für $t \geq 24$ wäre die Seillänge $10 - 0{,}5t$ höchstens $-2$, also negativ. Das ist nicht möglich. Der Term ist dort nur definiert, weil die Seillänge quadriert wird.
 
-**Ergebnis b):** $D = ]-\infty;16] \cup [24;\infty[$, im Sachzusammenhang sinnvoll: $[0;16]$. Für spätere Zeitpunkte wäre die Seillänge negativ.
+**Ergebnis b):** $D = ]-\infty;16] \cup [24;\infty[$, im Sachzusammenhang sinnvoll: $[0;16]$. Im zweiten Teilintervall wäre die Seillänge negativ.
 
 **c)** Abgeleitet wird $a(t) = \sqrt{0{,}25t^2 - 10t + 96}$ mit der Kettenregel, die innere Ableitung ist $0{,}5t - 10$:
 

@@ -214,7 +214,7 @@ Art des Extremums: $t'$ hat im Intervall $[0;100]$ nur diese eine Nullstelle, un
 
 $$t\left(\sqrt{\frac{80}{3}}\right) = \frac{100 - \sqrt{\frac{80}{3}}}{6} + \frac{\sqrt{\frac{80}{3} + 400}}{1{,}5} \approx 29{,}6$$
 
-**Ergebnis c):** Die Zeit ist am kleinsten für $x = \sqrt{\frac{80}{3}} \approx 5{,}2$. Sie beträgt dann $t\left(\sqrt{\frac{80}{3}}\right) \approx 29{,}6$ Sekunden.
+**Ergebnis c):** Die Zeit ist am kleinsten für $x = \sqrt{\frac{80}{3}} \approx 5{,}2$. Sie beträgt dann $t \approx 29{,}6$ Sekunden.
 
 **Typischer Fehler:** In b) wird die $1{,}5$ im Nenner nicht mit der $6$ zusammengebracht, sondern die Nenner werden addiert. In c) wird beim Quadrieren der Faktor $4$ vergessen, dann steht $4x^2$ statt $16x^2$ da. Eine Probe in $4x = \sqrt{x^2 + 400}$ deckt das auf.
 
