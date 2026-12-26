@@ -70,4 +70,4 @@ Der Wasserstand an einer Messstelle der Küste wird modellhaft durch die Funktio
 
 **h)** Berechnen Sie den durchschnittlichen Wasserstand in den ersten sechs Stunden auf zwei Dezimalen genau. *(3 BE)*
 
-**i)** Geben Sie einen Zeitpunkt an, zu dem der Wasserstand am schnellsten steigt, und berechnen Sie die zugehörige momentane Änderungsrate auf zwei Dezimalen genau. Verwenden Sie einen Zeitpunkt mit $0 < t \leq 12$. *(2 BE)*
+**i)** An einer anderen Messstelle beträgt der höchste Wasserstand $6$ Meter und der niedrigste $2$ Meter. Zwischen zwei aufeinanderfolgenden Höchstständen vergehen $10$ Stunden. Geben Sie einen Term einer Funktion $q$ an, die den Wasserstand an dieser Messstelle modellhaft beschreiben kann. *(2 BE)*

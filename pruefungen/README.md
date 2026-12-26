@@ -11,6 +11,9 @@ Offizielle illustrierende Prüfungsaufgaben des ISB für das neue G9-Format:
 - Hinweise zur mündlichen Prüfung und Kolloquium-Beispiele
 - Übersicht Prüfungsformat, KMS, Kontaktbrief, Hilfsmittel-Info
 
+### `probe/` -- Eigene Probeprüfungen Analysis
+Drei selbst erstellte Prüfungen im Format ab 2026 (Teil A 20 BE, Teil B 30 BE, 150 Minuten), je mit Erwartungshorizont.
+
 ### `isb_abitur/` -- Echte Abiturprüfungen 2020--2025 (Priorität 2)
 Vollständige Prüfungen (G8) vom ISB Bayern, je Jahrgang:
 - `pruefungsteil_a.pdf` -- hilfsmittelfreier Teil

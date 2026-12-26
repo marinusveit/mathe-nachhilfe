@@ -6,7 +6,9 @@ abitur_info.md          # Prüfungsformat, Lehrplan, Themenhäufigkeit
 privat/stundenplan.md   # Gesamtplan (8 Sitzungen à 90 Min), schülerspezifisch, gitignored
 rezepte/                # Schritt-für-Schritt-Rezepte (00–18), assets/ mit Plots
 cheatsheets/            # Kompakte Übersichten (analysis, grundfunktionen, stochastik)
-aufgaben/               # Drill-Aufgabenblätter (Nummer = zugehöriges Rezept)
+lernplan.md             # Plan über 8 und 4 Wochen
+aufgaben/               # Übungssätze (Nummer = zugehöriges Rezept), loesungen/, pruefung/ (Nachrechnung)
+druck/                  # Druckfassungen nach dist/ (gitignored)
 pruefungen/             # Altprüfungen (ISB/IQB/IlluPA) + Musterlösungen
 utils/                  # Gemeinsamer Python-Code (z.B. Manim-Mixins)
 sitzung_XX/             # Material pro Sitzung
@@ -29,6 +31,11 @@ sitzung_XX/             # Material pro Sitzung
   `\infty`, `\to`, `\gg`. In Tabellen Betragsstriche als `\lvert \dots \rvert` schreiben,
   damit sie nicht die Zellentrennung stören. Fließtext-Pfeile (↗, ↘, ←) und Häkchen sind
   okay, solange sie nicht in einer Formel stehen.
+
+## Übungssätze und Probeprüfungen
+- Form der Blätter: `aufgaben/README.md`. Sie ist fest, weil `just verify` die Ergebniszeilen und Gleichungen liest.
+- Jede neue oder geänderte Aufgabe braucht eine Rechnung in `aufgaben/pruefung/rechnung_*.py`, die ihre Angaben
+  aus dem Aufgabenblatt liest und keine Ergebnisse aus dem Lösungsblatt übernimmt.
 
 ## Rezept-Querverweise
 Rezepte bauen aufeinander auf. Damit die Schülerin beim Lesen schnell zurückspringen kann,
@@ -65,6 +72,8 @@ source .venv/bin/activate
 manim -pql sitzung_XX/manim/scene.py ClassName   # Preview (480p)
 manim -pqh sitzung_XX/manim/scene.py ClassName   # HQ (1080p)
 jupyter lab sitzung_XX/notebook.ipynb             # Notebook starten
+just verify                                      # Übungssätze und Probeprüfungen nachrechnen
+just pdf                                         # Druckfassungen nach dist/ bauen
 pytest sitzung_XX/                                # Tests einer Sitzung
 pytest -q sitzung_0*                              # alle Sitzungstests (132, rund 20 s)
 ```

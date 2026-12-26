@@ -193,10 +193,10 @@ def _():
 
 @blatt("B1i")
 def _():
-    blatt.enthaelt("B1i", r"$0 < t \leq 12$", "zwei Dezimalen")
-    rate = P.diff(t)
-    kandidaten = [s for s in nullstellen(rate.diff(t), t, 0, 12) if 0 < s <= 12]
-    groesste = max(wert(rate, s, t) for s in kandidaten)
-    zeiten = [s for s in kandidaten if wert(rate, s, t) == groesste]
-    assert len(zeiten) == 1 and all(float(rate.subs(t, R(i, 10))) <= float(groesste) + 1e-12 for i in range(1, 121))
-    return [zeiten[0], Als(Gerundet(groesste, 2), rf"p'\({zeiten[0]}\)", danach="^ Meter pro Stunde")]
+    blatt.enthaelt("B1i", "höchste Wasserstand $6$ Meter", "niedrigste $2$ Meter", "Höchstständen vergehen $10$ Stunden")
+    mitte, ausschlag, faktor = sp.symbols("m a w", positive=True)
+    lsg = sp.solve([mitte + ausschlag - 6, mitte - ausschlag - 2, faktor * 10 - 2 * pi], [mitte, ausschlag, faktor], dict=True)[0]
+    pegel = lsg[ausschlag] * sin(lsg[faktor] * t) + lsg[mitte]
+    hoechst = [p for p in hochpunkte(pegel, t, 0, 25)]
+    assert [p[1] for p in hoechst] == [6, 6, 6] and hoechst[1][0] - hoechst[0][0] == 10
+    return pegel  # offene Aufgabe: das Blatt nennt die Sinusform ohne Verschiebung als Beispiel

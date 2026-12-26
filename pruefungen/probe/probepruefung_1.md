@@ -60,14 +60,18 @@ Gegeben ist die in $\mathbb{R}$ definierte Funktion $f$ mit $f(x) = 4 \cdot (x +
 
 **d)** Untersuchen Sie, ob das Flächenstück, das $G_f$ und die $x$-Achse für $x \geq -1$ begrenzen, einen endlichen Inhalt hat, und geben Sie diesen gegebenenfalls an. *(3 BE)*
 
-**e)** $G_f$ besitzt an der Stelle $3$ einen Wendepunkt (Nachweis nicht erforderlich). Zeigen Sie, dass die Tangente an $G_f$ in diesem Punkt die $x$-Achse an der Stelle $7$ schneidet. *(4 BE)*
+**e)** Zeigen Sie, dass $G_f$ an der Stelle $3$ einen Wendepunkt besitzt. *(2 BE)*
 
-Nach einem Gewitter fließt Regenwasser in ein Rückhaltebecken. Für $0 \leq x \leq 12$ beschreibt $f(x)$ modellhaft die momentane Zuflussrate in Kubikmetern pro Stunde. Dabei ist $x$ die seit Beobachtungsbeginn vergangene Zeit in Stunden.
+Nach einem Gewitter fließt Regenwasser in ein Rückhaltebecken, das zu Beobachtungsbeginn bereits Wasser enthält. Für $0 \leq x \leq 12$ beschreibt $f(x)$ modellhaft die momentane Zuflussrate in Kubikmetern pro Stunde. Dabei ist $x$ die seit Beobachtungsbeginn vergangene Zeit in Stunden. Die Abbildung zeigt $G_f$ in diesem Bereich.
+
+![Abbildung zu Aufgabe B1: Graph der Zuflussrate](../../aufgaben/assets/probe1_b1.png){width=75%}
 
 **f)** Geben Sie die Bedeutung des $y$-Achsenabschnitts und des Extrempunkts von $G_f$ im Sachzusammenhang an. *(2 BE)*
 
-**g)** Berechnen Sie auf eine Dezimale genau, wie viele Kubikmeter Wasser in den ersten sechs Stunden zufließen. *(3 BE)*
+**g)** Bestimmen Sie mithilfe der Abbildung auf Stunden genau, ab welchem Zeitpunkt die Zuflussrate kleiner als $1$ Kubikmeter pro Stunde ist. *(2 BE)*
 
-**h)** Während des gesamten Zeitraums fließen konstant $2$ Kubikmeter Wasser pro Stunde aus dem Becken ab. Das Wasservolumen im Becken ist zu dem Zeitpunkt $x > 1$ am größten, zu dem $f(x) = 2$ gilt. Bestimmen Sie für diesen Zeitpunkt einen Näherungswert, indem Sie für die Funktion $g$ mit $g(x) = f(x) - 2$ den ersten Schritt des Newton-Verfahrens mit dem Startwert $5$ durchführen. Geben Sie das Ergebnis auf zwei Dezimalen genau an. *(3 BE)*
+**h)** Berechnen Sie auf eine Dezimale genau, wie viele Kubikmeter Wasser in den ersten sechs Stunden zufließen. *(3 BE)*
 
-**i)** Betrachtet wird die Schar der in $\mathbb{R}$ definierten Funktionen $f_a$ mit $f_a(x) = 4 \cdot (x + a) \cdot \mathrm{e}^{-0{,}5x}$ und $a \in \mathbb{R}$. Jeder Graph der Schar hat genau einen Hochpunkt. Bestimmen Sie eine Gleichung der Kurve, auf der alle diese Hochpunkte liegen. *(3 BE)*
+**i)** Während des gesamten Zeitraums fließen konstant $2$ Kubikmeter Wasser pro Stunde aus dem Becken ab. Das Wasservolumen im Becken ist zu dem Zeitpunkt $x > 1$ am größten, zu dem $f(x) = 2$ gilt. Bestimmen Sie für diesen Zeitpunkt einen Näherungswert, indem Sie für die Funktion $g$ mit $g(x) = f(x) - 2$ den ersten Schritt des Newton-Verfahrens mit dem Startwert $5$ durchführen. Geben Sie das Ergebnis auf zwei Dezimalen genau an. *(3 BE)*
+
+**j)** Betrachtet wird die Schar der in $\mathbb{R}$ definierten Funktionen $f_a$ mit $f_a(x) = 4 \cdot (x + a) \cdot \mathrm{e}^{-0{,}5x}$ und $a \in \mathbb{R}$. Jeder Graph der Schar hat genau einen Hochpunkt. Bestimmen Sie eine Gleichung der Kurve, auf der alle diese Hochpunkte liegen. *(3 BE)*

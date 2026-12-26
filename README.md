@@ -11,9 +11,11 @@ Stochastik-Grundlagen.
 | `abitur_info.md` | Prüfungsformat, LehrplanPLUS-Inhalte, Themenhäufigkeit |
 | `rezepte/` | Schritt-für-Schritt-Rezepte (00–18) zu allen Analysis-Aufgabentypen |
 | `cheatsheets/` | Kompakte Übersichten: Analysis, Grundfunktionen, Stochastik |
-| `aufgaben/` | Drill-Aufgabenblätter (nummeriert passend zum Rezept) |
+| `lernplan.md` | Plan über 8 oder 4 Wochen: Rezepte, Übungssätze, Probeprüfungen |
+| `aufgaben/` | Übungssatz zu jedem Rezept in drei Stufen, Lösungsblätter, Prüfskripte (siehe `aufgaben/README.md`) |
+| `druck/` | Bau der Druckfassungen |
 | `sitzung_01/` … `sitzung_08/` | Material pro Sitzung: Leitfaden, Aufgaben, Notebooks, Manim, Tests |
-| `pruefungen/` | Altprüfungen (ISB, IQB, IlluPA) + eigene Musterlösungen — siehe `pruefungen/README.md` |
+| `pruefungen/` | Altprüfungen (ISB, IQB, IlluPA) + eigene Musterlösungen, drei eigene Probeprüfungen in `probe/`, siehe `pruefungen/README.md` |
 | `utils/` | Gemeinsamer Python-Code für Manim-Szenen |
 
 ### Sitzungsthemen
@@ -49,6 +51,14 @@ manim -pql sitzung_XX/manim/scene.py ClassName
 # Hohe Qualität (1080p60)
 manim -pqh sitzung_XX/manim/scene.py ClassName
 ```
+
+### Übungssätze prüfen und drucken
+```bash
+just verify    # rechnet alle Aufgaben nach
+just pdf       # Druckfassungen nach dist/ (braucht pandoc und lualatex)
+just bilder    # Abbildungen neu zeichnen
+```
+Die Rezepte holen ihre Python-Pakete über `uv`, die virtuelle Umgebung ist dafür nicht nötig.
 
 ### Tests ausführen
 ```bash

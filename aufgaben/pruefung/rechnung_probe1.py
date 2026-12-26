@@ -1,11 +1,13 @@
 """Rechnungen zu pruefungen/probe/probepruefung_1.md, allein aus dem Aufgabentext."""
+from pathlib import Path
+
 from rechnen import *
 
 blatt = Blatt("probepruefung_1")
 
 FA1, FA4, FB = (blatt.gegeben(nr, "f") for nr in ("A1", "A4", "B1"))
 FK = blatt.gegeben("A2", "f_k")
-FA = blatt.gegeben("B1i", "f_a")
+FA = blatt.gegeben("B1j", "f_a")
 STAMM = blatt.gegeben("B1c", "F")
 
 
@@ -125,12 +127,10 @@ def _():
 
 @blatt("B1e")
 def _():
-    blatt.enthaelt("B1e", "Stelle $3$", "Stelle $7$")
+    blatt.enthaelt("B1e", "Stelle $3$")
     ((stelle, _),) = wendepunkte(FB)
     assert stelle == 3
-    schnitt = nullstellen(tangente(FB, stelle))
-    assert schnitt == [7]
-    return schnitt
+    return wende(stelle)
 
 
 @blatt("B1f")
@@ -143,13 +143,24 @@ def _():
 
 @blatt("B1g")
 def _():
-    blatt.enthaelt("B1g", "eine Dezimale", "ersten sechs Stunden")
-    return Als(Gerundet(integral(FB, 0, 6), 1), danach="^ Kubikmeter")
+    blatt.enthaelt("B1g", "auf Stunden genau", "kleiner als $1$ Kubikmeter")
+    blatt.enthaelt("B1", "probe1_b1.png")
+    zeichnung = (Path(__file__).parents[1] / "assets/bilder_probe.py").read_text(encoding="utf-8")
+    assert identisch(sp.sympify("4 * (x + 1) * exp(-0.5 * x)", locals={"x": x}), FB) and "4 * (x + 1) * np.exp(-0.5 * x)" in zeichnung
+    (stelle,) = vorzeichenwechsel(FB - 1, x, 0.0, 12.0)
+    assert FB.subs(x, 0) > 1 > FB.subs(x, 12)
+    return Als(Gerundet(sp.Float(stelle), 0), danach="^ Stunden")
 
 
 @blatt("B1h")
 def _():
-    blatt.enthaelt("B1h", "konstant $2$ Kubikmeter", "$x > 1$", "$f(x) = 2$", "$g(x) = f(x) - 2$", "ersten Schritt", "Startwert $5$", "zwei Dezimalen")
+    blatt.enthaelt("B1h", "eine Dezimale", "ersten sechs Stunden")
+    return Als(Gerundet(integral(FB, 0, 6), 1), danach="^ Kubikmeter")
+
+
+@blatt("B1i")
+def _():
+    blatt.enthaelt("B1i", "konstant $2$ Kubikmeter", "$x > 1$", "$f(x) = 2$", "$g(x) = f(x) - 2$", "ersten Schritt", "Startwert $5$", "zwei Dezimalen")
     g = FB - 2
     (stelle,) = vorzeichenwechsel(g, x, 0.0, 12.0)  # Volumen steigt bis dahin und fällt danach
     assert stelle > 1 and g.subs(x, 0) > 0 > g.subs(x, 12)
@@ -158,7 +169,7 @@ def _():
     return Gerundet(schritt, 2)
 
 
-@blatt("B1i")
+@blatt("B1j")
 def _():
     (stelle,) = sp.solve(FA.diff(x), x)
     for w in (-2, 0, 1, 3):

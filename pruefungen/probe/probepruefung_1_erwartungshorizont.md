@@ -126,15 +126,13 @@ Der Inhalt ist also endlich. *(1 BE)*
 
 **Ergebnis d):** Der Inhalt ist endlich und beträgt $A = 16\mathrm{e}^{0{,}5} \approx 26{,}4$
 
-**e)** $f(3) = 16\mathrm{e}^{-1{,}5}$ *(1 BE)*
+**e)** Produkt- und Kettenregel: *(1 BE)*
 
-$f'(3) = (2 - 6) \cdot \mathrm{e}^{-1{,}5} = -4\mathrm{e}^{-1{,}5}$ *(1 BE)*
+$$f''(x) = -2 \cdot \mathrm{e}^{-0{,}5x} + (2 - 2x) \cdot (-0{,}5) \cdot \mathrm{e}^{-0{,}5x} = (x - 3) \cdot \mathrm{e}^{-0{,}5x}$$
 
-Tangente: $y = -4\mathrm{e}^{-1{,}5} \cdot (x - 3) + 16\mathrm{e}^{-1{,}5} = (28 - 4x) \cdot \mathrm{e}^{-1{,}5}$ *(1 BE)*
+Wegen $\mathrm{e}^{-0{,}5x} > 0$ hat $f''$ nur die Nullstelle $3$ und wechselt dort das Vorzeichen von minus nach plus. Also liegt ein Wendepunkt vor. *(1 BE)*
 
-Wegen $\mathrm{e}^{-1{,}5} \neq 0$ ist $y = 0$ gleichbedeutend mit $28 - 4x = 0$, also $x = 7$. *(1 BE)*
-
-**Ergebnis e):** Schnittstelle mit der $x$-Achse: $x = 7$
+**Ergebnis e):** Wendestelle $x_W = 3$
 
 **f)** Der $y$-Achsenabschnitt gibt die Zuflussrate zu Beobachtungsbeginn an. *(1 BE)*
 
@@ -142,29 +140,35 @@ Der Hochpunkt gibt an, dass die Zuflussrate nach einer Stunde am größten ist. 
 
 **Ergebnis f):** Zu Beginn fließen $f(0) = 4$ Kubikmeter pro Stunde zu. Nach $x = 1$ Stunde ist die Zuflussrate mit $f(1) \approx 4{,}85$ Kubikmetern pro Stunde am größten.
 
-**g)** Die zugeflossene Wassermenge ist das Integral der Zuflussrate: *(1 BE)*
+**g)** Man sucht in der Abbildung den Schnittpunkt von $G_f$ mit der Geraden $y = 1$. *(1 BE)*
+
+Er liegt ungefähr an der Stelle $7$, danach verläuft $G_f$ unterhalb dieser Geraden. *(1 BE)*
+
+**Ergebnis g):** Ab etwa $x \approx 7$ Stunden nach Beobachtungsbeginn ist die Zuflussrate kleiner als ein Kubikmeter pro Stunde.
+
+**h)** Die zugeflossene Wassermenge ist das Integral der Zuflussrate: *(1 BE)*
 
 $$\int_0^6 f(x)\,\mathrm{d}x = F(6) - F(0) = -72\mathrm{e}^{-3} + 24 \approx 20{,}4$$
 
 *(2 BE)*
 
-**Ergebnis g):** In den ersten sechs Stunden fließen $V = 24 - 72\mathrm{e}^{-3} \approx 20{,}4$ Kubikmeter zu.
+**Ergebnis h):** In den ersten sechs Stunden fließen $V = 24 - 72\mathrm{e}^{-3} \approx 20{,}4$ Kubikmeter zu.
 
-**h)** Es gilt $g(5) = 24\mathrm{e}^{-2{,}5} - 2 \approx -0{,}030$ und $g'(5) = f'(5) = -8\mathrm{e}^{-2{,}5} \approx -0{,}657$. *(2 BE)*
+**i)** Es gilt $g(5) = 24\mathrm{e}^{-2{,}5} - 2 \approx -0{,}030$ und $g'(5) = f'(5) = -8\mathrm{e}^{-2{,}5} \approx -0{,}657$. *(2 BE)*
 
 $$x_1 = 5 - \frac{g(5)}{g'(5)} = 5 + \frac{24\mathrm{e}^{-2{,}5} - 2}{8\mathrm{e}^{-2{,}5}} \approx 4{,}95$$
 
 *(1 BE)*
 
-**Ergebnis h):** $x_1 \approx 4{,}95$, also knapp fünf Stunden nach Beobachtungsbeginn
+**Ergebnis i):** $x_1 \approx 4{,}95$, also knapp fünf Stunden nach Beobachtungsbeginn
 
-**i)** Ableiten: $f_a'(x) = 4 \cdot \mathrm{e}^{-0{,}5x} - 2 \cdot (x + a) \cdot \mathrm{e}^{-0{,}5x} = (4 - 2x - 2a) \cdot \mathrm{e}^{-0{,}5x}$ *(1 BE)*
+**j)** Ableiten: $f_a'(x) = 4 \cdot \mathrm{e}^{-0{,}5x} - 2 \cdot (x + a) \cdot \mathrm{e}^{-0{,}5x} = (4 - 2x - 2a) \cdot \mathrm{e}^{-0{,}5x}$ *(1 BE)*
 
 $f_a'(x) = 0$ liefert $x = 2 - a$, also $a = 2 - x$. *(1 BE)*
 
 Einsetzen in $f_a(x)$: $y = 4 \cdot (x + 2 - x) \cdot \mathrm{e}^{-0{,}5x} = 8\mathrm{e}^{-0{,}5x}$ *(1 BE)*
 
-**Ergebnis i):** $y = 8\mathrm{e}^{-0{,}5x}$
+**Ergebnis j):** $y = 8\mathrm{e}^{-0{,}5x}$
 
 ## Auswertung
 
@@ -176,8 +180,8 @@ Anforderungsbereiche: I Wiedergeben, II Zusammenhänge herstellen, III Verallgem
 | A2 | 5 | II |
 | A3 (Wahl) | 5 | II und III |
 | A4 (Wahl) | 5 | II und III |
-| B1 a bis e | 19 | I und II |
-| B1 f bis i | 11 | II und III |
+| B1 a bis e | 17 | I und II |
+| B1 f bis j | 13 | II und III |
 | **Summe** | **50** | |
 
 Notenpunkte nach den prozentualen Grenzen des KMS vom 23.07.2024, umgerechnet auf 50 BE und auf ganze BE aufgerundet:

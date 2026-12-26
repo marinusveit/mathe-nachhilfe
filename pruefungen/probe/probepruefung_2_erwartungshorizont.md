@@ -154,11 +154,13 @@ $$\frac{1}{6} \cdot \int_0^6 \left(1{,}5 \cdot \sin\left(\frac{\pi}{6}t\right) +
 
 **Ergebnis h):** Der durchschnittliche Wasserstand beträgt $m = \frac{3}{\pi} + 4 \approx 4{,}95$ Meter.
 
-**i)** $p'(t) = 1{,}5 \cdot \frac{\pi}{6} \cdot \cos\left(\frac{\pi}{6}t\right) = \frac{\pi}{4} \cdot \cos\left(\frac{\pi}{6}t\right)$ *(1 BE)*
+**i)** Mittelwert $\frac{6 + 2}{2} = 4$ und Amplitude $\frac{6 - 2}{2} = 2$ *(1 BE)*
 
-Die Ableitung ist am größten, wenn der Kosinus den Wert $1$ hat. Das ist im angegebenen Bereich nur für $t = 12$ der Fall. *(1 BE)*
+Faktor im Argument: $\frac{2\pi}{10} = \frac{\pi}{5}$ *(1 BE)*
 
-**Ergebnis i):** Zeitpunkt $t = 12$, Änderungsrate $p'(12) = \frac{\pi}{4} \approx 0{,}79$ Meter pro Stunde
+Jede Verschiebung in $t$-Richtung und jede gleichwertige Kosinusfunktion ist ebenfalls richtig.
+
+**Ergebnis i):** Zum Beispiel $q(t) = 2 \cdot \sin\left(\frac{\pi}{5}t\right) + 4$
 
 ## Auswertung
 

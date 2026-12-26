@@ -142,8 +142,17 @@ def _():
 
 @blatt("B1e")
 def _():
-    blatt.enthaelt("B1e", r"$F(x) \to 0$ für $x \to 0$", "$x > 0$", "gleichem Flächeninhalt")
-    stamm = blatt.gegeben("B1e", "F")
+    blatt.enthaelt("B1e", r"$0 < x \leq 9$")
+    zeichnung = (bl.WURZEL / "aufgaben/assets/bilder_probe.py").read_text(encoding="utf-8")
+    assert "x * (2 - np.log(x))" in zeichnung and "np.exp(2) - x" in zeichnung
+    assert identisch(x * (2 - ln(x)), FB) and identisch(E**2 - x, _tangente()[1])
+    return Begruendung()
+
+
+@blatt("B1f")
+def _():
+    blatt.enthaelt("B1f", r"$F(x) \to 0$ für $x \to 0$", "$x > 0$", "gleichem Flächeninhalt")
+    stamm = blatt.gegeben("B1f", "F")
     assert sp.simplify(sp.expand(stamm.diff(x) - FB)) == 0 and grenzwert(stamm, 0) == 0
     stelle, gerade = _tangente()
     dreieck = stelle * gerade.subs(x, 0) / 2
@@ -155,29 +164,29 @@ def _():
     return [Als(dreieck, "Dreieck"), Als(unter, "Restfläche")]
 
 
-@blatt("B1f")
+@blatt("B1g")
 def _():
     blatt.enthaelt("B1", r"$t \geq 0$", "Zeit in Minuten", "Grad Celsius")
     return [Als(W.subs(t, 0), "Anfang|Beginn", danach="^ Grad Celsius"), Als(grenzwert(W, oo, t), "Raum", danach="^ Grad Celsius")]
 
 
-@blatt("B1g")
+@blatt("B1h")
 def _():
-    blatt.enthaelt("B1g", "auf Minuten genau", "auf $50$ Grad")
+    blatt.enthaelt("B1h", "auf Minuten genau", "auf $50$ Grad")
     (zeit,) = nullstellen(W - 50, t, 0, 60)
     return Als(Gerundet(zeit, 0), danach="^ Minuten")
 
 
-@blatt("B1h")
+@blatt("B1i")
 def _():
-    blatt.enthaelt("B1h", "ersten zehn Minuten", "eine Dezimale")
+    blatt.enthaelt("B1i", "ersten zehn Minuten", "eine Dezimale")
     return Als(Gerundet(integral(W, 0, 10, t) / 10, 1), danach="^ Grad Celsius")
 
 
-@blatt("B1i")
+@blatt("B1j")
 def _():
-    (formel,) = [f for f in bl.formeln(blatt.text("B1i")) if f.startswith("w'(t) = ")]
-    blatt.enthaelt("B1i", f"${formel}$")
+    (formel,) = [f for f in bl.formeln(blatt.text("B1j")) if f.startswith("w'(t) = ")]
+    blatt.enthaelt("B1j", f"${formel}$")
     assert identisch(W.diff(t), term(formel.split(" = ", 1)[1], "t", {"w": (t, W)}))
     assert W.diff(t).subs(t, 0) < 0 and grenzwert(W.diff(t), oo, t) == 0
     return Begruendung()

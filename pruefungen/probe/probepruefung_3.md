@@ -60,18 +60,20 @@ Gegeben ist die Funktion $f$ mit $f(x) = x \cdot (2 - \ln(x))$ und maximalem Def
 
 **b)** Untersuchen Sie das Verhalten von $f$ für $x \to 0$ und für $x \to \infty$. Verwenden Sie dabei, dass $x \cdot \ln(x) \to 0$ für $x \to 0$ gilt. *(2 BE)*
 
-**c)** Bestimmen Sie Lage und Art des Extrempunkts von $G_f$. *(4 BE)*
+**c)** Bestimmen Sie Lage und Art des Extrempunkts von $G_f$. *(3 BE)*
 
 **d)** Untersuchen Sie das Krümmungsverhalten von $G_f$ und bestimmen Sie eine Gleichung der Tangente $t$ an $G_f$ im Schnittpunkt mit der $x$-Achse. *(4 BE)*
 
-**e)** Die Tangente $t$ schließt mit den Koordinatenachsen ein Dreieck ein. Zeigen Sie, dass die Funktion $F$ mit $F(x) = x^2 \cdot \left(\frac{5}{4} - \frac{1}{2}\ln(x)\right)$ für $x > 0$ eine Stammfunktion von $f$ ist, und weisen Sie nach, dass $G_f$ dieses Dreieck in zwei Teile mit gleichem Flächeninhalt zerlegt. Verwenden Sie dabei, dass $F(x) \to 0$ für $x \to 0$ gilt. *(6 BE)*
+**e)** Zeichnen Sie $G_f$ und die Tangente $t$ unter Verwendung der bisherigen Ergebnisse für $0 < x \leq 9$ in ein Koordinatensystem. *(2 BE)*
+
+**f)** Die Tangente $t$ schließt mit den Koordinatenachsen ein Dreieck ein. Zeigen Sie, dass die Funktion $F$ mit $F(x) = x^2 \cdot \left(\frac{5}{4} - \frac{1}{2}\ln(x)\right)$ für $x > 0$ eine Stammfunktion von $f$ ist, und weisen Sie nach, dass $G_f$ dieses Dreieck in zwei Teile mit gleichem Flächeninhalt zerlegt. Verwenden Sie dabei, dass $F(x) \to 0$ für $x \to 0$ gilt. *(6 BE)*
 
 Eine Tasse Tee kühlt in einem Raum ab. Die Temperatur des Tees wird modellhaft durch die Funktion $w$ mit $w(t) = 20 + 65 \cdot \mathrm{e}^{-0{,}05t}$ beschrieben. Dabei ist $t \geq 0$ die Zeit in Minuten seit Beobachtungsbeginn und $w(t)$ die Temperatur in Grad Celsius.
 
-**f)** Geben Sie die Temperatur zu Beobachtungsbeginn und die Raumtemperatur an. *(2 BE)*
+**g)** Geben Sie die Temperatur zu Beobachtungsbeginn und die Raumtemperatur an. *(2 BE)*
 
-**g)** Berechnen Sie auf Minuten genau, wann der Tee auf $50$ Grad Celsius abgekühlt ist. *(3 BE)*
+**h)** Berechnen Sie auf Minuten genau, wann der Tee auf $50$ Grad Celsius abgekühlt ist. *(2 BE)*
 
-**h)** Berechnen Sie die durchschnittliche Temperatur des Tees in den ersten zehn Minuten auf eine Dezimale genau. *(4 BE)*
+**i)** Berechnen Sie die durchschnittliche Temperatur des Tees in den ersten zehn Minuten auf eine Dezimale genau. *(4 BE)*
 
-**i)** Zeigen Sie, dass $w'(t) = -0{,}05 \cdot (w(t) - 20)$ gilt, und deuten Sie diese Gleichung im Sachzusammenhang. *(3 BE)*
+**j)** Zeigen Sie, dass $w'(t) = -0{,}05 \cdot (w(t) - 20)$ gilt, und deuten Sie diese Gleichung im Sachzusammenhang. *(3 BE)*

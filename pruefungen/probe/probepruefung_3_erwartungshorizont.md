@@ -88,7 +88,7 @@ Für $x \to \infty$ strebt $2 - \ln(x)$ gegen $-\infty$ und $x$ gegen $\infty$. 
 
 **Ergebnis b):** $f(x) \to 0$ für $x \to 0$, $f(x) \to -\infty$ für $x \to \infty$
 
-**c)** Produktregel: $f'(x) = 1 \cdot (2 - \ln(x)) + x \cdot \left(-\frac{1}{x}\right) = 1 - \ln(x)$ *(2 BE)*
+**c)** Produktregel: $f'(x) = 1 \cdot (2 - \ln(x)) + x \cdot \left(-\frac{1}{x}\right) = 1 - \ln(x)$ *(1 BE)*
 
 $f'(x) = 0$ liefert $x = \mathrm{e}$. Für $x < \mathrm{e}$ ist $f'(x) > 0$, für $x > \mathrm{e}$ ist $f'(x) < 0$, also Hochpunkt. *(1 BE)*
 
@@ -104,7 +104,15 @@ Tangente: $y = -1 \cdot (x - \mathrm{e}^2) = -x + \mathrm{e}^2$ *(1 BE)*
 
 **Ergebnis d):** rechtsgekrümmt in $]0;\infty[$, Tangente $y = -x + \mathrm{e}^2$
 
-**e)** Produktregel: *(2 BE)*
+**e)** Graph durch die Nullstelle $(\mathrm{e}^2 \mid 0)$ mit $\mathrm{e}^2 \approx 7{,}4$ und den Hochpunkt $(\mathrm{e} \mid \mathrm{e})$ mit $\mathrm{e} \approx 2{,}7$, überall rechtsgekrümmt, Annäherung an den Ursprung. *(1 BE)*
+
+Tangente durch die Punkte $(0 \mid \mathrm{e}^2)$ und $(\mathrm{e}^2 \mid 0)$, oberhalb von $G_f$. *(1 BE)*
+
+![Lösung zu Aufgabe B1 e: Graph und Tangente](../../aufgaben/assets/probe3_b1e.png){width=65%}
+
+**Ergebnis e):** Zeichnung mit Hochpunkt, Nullstelle und Tangente
+
+**f)** Produktregel: *(2 BE)*
 
 $$F'(x) = 2x \cdot \left(\frac{5}{4} - \frac{1}{2}\ln(x)\right) + x^2 \cdot \left(-\frac{1}{2x}\right) = \frac{5}{2}x - x \cdot \ln(x) - \frac{1}{2}x = x \cdot (2 - \ln(x))$$
 
@@ -118,23 +126,21 @@ $$F(\mathrm{e}^2) = \mathrm{e}^4 \cdot \left(\frac{5}{4} - \frac{1}{2} \cdot 2\r
 
 Da $G_f$ rechtsgekrümmt ist, verläuft er unterhalb der Tangente $t$, die Fläche liegt also ganz im Dreieck. Ihr Inhalt ist genau die Hälfte des Dreiecksinhalts. *(1 BE)*
 
-**Ergebnis e):** Dreieck $A_D = \frac{1}{2}\mathrm{e}^4$, Fläche unter $G_f$ und Restfläche jeweils $A = \frac{1}{4}\mathrm{e}^4$
+**Ergebnis f):** Dreieck $A_D = \frac{1}{2}\mathrm{e}^4$, Fläche unter $G_f$ und Restfläche jeweils $A = \frac{1}{4}\mathrm{e}^4$
 
-**f)** $w(0) = 20 + 65 = 85$ *(1 BE)*
+**g)** $w(0) = 20 + 65 = 85$ *(1 BE)*
 
 Langfristig nähert sich die Temperatur des Tees der Raumtemperatur an: $w(t) \to 20$ für $t \to \infty$. *(1 BE)*
 
-**Ergebnis f):** Anfangstemperatur $85$ Grad Celsius, Raumtemperatur $20$ Grad Celsius
+**Ergebnis g):** Anfangstemperatur $85$ Grad Celsius, Raumtemperatur $20$ Grad Celsius
 
-**g)** Ansatz $20 + 65 \cdot \mathrm{e}^{-0{,}05t} = 50$ *(1 BE)*
-
-Umformen zu $\mathrm{e}^{-0{,}05t} = \frac{30}{65} = \frac{6}{13}$ *(1 BE)*
+**h)** Ansatz $20 + 65 \cdot \mathrm{e}^{-0{,}05t} = 50$, also $\mathrm{e}^{-0{,}05t} = \frac{30}{65} = \frac{6}{13}$ *(1 BE)*
 
 $t = -20 \cdot \ln\left(\frac{6}{13}\right) \approx 15$ *(1 BE)*
 
-**Ergebnis g):** nach $t = 20 \cdot \ln\left(\frac{13}{6}\right) \approx 15$ Minuten
+**Ergebnis h):** nach $t = 20 \cdot \ln\left(\frac{13}{6}\right) \approx 15$ Minuten
 
-**h)** Ansatz für den durchschnittlichen Funktionswert: *(1 BE)*
+**i)** Ansatz für den durchschnittlichen Funktionswert: *(1 BE)*
 
 $$\frac{1}{10} \cdot \int_0^{10} \left(20 + 65 \cdot \mathrm{e}^{-0{,}05t}\right)\,\mathrm{d}t = \frac{1}{10} \cdot \left[20t - 1300 \cdot \mathrm{e}^{-0{,}05t}\right]_0^{10}$$
 
@@ -144,15 +150,15 @@ $$\frac{1}{10} \cdot \left(200 - 1300 \cdot \mathrm{e}^{-0{,}5} + 1300\right) = 
 
 *(1 BE)*
 
-**Ergebnis h):** Die durchschnittliche Temperatur beträgt $m = 150 - 130\mathrm{e}^{-0{,}5} \approx 71{,}2$ Grad Celsius.
+**Ergebnis i):** Die durchschnittliche Temperatur beträgt $m = 150 - 130\mathrm{e}^{-0{,}5} \approx 71{,}2$ Grad Celsius.
 
-**i)** $w'(t) = 65 \cdot (-0{,}05) \cdot \mathrm{e}^{-0{,}05t} = -0{,}05 \cdot 65 \cdot \mathrm{e}^{-0{,}05t}$ *(1 BE)*
+**j)** $w'(t) = 65 \cdot (-0{,}05) \cdot \mathrm{e}^{-0{,}05t} = -0{,}05 \cdot 65 \cdot \mathrm{e}^{-0{,}05t}$ *(1 BE)*
 
 Wegen $65 \cdot \mathrm{e}^{-0{,}05t} = w(t) - 20$ folgt die Behauptung. *(1 BE)*
 
 Deutung: Die Temperatur sinkt zu jedem Zeitpunkt umso schneller, je größer der Unterschied zur Raumtemperatur ist. *(1 BE)*
 
-**Ergebnis i):** Die Abkühlungsrate ist proportional zum Temperaturunterschied zwischen Tee und Raum.
+**Ergebnis j):** Die Abkühlungsrate ist proportional zum Temperaturunterschied zwischen Tee und Raum.
 
 ## Auswertung
 
@@ -164,8 +170,8 @@ Anforderungsbereiche: I Wiedergeben, II Zusammenhänge herstellen, III Verallgem
 | A2 | 5 | I und II |
 | A3 (Wahl) | 5 | II und III |
 | A4 (Wahl) | 5 | II und III |
-| B1 a bis e | 18 | I und II, e auch III |
-| B1 f bis i | 12 | II |
+| B1 a bis f | 19 | I und II, f auch III |
+| B1 g bis j | 11 | II |
 | **Summe** | **50** | |
 
 Notenpunkte nach den prozentualen Grenzen des KMS vom 23.07.2024, umgerechnet auf 50 BE und auf ganze BE aufgerundet:

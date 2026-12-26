@@ -11,6 +11,7 @@ import matplotlib
 matplotlib.use("Agg")
 import matplotlib.pyplot as plt
 import numpy as np
+from matplotlib.patheffects import withStroke
 
 plt.rcParams.update({"mathtext.fontset": "cm", "font.family": "serif", "font.size": 11})
 ORDNER = Path(__file__).parent
@@ -23,8 +24,14 @@ def achsen(xlim, ylim, breite=5.0, hoehe=4.0, schritt_x=1, schritt_y=1):
     ax.set_ylim(*ylim)
     ax.set_xticks([v for v in np.arange(np.ceil(xlim[0]), xlim[1], schritt_x) if v])
     ax.set_yticks([v for v in np.arange(np.ceil(ylim[0]), ylim[1], schritt_y) if v])
-    ax.grid(True, color="0.85", linewidth=0.7)
-    ax.set_axisbelow(True)
+    # Gitter von Hand ganz nach hinten, damit die Zahlen mit weißem Rand über den Kurven liegen.
+    for v in ax.get_xticks():
+        ax.axvline(v, color="0.85", linewidth=0.7, zorder=0)
+    for v in ax.get_yticks():
+        ax.axhline(v, color="0.85", linewidth=0.7, zorder=0)
+    ax.set_axisbelow(False)
+    for zahl in (*ax.get_xticklabels(), *ax.get_yticklabels()):
+        zahl.set_path_effects([withStroke(linewidth=3, foreground="white")])
     for seite in ("left", "bottom"):
         ax.spines[seite].set_position("zero")
     for seite in ("right", "top"):
