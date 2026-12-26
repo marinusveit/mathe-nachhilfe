@@ -199,7 +199,7 @@ $$f(x) = \frac{Z(x)}{N(x)}$$
 Eine **Polstelle** ist eine Definitionslücke, an der $f$ gegen $\pm\infty$ geht — dort liegt eine senkrechte Asymptote.
 
 - **$\mathbb{D}$:** $\mathbb{R}$ ohne die Nennernullstellen (also ohne alle $x$, für die $N(x) = 0$ ist)
-- **Hebbare Lücke:** Zähler und Nenner lassen sich durch denselben Faktor kürzen → Loch im Graphen, **keine** Polstelle
+- **Hebbare Lücke:** Der Faktor $(x - x_0)$ kürzt sich **ganz** aus dem Nenner heraus → Loch im Graphen, **keine** Polstelle
 - **Polstelle:** Nennernullstelle bleibt auch nach dem Kürzen stehen → senkrechte Asymptote
 
 > **Beispiele:**

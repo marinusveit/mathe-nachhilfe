@@ -11,8 +11,9 @@
 
 1. **Definitionsbereich**: Nenner $\neq 0$ → $D = \mathbb{R} \setminus \{\text{Nennernullstellen}\}$
 2. **Kürzen prüfen**: Zähler und Nenner faktorisieren
-   - Gemeinsamer Faktor → hebbare Definitionslücke (Loch, keine Polstelle)
-   - Kein gemeinsamer Faktor → Polstelle (senkrechte Asymptote)
+   - Der Faktor $(x - x_0)$ kürzt sich **ganz** aus dem Nenner heraus → hebbare Definitionslücke (Loch, keine Polstelle)
+   - Der Faktor $(x - x_0)$ steht nach dem Kürzen **noch im Nenner** → Polstelle (senkrechte Asymptote)
+   - Beispiel: $\dfrac{x}{x^2} = \dfrac{1}{x}$ hat bei $0$ eine Polstelle, obwohl man kürzen kann.
 3. **Senkrechte Asymptoten**: $x = x_0$ für jede Polstelle
    - Vorzeichen prüfen: $f \to +\infty$ oder $f \to -\infty$ von links/rechts?
 4. **Waagrechte/schräge Asymptote** (Verhalten für $x \to \pm\infty$):
