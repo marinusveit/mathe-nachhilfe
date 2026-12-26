@@ -109,7 +109,7 @@ Mit Muster 3: $f'(x) = e^{x^3 + 1} \cdot 3x^2$.
 
 Also ist $f'(x) = 0$ genau für $x = 0$.
 
-**Aber:** $3x^2$ wechselt bei $x = 0$ das Vorzeichen **nicht** (beidseitig positiv). Also liegt an $x = 0$ **kein** Vorzeichenwechsel von $f'$ vor → hinreichende Bedingung verletzt.
+**Aber:** $f'$ wechselt bei $x = 0$ das Vorzeichen **nicht**, links und rechts davon ist $f'(x) > 0$. Also ist $f$ in ganz $\mathbb{R}$ streng monoton steigend, und eine solche Funktion hat keine Extremstelle.
 
 $\Rightarrow$ $f$ besitzt keine Extremstelle. $\checkmark$
 
@@ -129,5 +129,5 @@ Das negative Vorzeichen bedeutet, dass die Konzentration **abnimmt**. Je höher 
 
 - **Aufgabe 1, 3, 5a („Zeigen/Nachweisen"):** vollständige Herleitung nötig; Endergebnis ohne Rechenweg = 0 BE.
 - **Aufgabe 2 („Bestimmen/Berechnen"):** sowohl Term als auch Zahlenwert angeben; Einheiten (falls im Sachkontext) nicht vergessen.
-- **Aufgabe 4 („Begründen"):** Argument in Worten, kurze Rechnung ok; der entscheidende Satz ist der VZW-Hinweis.
+- **Aufgabe 4 („Begründen"):** Argument in Worten, kurze Rechnung ok; der entscheidende Satz ist, dass $f'$ das Vorzeichen nicht wechselt und $f$ deshalb streng monoton steigt.
 - **Aufgabe 5b („Deuten"):** Antwortsatz im Sachkontext; reine Wiederholung der Formel reicht **nicht**.
