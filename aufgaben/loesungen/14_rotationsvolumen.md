@@ -98,9 +98,9 @@ $$\left(0{,}02x^2 - 0{,}4x + 5\right)^2 = 0{,}0004x^4 - 0{,}016x^3 + 0{,}36x^2 -
 
 Der Koeffizient von $x^2$ setzt sich aus $(-0{,}4)^2 = 0{,}16$ und $2 \cdot 0{,}02 \cdot 5 = 0{,}2$ zusammen.
 
-$$V = \pi \cdot \int_0^{20} \left(0{,}0004x^4 - 0{,}016x^3 + 0{,}36x^2 - 4x + 25\right)\,\mathrm{d}x = \pi \cdot \left[0{,}00008x^5 - 0{,}004x^4 + 0{,}12x^3 - 2x^2 + 25x\right]_0^{20}$$
+$$V = \pi \cdot \int_0^{20} \left(0{,}0004x^4 - 0{,}016x^3 + 0{,}36x^2 - 4x + 25\right)\,\mathrm{d}x$$
 
-$$V = \pi \cdot (256 - 640 + 960 - 800 + 500) = 276\pi \approx 867$$
+$$V = \pi \cdot \left[0{,}00008x^5 - 0{,}004x^4 + 0{,}12x^3 - 2x^2 + 25x\right]_0^{20} = \pi \cdot (256 - 640 + 960 - 800 + 500) = 276\pi \approx 867$$
 
 **Ergebnis b):** Der Innenraum hat das Volumen $V = 276\pi \approx 867$ Kubikzentimeter.
 
