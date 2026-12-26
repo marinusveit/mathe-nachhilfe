@@ -148,7 +148,7 @@ $$\int_0^6 f(x)\,\mathrm{d}x = F(6) - F(0) = -72\mathrm{e}^{-3} + 24 \approx 20{
 
 *(2 BE)*
 
-**Ergebnis g):** In den ersten sechs Stunden fließen $24 - 72\mathrm{e}^{-3} \approx 20{,}4$ Kubikmeter zu.
+**Ergebnis g):** In den ersten sechs Stunden fließen $V = 24 - 72\mathrm{e}^{-3} \approx 20{,}4$ Kubikmeter zu.
 
 **h)** Es gilt $g(5) = 24\mathrm{e}^{-2{,}5} - 2 \approx -0{,}030$ und $g'(5) = f'(5) = -8\mathrm{e}^{-2{,}5} \approx -0{,}657$. *(2 BE)*
 

@@ -144,7 +144,7 @@ $$\frac{1}{10} \cdot \left(200 - 1300 \cdot \mathrm{e}^{-0{,}5} + 1300\right) = 
 
 *(1 BE)*
 
-**Ergebnis h):** Die durchschnittliche Temperatur beträgt $150 - 130\mathrm{e}^{-0{,}5} \approx 71{,}2$ Grad Celsius.
+**Ergebnis h):** Die durchschnittliche Temperatur beträgt $m = 150 - 130\mathrm{e}^{-0{,}5} \approx 71{,}2$ Grad Celsius.
 
 **i)** $w'(t) = 65 \cdot (-0{,}05) \cdot \mathrm{e}^{-0{,}05t} = -0{,}05 \cdot 65 \cdot \mathrm{e}^{-0{,}05t}$ *(1 BE)*
 

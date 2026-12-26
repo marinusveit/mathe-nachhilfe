@@ -5,6 +5,7 @@ Unterstützt nur die Schreibweisen aus aufgaben/README.md. Was nicht lesbar ist,
 """
 from __future__ import annotations
 
+import functools
 import random
 import re
 from dataclasses import dataclass
@@ -414,6 +415,17 @@ def _entschuetze(s: str) -> str:
     return s.replace("\x00", ",")
 
 
+def _vorderglied(s: str, op: str) -> list:
+    """In „$24 - 72e^{-3} \\approx 20{,}4$" ist schon das erste Glied eine Aussage, in „$V = ...$" nicht."""
+    if op != r"\approx":
+        return []
+    try:
+        w = term(s)
+    except Unlesbar:
+        return []
+    return [w] if isinstance(w, sp.Expr) and not w.free_symbols else []
+
+
 def _aussage(s: str) -> list:
     if re.match(r"[a-z]\s*\\to(?![a-zA-Z])", s):
         return []  # Bedingung wie $x \to \infty$, das Ergebnis steht in einer eigenen Formel
@@ -426,7 +438,7 @@ def _aussage(s: str) -> list:
         return _wert(s)
     ops = [op for op, _ in teile[1:]]
     if set(ops) <= {"=", r"\approx"}:
-        return [w for op, t in teile[1:] for w in ([_naeherung(t)] if op == r"\approx" else _wert(t))]
+        return _vorderglied(teile[0][1], ops[0]) + [w for op, t in teile[1:] for w in ([_naeherung(t)] if op == r"\approx" else _wert(t))]
     if ops == [r"\neq"]:
         return [reell_ohne(*_wert(teile[1][1]))]
     seite = teile[1 if len(ops) == 2 else 0][1].strip()
@@ -449,6 +461,11 @@ _PROBEN = random.Random(20270505)
 def _zahl(w, ersetzung) -> complex:
     w = w.subs(ersetzung)
     return complex(w.evalf(20)) if w not in (sp.oo, -sp.oo) else complex(float(w))
+
+
+@functools.lru_cache(maxsize=None)
+def _ausgerechnet(w):
+    return w.doit()
 
 
 def gleich(a, b) -> bool:
@@ -475,6 +492,8 @@ def gleich(a, b) -> bool:
         return True
     if any(w in (sp.oo, -sp.oo) for w in (a, b)):
         return False
+    # Stammfunktionen einmal symbolisch bilden, sonst wird an jeder Probestelle numerisch integriert.
+    a, b = (_ausgerechnet(w) if w.has(sp.Integral) else w for w in (a, b))
     symbole = sorted(a.free_symbols | b.free_symbols, key=str)
     if not symbole:
         return _nah(_zahl(a, {}), _zahl(b, {}))

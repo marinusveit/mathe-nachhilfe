@@ -106,7 +106,7 @@ Damit ist die Art der beiden Punkte bestimmt. *(1 BE)*
 
 Der Graph wird bei Annäherung an seinen rechten Randpunkt beliebig steil, er mündet dort mit senkrechter Tangente in die $x$-Achse. *(1 BE)*
 
-**Ergebnis c):** $f'(x) \to -\infty$, senkrechte Tangente im Randpunkt
+**Ergebnis c):** $f'(x) \to -\infty$ für $x \to 2\sqrt{2}$, senkrechte Tangente im Randpunkt
 
 **d)** Kettenregel: *(2 BE)*
 
@@ -138,7 +138,7 @@ Wegen des negativen Faktors wird aus dem tiefsten Punkt $T(-2 \mid -4)$ von $G_f
 
 Koordinaten: $x = -2 + 1 = -1$ und $y = -\frac{1}{2} \cdot (-4) + 3 = 5$ *(1 BE)*
 
-**Ergebnis f):** Wertemenge von $f$: $[-4;4]$, Wertemenge von $h$: $[1;5]$, höchster Punkt $(-1 \mid 5)$
+**Ergebnis f):** Wertemengen $W_f = [-4;4]$ und $W_h = [1;5]$, höchster Punkt $(-1 \mid 5)$
 
 **g)** Die Periode ist $\frac{2\pi}{\pi / 6} = 12$. *(1 BE)*
 
@@ -152,7 +152,7 @@ $$\frac{1}{6} \cdot \int_0^6 \left(1{,}5 \cdot \sin\left(\frac{\pi}{6}t\right) +
 
 *(2 BE)*
 
-**Ergebnis h):** Der durchschnittliche Wasserstand beträgt $\frac{3}{\pi} + 4 \approx 4{,}95$ Meter.
+**Ergebnis h):** Der durchschnittliche Wasserstand beträgt $m = \frac{3}{\pi} + 4 \approx 4{,}95$ Meter.
 
 **i)** $p'(t) = 1{,}5 \cdot \frac{\pi}{6} \cdot \cos\left(\frac{\pi}{6}t\right) = \frac{\pi}{4} \cdot \cos\left(\frac{\pi}{6}t\right)$ *(1 BE)*
 
