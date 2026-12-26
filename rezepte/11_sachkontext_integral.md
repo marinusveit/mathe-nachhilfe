@@ -23,7 +23,8 @@ Wenn Anfangsbestand $f(a)$ und Änderungsrate $f'(t)$ gegeben:
 ## Schritt-für-Schritt: Mittlere Änderungsrate
 
 - $$\text{mittlere Änderungsrate} = \frac{f(b) - f(a)}{b - a}$$
-- **Achtung**: Das ist die Sekantensteigung, KEIN Integral
+- Das ist die Steigung der Sekante. Kennst du den **Bestand** $f$, brauchst du nur zwei Funktionswerte und kein Integral.
+- Kennst du nur die **Rate** $f'$, berechnest du zuerst die Gesamtänderung mit dem Integral und teilst dann durch $b - a$.
 
 ## Schritt-für-Schritt: Durchschnittlicher Funktionswert
 
@@ -31,7 +32,7 @@ Wenn Anfangsbestand $f(a)$ und Änderungsrate $f'(t)$ gegeben:
 - **Deutung**: „Im Durchschnitt betrug … im Zeitraum $[a;\,b]$ den Wert …"
 
 ## Häufige Fehler
-- Änderungsrate $\neq$ Bestand: $f'(t)\,dt \neq f(t)$
+- Änderungsrate mit Bestand verwechselt: $f'(t)$ sagt, wie schnell sich der Bestand gerade ändert. Erst das Integral über $f'$ liefert die Änderung, zusammen mit dem Anfangsbestand den Bestand $f(t)$.
 - Einheiten falsch: „Liter pro Stunde" integriert → „Liter", nicht „Liter pro Stunde mal Stunden"
 - Mittlere Änderungsrate und durchschnittlicher Funktionswert verwechselt
 - Vorzeichen: negatives Integral $=$ Abnahme, nicht Fehler
