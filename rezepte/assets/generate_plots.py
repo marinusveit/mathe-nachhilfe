@@ -118,6 +118,30 @@ def plot_rotationsvolumen():
     plt.close()
 
 
+def plot_newton_verfahren():
+    f = lambda x: x**3 + x - 1
+    fp = lambda x: 3 * x**2 + 1
+    x = np.linspace(0.3, 1.25, 400)
+    fig, ax = plt.subplots(figsize=(8, 5))
+    ax.plot(x, f(x), 'C0', linewidth=2, label=r'$f(x) = x^3 + x - 1$')
+    x0 = 1.0
+    x1 = x0 - f(x0) / fp(x0)
+    x2 = x1 - f(x1) / fp(x1)
+    for a, b, farbe, name in ((x0, x1, 'C1', r'Tangente bei $x_0$'), (x1, x2, 'C2', r'Tangente bei $x_1$')):
+        t = np.linspace(b - 0.06, a + 0.12, 10)
+        ax.plot(t, f(a) + fp(a) * (t - a), farbe, linewidth=1.6, linestyle='--', label=name)
+        ax.plot([a, a], [0, f(a)], color='gray', linestyle=':', linewidth=1.2)
+        ax.plot([a], [f(a)], 'o', color=farbe, markersize=6, zorder=5)
+    for a, name, dx in ((x0, r'$x_0$', 0), (x1, r'$x_1$', 0.015), (x2, r'$x_2$', -0.015)):
+        ax.plot([a], [0], 'o', color='black', markersize=4, zorder=5)
+        ax.annotate(name, (a, 0), xytext=(a + dx, -0.13), ha='center', fontsize=13)
+    _setup_axes(ax, (0.45, 1.2), (-0.5, 1.6))
+    ax.legend(loc='upper left', fontsize=11)
+    plt.tight_layout()
+    plt.savefig(OUT / 'newton_verfahren.png', dpi=120, bbox_inches='tight')
+    plt.close()
+
+
 def _setup_axes(ax, xlim, ylim, title=None, aspect=None):
     ax.axhline(0, color='black', linewidth=0.6)
     ax.axvline(0, color='black', linewidth=0.6)
@@ -302,6 +326,7 @@ if __name__ == '__main__':
     plot_gebrochen_rational()
     plot_umkehrfunktion()
     plot_rotationsvolumen()
+    plot_newton_verfahren()
     plot_grund_polynome()
     plot_grund_wurzel()
     plot_grund_exp()
