@@ -68,12 +68,12 @@ Gegeben ist die Funktion $f$ mit $f(x) = x \cdot (2 - \ln(x))$ und maximalem Def
 
 **f)** Die Tangente $t$ schließt mit den Koordinatenachsen ein Dreieck ein. Zeigen Sie, dass die Funktion $F$ mit $F(x) = x^2 \cdot \left(\frac{5}{4} - \frac{1}{2}\ln(x)\right)$ für $x > 0$ eine Stammfunktion von $f$ ist, und weisen Sie nach, dass $G_f$ dieses Dreieck in zwei Teile mit gleichem Flächeninhalt zerlegt. Verwenden Sie dabei, dass $F(x) \to 0$ für $x \to 0$ gilt. *(6 BE)*
 
-Eine Tasse Tee kühlt in einem Raum ab. Die Temperatur des Tees wird modellhaft durch die Funktion $w$ mit $w(t) = 20 + 65 \cdot \mathrm{e}^{-0{,}05t}$ beschrieben. Dabei ist $t \geq 0$ die Zeit in Minuten seit Beobachtungsbeginn und $w(t)$ die Temperatur in Grad Celsius.
+Ein erhitztes Werkstück aus Metall kühlt in einer Werkhalle ab. Seine Temperatur wird modellhaft durch die Funktion $w$ mit $w(t) = 18 + 144 \cdot \mathrm{e}^{-0{,}06t}$ beschrieben. Dabei ist $t \geq 0$ die Zeit in Minuten seit Beobachtungsbeginn und $w(t)$ die Temperatur in Grad Celsius.
 
-**g)** Geben Sie die Temperatur zu Beobachtungsbeginn und die Raumtemperatur an. *(2 BE)*
+**g)** Geben Sie die Temperatur zu Beobachtungsbeginn und die Temperatur der Werkhalle an. *(2 BE)*
 
-**h)** Berechnen Sie auf Minuten genau, wann der Tee auf $50$ Grad Celsius abgekühlt ist. *(2 BE)*
+**h)** Berechnen Sie auf Minuten genau, wann das Werkstück auf $50$ Grad Celsius abgekühlt ist. *(2 BE)*
 
-**i)** Berechnen Sie die durchschnittliche Temperatur des Tees in den ersten zehn Minuten auf eine Dezimale genau. *(4 BE)*
+**i)** Berechnen Sie die durchschnittliche Temperatur des Werkstücks in den ersten zehn Minuten auf eine Dezimale genau. *(4 BE)*
 
-**j)** Zeigen Sie, dass $w'(t) = -0{,}05 \cdot (w(t) - 20)$ gilt, und deuten Sie diese Gleichung im Sachzusammenhang. *(3 BE)*
+**j)** Zeigen Sie, dass $w'(t) = -0{,}06 \cdot (w(t) - 18)$ gilt, und deuten Sie diese Gleichung im Sachzusammenhang. *(3 BE)*

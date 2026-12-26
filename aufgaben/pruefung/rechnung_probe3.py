@@ -167,7 +167,7 @@ def _():
 @blatt("B1g")
 def _():
     blatt.enthaelt("B1", r"$t \geq 0$", "Zeit in Minuten", "Grad Celsius")
-    return [Als(W.subs(t, 0), "Anfang|Beginn", danach="^ Grad Celsius"), Als(grenzwert(W, oo, t), "Raum", danach="^ Grad Celsius")]
+    return [Als(W.subs(t, 0), "Anfang|Beginn", danach="^ Grad Celsius"), Als(grenzwert(W, oo, t), "Werkhalle", danach="^ Grad Celsius")]
 
 
 @blatt("B1h")

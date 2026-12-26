@@ -124,41 +124,41 @@ $$F(\mathrm{e}^2) = \mathrm{e}^4 \cdot \left(\frac{5}{4} - \frac{1}{2} \cdot 2\r
 
 *(2 BE)*
 
-Da $G_f$ rechtsgekrümmt ist, verläuft er unterhalb der Tangente $t$, die Fläche liegt also ganz im Dreieck. Ihr Inhalt ist genau die Hälfte des Dreiecksinhalts. *(1 BE)*
+Für $0 < x < \mathrm{e}^2$ ist $f(x) > 0$, und da $G_f$ rechtsgekrümmt ist, verläuft er unterhalb der Tangente $t$. Die Fläche liegt also ganz im Dreieck. Ihr Inhalt ist genau die Hälfte des Dreiecksinhalts. *(1 BE)*
 
 **Ergebnis f):** Dreieck $A_D = \frac{1}{2}\mathrm{e}^4$, Fläche unter $G_f$ und Restfläche jeweils $A = \frac{1}{4}\mathrm{e}^4$
 
-**g)** $w(0) = 20 + 65 = 85$ *(1 BE)*
+**g)** $w(0) = 18 + 144 = 162$ *(1 BE)*
 
-Langfristig nähert sich die Temperatur des Tees der Raumtemperatur an: $w(t) \to 20$ für $t \to \infty$. *(1 BE)*
+Langfristig nähert sich die Temperatur des Werkstücks der Temperatur der Werkhalle an: $w(t) \to 18$ für $t \to \infty$. *(1 BE)*
 
-**Ergebnis g):** Anfangstemperatur $85$ Grad Celsius, Raumtemperatur $20$ Grad Celsius
+**Ergebnis g):** Anfangstemperatur $162$ Grad Celsius, Temperatur der Werkhalle $18$ Grad Celsius
 
-**h)** Ansatz $20 + 65 \cdot \mathrm{e}^{-0{,}05t} = 50$, also $\mathrm{e}^{-0{,}05t} = \frac{30}{65} = \frac{6}{13}$ *(1 BE)*
+**h)** Ansatz $18 + 144 \cdot \mathrm{e}^{-0{,}06t} = 50$, also $\mathrm{e}^{-0{,}06t} = \frac{32}{144} = \frac{2}{9}$ *(1 BE)*
 
-$t = -20 \cdot \ln\left(\frac{6}{13}\right) \approx 15$ *(1 BE)*
+$t = -\frac{50}{3} \cdot \ln\left(\frac{2}{9}\right) \approx 25$ *(1 BE)*
 
-**Ergebnis h):** nach $t = 20 \cdot \ln\left(\frac{13}{6}\right) \approx 15$ Minuten
+**Ergebnis h):** nach $t = \frac{50}{3} \cdot \ln\left(\frac{9}{2}\right) \approx 25$ Minuten
 
 **i)** Ansatz für den durchschnittlichen Funktionswert: *(1 BE)*
 
-$$\frac{1}{10} \cdot \int_0^{10} \left(20 + 65 \cdot \mathrm{e}^{-0{,}05t}\right)\,\mathrm{d}t = \frac{1}{10} \cdot \left[20t - 1300 \cdot \mathrm{e}^{-0{,}05t}\right]_0^{10}$$
+$$\frac{1}{10} \cdot \int_0^{10} \left(18 + 144 \cdot \mathrm{e}^{-0{,}06t}\right)\,\mathrm{d}t = \frac{1}{10} \cdot \left[18t - 2400 \cdot \mathrm{e}^{-0{,}06t}\right]_0^{10}$$
 
 Stammfunktion. *(2 BE)*
 
-$$\frac{1}{10} \cdot \left(200 - 1300 \cdot \mathrm{e}^{-0{,}5} + 1300\right) = 150 - 130 \cdot \mathrm{e}^{-0{,}5} \approx 71{,}2$$
+$$\frac{1}{10} \cdot \left(180 - 2400 \cdot \mathrm{e}^{-0{,}6} + 2400\right) = 258 - 240 \cdot \mathrm{e}^{-0{,}6} \approx 126{,}3$$
 
 *(1 BE)*
 
-**Ergebnis i):** Die durchschnittliche Temperatur beträgt $m = 150 - 130\mathrm{e}^{-0{,}5} \approx 71{,}2$ Grad Celsius.
+**Ergebnis i):** Die durchschnittliche Temperatur beträgt $m = 258 - 240\mathrm{e}^{-0{,}6} \approx 126{,}3$ Grad Celsius.
 
-**j)** $w'(t) = 65 \cdot (-0{,}05) \cdot \mathrm{e}^{-0{,}05t} = -0{,}05 \cdot 65 \cdot \mathrm{e}^{-0{,}05t}$ *(1 BE)*
+**j)** $w'(t) = 144 \cdot (-0{,}06) \cdot \mathrm{e}^{-0{,}06t} = -0{,}06 \cdot 144 \cdot \mathrm{e}^{-0{,}06t}$ *(1 BE)*
 
-Wegen $65 \cdot \mathrm{e}^{-0{,}05t} = w(t) - 20$ folgt die Behauptung. *(1 BE)*
+Wegen $144 \cdot \mathrm{e}^{-0{,}06t} = w(t) - 18$ folgt die Behauptung. *(1 BE)*
 
-Deutung: Die Temperatur sinkt zu jedem Zeitpunkt umso schneller, je größer der Unterschied zur Raumtemperatur ist. *(1 BE)*
+Deutung: Die Temperatur sinkt zu jedem Zeitpunkt umso schneller, je größer der Unterschied zur Temperatur der Werkhalle ist. *(1 BE)*
 
-**Ergebnis j):** Die Abkühlungsrate ist proportional zum Temperaturunterschied zwischen Tee und Raum.
+**Ergebnis j):** Die Abkühlungsrate ist proportional zum Temperaturunterschied zwischen Werkstück und Werkhalle.
 
 ## Auswertung
 

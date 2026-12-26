@@ -80,7 +80,7 @@ Aus $-2a^2 = -8$ folgt $a^2 = 4$, wegen $a > 0$ also $a = 2$. *(1 BE)*
 
 $f(x) = 0$ gilt für $x = 0$ oder $8 - x^2 = 0$. *(2 BE)*
 
-$f(-x) = -x \cdot \sqrt{8 - (-x)^2} = -x \cdot \sqrt{8 - x^2} = -f(x)$, also ist $G_f$ punktsymmetrisch zum Ursprung. *(1 BE)*
+$D$ ist symmetrisch bezüglich $0$, und es gilt $f(-x) = -x \cdot \sqrt{8 - (-x)^2} = -x \cdot \sqrt{8 - x^2} = -f(x)$, also ist $G_f$ punktsymmetrisch zum Ursprung. *(1 BE)*
 
 **Ergebnis a):** $D = [-2\sqrt{2};2\sqrt{2}]$, Nullstellen $x_1 = 0$, $x_{2/3} = \pm 2\sqrt{2}$
 
@@ -94,7 +94,7 @@ $$f'(x) = \frac{8 - x^2 - x^2}{\sqrt{8 - x^2}} = \frac{8 - 2x^2}{\sqrt{8 - x^2}}
 
 $f'(x) = 0$ liefert $8 - 2x^2 = 0$, also $x = -2$ oder $x = 2$. *(1 BE)*
 
-Der Nenner ist positiv, das Vorzeichen von $f'$ ist also das von $8 - 2x^2$: negativ für $x < -2$, positiv für $-2 < x < 2$, negativ für $x > 2$. *(1 BE)*
+Der Nenner ist positiv, das Vorzeichen von $f'$ ist also das von $8 - 2x^2$: negativ für $-2\sqrt{2} < x < -2$, positiv für $-2 < x < 2$, negativ für $2 < x < 2\sqrt{2}$. *(1 BE)*
 
 $f(2) = 2 \cdot \sqrt{4} = 4$ und $f(-2) = -4$ *(1 BE)*
 

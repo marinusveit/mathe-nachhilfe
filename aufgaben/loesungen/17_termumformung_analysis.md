@@ -230,7 +230,7 @@ Kettenregel und Auflösen des Doppelbruchs:
 
 $$F'(x) = \frac{\frac{\sqrt{x^2 + 9} + x}{\sqrt{x^2 + 9}}}{x + \sqrt{x^2 + 9}} = \frac{\sqrt{x^2 + 9} + x}{\sqrt{x^2 + 9} \cdot \left(x + \sqrt{x^2 + 9}\right)} = \frac{1}{\sqrt{x^2 + 9}}$$
 
-Gekürzt wurde der Faktor $x + \sqrt{x^2 + 9}$. Er ist nie null, weil er als Argument des Logarithmus positiv ist.
+Gekürzt wurde der Faktor $x + \sqrt{x^2 + 9}$. Er ist nie null, denn wegen $\sqrt{x^2 + 9} > \sqrt{x^2} = \lvert x \rvert \geq -x$ ist er für alle $x$ positiv.
 
 **Ergebnis a):** $F'(x) = \frac{1}{\sqrt{x^2 + 9}}$
 

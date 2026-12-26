@@ -232,7 +232,7 @@ $$f''(x) = u''(x) \cdot \mathrm{e}^{u(x)} + u'(x) \cdot u'(x) \cdot \mathrm{e}^{
 
 **Ergebnis b):** Beide Faktoren der zweiten Ableitung sind überall positiv, also ist der Graph linksgekrümmt.
 
-**c)** Der Summand $\left(u'(x)\right)^2$ kann ein negatives $u''(x)$ ausgleichen. Einfachstes Gegenbeispiel: Für $u(x) = x$ ist $u''(x) = 0$, der Graph von $u$ ist eine Gerade und nicht gekrümmt. Der Graph von $f(x) = \mathrm{e}^x$ ist dagegen in $\mathbb{R}$ linksgekrümmt.
+**c)** Der Summand $\left(u'(x)\right)^2$ kann dafür sorgen, dass die Klammer positiv ist, obwohl $u''(x)$ es nicht ist. Einfachstes Gegenbeispiel: Für $u(x) = x$ ist $u''(x) = 0$, der Graph von $u$ ist eine Gerade und nicht gekrümmt. Der Graph von $f(x) = \mathrm{e}^x$ ist dagegen in $\mathbb{R}$ linksgekrümmt.
 
 **Ergebnis c):** Die Aussage ist falsch.
 
