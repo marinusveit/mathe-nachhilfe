@@ -1,6 +1,6 @@
 # Probeprüfung 1: Analysis
 
-> Umfang wie der größtmögliche Analysis-Anteil der Abiturprüfung in Bayern ab 2026, erhöhtes Anforderungsniveau. Auswertung mit dem [Erwartungshorizont](probepruefung_1_erwartungshorizont.md) erst nach dem Schreiben.
+> Umfang wie der größtmögliche Analysis-Anteil der Abiturprüfung in Bayern ab 2026 (eA). Auswertung mit dem [Erwartungshorizont](probepruefung_1_erwartungshorizont.md) erst nach dem Schreiben.
 
 | | Prüfungsteil A | Prüfungsteil B |
 |---|---|---|
