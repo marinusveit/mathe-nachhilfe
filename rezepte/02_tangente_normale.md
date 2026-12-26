@@ -29,7 +29,7 @@
 ## Häufige Fehler
 - Punkt-Steigungsform falsch: $(x - a)$ vergessen, stattdessen nur $m \cdot x + f(a)$
 - Externe Tangente: $P$ liegt NICHT auf dem Graphen — $P$ nicht als Berührpunkt verwenden
-- $f'(a) = 0$ bei Normalen: Normale ist dann senkrecht → $x = a$ (keine Geradengleichung $y = mx + b$)
+- $f'(a) = 0$ bei Normalen: Die Tangente ist dann waagrecht und die Normale parallel zur $y$-Achse. Ihre Gleichung ist $x = a$. Die Formel mit $-\dfrac{1}{f'(a)}$ geht hier nicht, weil man durch null teilen würde.
 
 ## Operatoren-Hinweis
 - „Bestimmen Sie die Tangente" = Gleichung angeben
