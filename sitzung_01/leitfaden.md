@@ -86,7 +86,7 @@ Bevor der Test beginnt, kurz **Rahmenbedingungen klären** — das beeinflusst, 
 
 **Starten:**
 ```bash
-cd /home/marinusveit/Dokumente/isys_marinus/mathe_nachhilfe
+cd "$(git rev-parse --show-toplevel)"
 source .venv/bin/activate
 manim -pql sitzung_01/manim/sekante_tangente.py SekanteTangente
 ```
@@ -112,7 +112,7 @@ manim -pql sitzung_01/manim/sekante_tangente.py SekanteTangente
 
 **Starten:**
 ```bash
-cd /home/marinusveit/Dokumente/isys_marinus/mathe_nachhilfe
+cd "$(git rev-parse --show-toplevel)"
 source .venv/bin/activate
 jupyter lab sitzung_01/ableitungen_interaktiv.ipynb
 ```

@@ -4,7 +4,7 @@
 
 ## Warum dieses Rezept?
 
-In drei der vier letzten Problem-Aufgaben (2022 A2 3b, 2025 B1 1c, 2025 A2 2b) taucht die Kettenregel **nicht isoliert** auf, sondern in Kombinationen:
+In drei Abituraufgaben (2022 A2 3b, 2025 B1 1c, 2025 A2 2b) taucht die Kettenregel **nicht isoliert** auf, sondern in Kombinationen:
 - $\ln(f(x))$, $\sqrt{f(x)}$, $e^{f(x)}$
 - Produktregel + Kettenregel gleichzeitig
 - Doppelte Verkettung $f(g(h(x)))$
